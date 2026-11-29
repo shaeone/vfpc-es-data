@@ -1,0 +1,61 @@
+{
+  "icao": "LECO",
+  "sids": [
+    {
+      "point": "KORAV",
+      "constraints": [
+        {
+          "dir": "even",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "MEGAT",
+      "constraints": [
+        {
+          "dir": "even",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ROXER",
+      "constraints": [
+        {
+          "dir": "even",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "FORNO",
+      "constraints": [
+        {
+          "dir": "even",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

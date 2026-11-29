@@ -1,0 +1,60 @@
+{
+  "icao": "LEGR",
+  "sids": [
+    {
+      "point": "BLN",
+      "constraints": [
+        {
+          "dir": "even",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "VIBAS",
+      "constraints": [
+        {
+          "dir": "even",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "SVL",
+      "constraints": [
+        {
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "MAR",
+      "constraints": [
+        {
+          "dir": "odd",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

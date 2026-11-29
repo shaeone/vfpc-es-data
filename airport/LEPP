@@ -1,0 +1,88 @@
+{
+  "icao": "LEPP",
+  "sids": [
+    {
+      "point": "TURPU",
+      "constraints": [
+        {
+          "dir": "even",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "NOLSA",
+      "constraints": [
+        {
+          "dir": "odd",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "KUDEX",
+      "constraints": [
+        {
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "MALOB",
+      "constraints": [
+        {
+          "dir": "odd",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "PODUX",
+      "constraints": [
+        {
+          "dir": "even",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "GOMSO",
+      "constraints": [
+        {
+          "dir": "even",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

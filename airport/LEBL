@@ -1,0 +1,1195 @@
+{
+  "icao": "LEBL",
+  "sids": [
+    {
+      "point": "AGENA",
+      "constraints": [
+        {
+          "dir": "even",
+          "min": 95,
+          "max": 325,
+          "dests": [
+            "LSER",
+            "LSEZ",
+            "LSGB",
+            "LSGC",
+            "LSGE",
+            "LSGK",
+            "LSGN",
+            "LSGR",
+            "LSGS",
+            "LSGT",
+            "LSGY",
+            "LSEA",
+            "LSEC",
+            "LSEG",
+            "LSMP",
+            "LSTB",
+            "LSTO",
+            "LSTR",
+            "LSTS",
+            "LSTZ",
+            "LSGG",
+            "LSGL",
+            "LSGP",
+            "LFLI",
+            "LFHN"
+          ],
+          "route": [
+            "AGENA M985",
+            "AGENA L16",
+            "AGENA DCT BODEQ",
+            "AGENA DCT DALIN",
+            "AGENA DCT VERSO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 95,
+          "max": 345,
+          "dests": [
+            "LIME",
+            "LIMP",
+            "LIPE",
+            "LIPX",
+            "LIQS",
+            "LIRQ",
+            "LSZA",
+            "LSZL",
+            "LSZS",
+            "LFSB",
+            "LFST",
+            "LSZ",
+            "LSM",
+            "EDDS",
+            "EDNY",
+            "LF",
+            "EB",
+            "EDFH",
+            "EDDR",
+            "EDLN",
+            "EDRT",
+            "EDRZ",
+            "EHBK",
+            "ELLX",
+            "ETAD",
+            "ETAR",
+            "ETSB",
+            "LFJL"
+          ],
+          "route": [
+            "AGENA M985",
+            "AGENA L16",
+            "AGENA DCT BODEQ",
+            "AGENA DCT DALIN",
+            "AGENA DCT VERSO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 95,
+          "max": 365,
+          "dests": [
+            "EDDF",
+            "EDDG",
+            "EDDL",
+            "EDFM",
+            "EDLP",
+            "EDLV",
+            "EDLW",
+            "EHAL",
+            "EHAM",
+            "EHBD",
+            "EHDL",
+            "EHDR",
+            "EHEH",
+            "EHGG",
+            "EHGR",
+            "EHHO",
+            "EHHV",
+            "EHKD",
+            "EHLE",
+            "EHLW",
+            "EHMZ",
+            "EHOW",
+            "EHRD",
+            "EHSE",
+            "EHST",
+            "EHTE",
+            "EHTW",
+            "EHTX",
+            "EHVK",
+            "EHWO"
+          ],
+          "route": [
+            "AGENA M985",
+            "AGENA L16",
+            "AGENA DCT BODEQ",
+            "AGENA DCT DALIN",
+            "AGENA DCT VERSO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "AGENA M985",
+            "AGENA L16",
+            "AGENA DCT BODEQ",
+            "AGENA DCT DALIN",
+            "AGENA DCT VERSO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "DALIN",
+      "constraints": [
+        {
+          "dir": "even",
+          "min": 95,
+          "max": 325,
+          "dests": [
+            "LSER",
+            "LSEZ",
+            "LSGB",
+            "LSGC",
+            "LSGE",
+            "LSGK",
+            "LSGN",
+            "LSGR",
+            "LSGS",
+            "LSGT",
+            "LSGY",
+            "LSEA",
+            "LSEC",
+            "LSEG",
+            "LSMP",
+            "LSTB",
+            "LSTO",
+            "LSTR",
+            "LSTS",
+            "LSTZ",
+            "LSGG",
+            "LSGL",
+            "LSGP",
+            "LFLI",
+            "LFHN"
+          ],
+          "route": [
+            "DALIN N870",
+            "DALIN L16",
+            "DALIN DCT BAGUR",
+            "DALIN DCT AGENA",
+            "DALIN DCT PIVUS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 95,
+          "max": 345,
+          "dests": [
+            "LIME",
+            "LIMP",
+            "LIPE",
+            "LIPX",
+            "LIQS",
+            "LIRQ",
+            "LSZA",
+            "LSZL",
+            "LSZS",
+            "LFSB",
+            "LFST",
+            "LSZ",
+            "LSM",
+            "EDDS",
+            "EDNY",
+            "LF",
+            "EB",
+            "EDFH",
+            "EDDR",
+            "EDLN",
+            "EDRT",
+            "EDRZ",
+            "EHBK",
+            "ELLX",
+            "ETAD",
+            "ETAR",
+            "ETSB",
+            "LFJL"
+          ],
+          "route": [
+            "DALIN N870",
+            "DALIN L16",
+            "DALIN DCT BAGUR",
+            "DALIN DCT AGENA",
+            "DALIN DCT PIVUS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 95,
+          "max": 365,
+          "dests": [
+            "EDDF",
+            "EDDG",
+            "EDDL",
+            "EDFM",
+            "EDLP",
+            "EDLV",
+            "EDLW",
+            "EHAL",
+            "EHAM",
+            "EHBD",
+            "EHDL",
+            "EHDR",
+            "EHEH",
+            "EHGG",
+            "EHGR",
+            "EHHO",
+            "EHHV",
+            "EHKD",
+            "EHLE",
+            "EHLW",
+            "EHMZ",
+            "EHOW",
+            "EHRD",
+            "EHSE",
+            "EHST",
+            "EHTE",
+            "EHTW",
+            "EHTX",
+            "EHVK",
+            "EHWO"
+          ],
+          "route": [
+            "DALIN N870",
+            "DALIN L16",
+            "DALIN DCT BAGUR",
+            "DALIN DCT AGENA",
+            "DALIN DCT PIVUS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "DALIN N870",
+            "DALIN L16",
+            "DALIN DCT BAGUR",
+            "DALIN DCT AGENA",
+            "DALIN DCT PIVUS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "DIPES",
+      "constraints": [
+        {
+          "dir": "even",
+          "min": 195,
+          "max": 325,
+          "dests": [
+            "LSER",
+            "LSEZ",
+            "LSGB",
+            "LSGC",
+            "LSGE",
+            "LSGK",
+            "LSGN",
+            "LSGR",
+            "LSGS",
+            "LSGT",
+            "LSGY",
+            "LSEA",
+            "LSEC",
+            "LSEG",
+            "LSMP",
+            "LSTB",
+            "LSTO",
+            "LSTR",
+            "LSTS",
+            "LSTZ",
+            "LSGG",
+            "LSGL",
+            "LSGP",
+            "LFLI",
+            "LFHN"
+          ],
+          "route": [
+            "DIPES N725"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 195,
+          "max": 345,
+          "dests": [
+            "LIME",
+            "LIMP",
+            "LIPE",
+            "LIPX",
+            "LIQS",
+            "LIRQ",
+            "LSZA",
+            "LSZL",
+            "LSZS",
+            "LFSB",
+            "LFST",
+            "LSZ",
+            "LSM",
+            "EDDS",
+            "EDNY",
+            "LF",
+            "EB",
+            "EDFH",
+            "EDDR",
+            "EDLN",
+            "EDRT",
+            "EDRZ",
+            "EHBK",
+            "ELLX",
+            "ETAD",
+            "ETAR",
+            "ETSB",
+            "LFJL"
+          ],
+          "route": [
+            "DIPES N725"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 195,
+          "max": 365,
+          "dests": [
+            "EDDF",
+            "EDDG",
+            "EDDL",
+            "EDFM",
+            "EDLP",
+            "EDLV",
+            "EDLW",
+            "EHAL",
+            "EHAM",
+            "EHBD",
+            "EHDL",
+            "EHDR",
+            "EHEH",
+            "EHGG",
+            "EHGR",
+            "EHHO",
+            "EHHV",
+            "EHKD",
+            "EHLE",
+            "EHLW",
+            "EHMZ",
+            "EHOW",
+            "EHRD",
+            "EHSE",
+            "EHST",
+            "EHTE",
+            "EHTW",
+            "EHTX",
+            "EHVK",
+            "EHWO"
+          ],
+          "route": [
+            "DIPES N725"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 195,
+          "max": 660,
+          "route": [
+            "DIPES N725"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "DUNES",
+      "constraints": [
+        {
+          "dir": "odd",
+          "min": 95,
+          "max": 195,
+          "dests": [
+            "LEMH",
+            "LESL"
+          ],
+          "route": [
+            "DUNES Q700"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "DUQQI",
+      "constraints": [
+        {
+          "min": 60,
+          "max": 195,
+          "dests": [
+            "LERS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "GRAUS",
+      "constraints": [
+        {
+          "dir": "odd",
+          "min": 105,
+          "max": 295,
+          "dests": [
+            "LEBB",
+            "LEBG",
+            "LEPP",
+            "LERJ",
+            "LESO",
+            "LEVT",
+            "LEXJ"
+          ],
+          "route": [
+            "GRAUS M601"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "odd",
+          "min": 105,
+          "max": 335,
+          "dests": [
+            "LEAS",
+            "LEVD",
+            "LELN",
+            "LPPR",
+            "LECO",
+            "LEST",
+            "LEVX"
+          ],
+          "route": [
+            "GRAUS M601"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "odd",
+          "min": 105,
+          "max": 660,
+          "route": [
+            "GRAUS M601"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "LARPA",
+      "constraints": [
+        {
+          "dir": "odd",
+          "min": 95,
+          "max": 195,
+          "dests": [
+            "LEPA",
+            "LESB",
+            "LEIB"
+          ],
+          "route": [
+            "LARPA N859"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "odd",
+          "min": 95,
+          "max": 335,
+          "dests": [
+            "DAAG"
+          ],
+          "route": [
+            "LARPA N859"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "odd",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "LARPA N859"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "LOBAR",
+      "constraints": [
+        {
+          "dir": "odd",
+          "min": 195,
+          "max": 295,
+          "dests": [
+            "LEBB",
+            "LEBG",
+            "LEPP",
+            "LERJ",
+            "LESO",
+            "LEVT",
+            "LEXJ"
+          ],
+          "route": [
+            "LOBAR N725"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "odd",
+          "min": 195,
+          "max": 335,
+          "dests": [
+            "LEAS",
+            "LEVD",
+            "LELN",
+            "LPPR",
+            "LECO",
+            "LEST",
+            "LEVX"
+          ],
+          "route": [
+            "LOBAR N725"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "odd",
+          "min": 195,
+          "max": 660,
+          "route": [
+            "LOBAR N725"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "LOTOS",
+      "constraints": [
+        {
+          "dir": "odd",
+          "min": 95,
+          "max": 285,
+          "dests": [
+            "LEVC"
+          ],
+          "route": [
+            "LOTOS M985"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "odd",
+          "min": 95,
+          "max": 305,
+          "dests": [
+            "LEAL",
+            "LELC",
+            "LEAB",
+            "LEMI"
+          ],
+          "route": [
+            "LOTOS M985"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "odd",
+          "min": 95,
+          "max": 315,
+          "dests": [
+            "LEAM"
+          ],
+          "route": [
+            "LOTOS M985"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "odd",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "LOTOS M985"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "MAMUK",
+      "constraints": [
+        {
+          "dir": "even",
+          "min": 90,
+          "max": 195,
+          "dests": [
+            "LEGE"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "MOPAS",
+      "constraints": [
+        {
+          "dir": "even",
+          "min": 135,
+          "max": 660,
+          "route": [
+            "MOPAS N863"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "NATPI",
+      "constraints": [
+        {
+          "dir": "even",
+          "min": 195,
+          "max": 325,
+          "dests": [
+            "LSER",
+            "LSEZ",
+            "LSGB",
+            "LSGC",
+            "LSGE",
+            "LSGK",
+            "LSGN",
+            "LSGR",
+            "LSGS",
+            "LSGT",
+            "LSGY",
+            "LSEA",
+            "LSEC",
+            "LSEG",
+            "LSMP",
+            "LSTB",
+            "LSTO",
+            "LSTR",
+            "LSTS",
+            "LSTZ",
+            "LSGG",
+            "LSGL",
+            "LSGP",
+            "LFLI",
+            "LFHN"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 195,
+          "max": 345,
+          "dests": [
+            "LIME",
+            "LIMP",
+            "LIPE",
+            "LIPX",
+            "LIQS",
+            "LIRQ",
+            "LSZA",
+            "LSZL",
+            "LSZS",
+            "LFSB",
+            "LFST",
+            "LSZ",
+            "LSM",
+            "EDDS",
+            "EDNY",
+            "LF",
+            "EB",
+            "EDFH",
+            "EDDR",
+            "EDLN",
+            "EDRT",
+            "EDRZ",
+            "EHBK",
+            "ELLX",
+            "ETAD",
+            "ETAR",
+            "ETSB",
+            "LFJL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 195,
+          "max": 365,
+          "dests": [
+            "EDDF",
+            "EDDG",
+            "EDDL",
+            "EDFM",
+            "EDLP",
+            "EDLV",
+            "EDLW",
+            "EHAL",
+            "EHAM",
+            "EHBD",
+            "EHDL",
+            "EHDR",
+            "EHEH",
+            "EHGG",
+            "EHGR",
+            "EHHO",
+            "EHHV",
+            "EHKD",
+            "EHLE",
+            "EHLW",
+            "EHMZ",
+            "EHOW",
+            "EHRD",
+            "EHSE",
+            "EHST",
+            "EHTE",
+            "EHTW",
+            "EHTX",
+            "EHVK",
+            "EHWO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 195,
+          "max": 660,
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "OLOXO",
+      "constraints": [
+        {
+          "dir": "even",
+          "min": 195,
+          "max": 325,
+          "dests": [
+            "LSER",
+            "LSEZ",
+            "LSGB",
+            "LSGC",
+            "LSGE",
+            "LSGK",
+            "LSGN",
+            "LSGR",
+            "LSGS",
+            "LSGT",
+            "LSGY",
+            "LSEA",
+            "LSEC",
+            "LSEG",
+            "LSMP",
+            "LSTB",
+            "LSTO",
+            "LSTR",
+            "LSTS",
+            "LSTZ",
+            "LSGG",
+            "LSGL",
+            "LSGP",
+            "LFLI",
+            "LFHN"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 195,
+          "max": 345,
+          "dests": [
+            "LIME",
+            "LIMP",
+            "LIPE",
+            "LIPX",
+            "LIQS",
+            "LIRQ",
+            "LSZA",
+            "LSZL",
+            "LSZS",
+            "LFSB",
+            "LFST",
+            "LSZ",
+            "LSM",
+            "EDDS",
+            "EDNY",
+            "LF",
+            "EB",
+            "EDFH",
+            "EDDR",
+            "EDLN",
+            "EDRT",
+            "EDRZ",
+            "EHBK",
+            "ELLX",
+            "ETAD",
+            "ETAR",
+            "ETSB",
+            "LFJL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 195,
+          "max": 365,
+          "dests": [
+            "EDDF",
+            "EDDG",
+            "EDDL",
+            "EDFM",
+            "EDLP",
+            "EDLV",
+            "EDLW",
+            "EHAL",
+            "EHAM",
+            "EHBD",
+            "EHDL",
+            "EHDR",
+            "EHEH",
+            "EHGG",
+            "EHGR",
+            "EHHO",
+            "EHHV",
+            "EHKD",
+            "EHLE",
+            "EHLW",
+            "EHMZ",
+            "EHOW",
+            "EHRD",
+            "EHSE",
+            "EHST",
+            "EHTE",
+            "EHTW",
+            "EHTX",
+            "EHVK",
+            "EHWO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "even",
+          "min": 195,
+          "max": 660,
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "REBUL",
+      "constraints": [
+        {
+          "min": 95,
+          "max": 195,
+          "dests": [
+            "LEDA"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "SENIA",
+      "constraints": [
+        {
+          "dir": "odd",
+          "min": 145,
+          "max": 295,
+          "dests": [
+            "LECU",
+            "LEGT",
+            "LEMD",
+            "LETO",
+            "LEVS"
+          ],
+          "route": [
+            "SENIA Z596"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "odd",
+          "min": 145,
+          "max": 660,
+          "route": [
+            "SENIA Z596"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "VIBOK",
+      "constraints": [
+        {
+          "min": 60,
+          "max": 195,
+          "dests": [
+            "LEBL"
+          ],
+          "route": [
+            "VIBOK"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "min": 60,
+          "max": 195,
+          "dests": [
+            "LELL"
+          ],
+          "route": [
+            "VIBOK VFR"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

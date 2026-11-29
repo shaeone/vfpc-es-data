@@ -1,0 +1,123 @@
+{
+  "icao": "LEAM",
+  "sids": [
+    {
+      "point": "AGIDO",
+      "constraints": [
+        {
+          "dir": "even",
+          "min": 105,
+          "max": 660,
+          "route": [
+            "M192",
+            "DCT ROLAS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "DOSEK",
+      "constraints": [
+        {
+          "dir": "even",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N860",
+            "DCT RESTU"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ESILA",
+      "constraints": [
+        {
+          "dir": "even",
+          "min": 135,
+          "max": 660,
+          "route": [
+            "N865",
+            "DCT UNTOS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "KUNEN",
+      "constraints": [
+        {
+          "min": 105,
+          "max": 660,
+          "route": [
+            "L112",
+            "DCT NESDA"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "RISPO",
+      "constraints": [
+        {
+          "dir": "even",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "M143",
+            "DCT TOSGA"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "VADAT",
+      "constraints": [
+        {
+          "dir": "odd",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N860"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

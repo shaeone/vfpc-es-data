@@ -1,0 +1,129 @@
+{
+  "icao": "GCHI",
+  "sids": [
+    {
+      "point": "ARACO",
+      "constraints": [
+        {
+          "dir": "even",
+          "min": 60,
+          "dests": [
+            "GCLA"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "KOPUD",
+      "constraints": [
+        {
+          "dir": "odd",
+          "min": 60,
+          "dests": [
+            "GCFV"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "LARYS",
+      "constraints": [
+        {
+          "dir": "odd",
+          "min": 60,
+          "dests": [
+            "GCRR"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "YELBE",
+      "constraints": [
+        {
+          "dir": "odd",
+          "min": 90,
+          "dests": [
+            "GCLP",
+            "GCTS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "LPC",
+      "constraints": [
+        {
+          "dir": "odd",
+          "min": 60,
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "TFN",
+      "constraints": [
+        {
+          "dir": "odd",
+          "min": 100,
+          "dests": [
+            "GCXO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "TFS",
+      "constraints": [
+        {
+          "dir": "odd",
+          "min": 60,
+          "dests": [
+            "GCGM"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
