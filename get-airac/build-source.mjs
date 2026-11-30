@@ -291,7 +291,8 @@ function buildRow(row, ctx, sidsFor) {
   const { acc, fraMinFL } = ctx;
   const lo = row.min ?? 0;
   const hi = row.max ?? 660;
-  const outSegs = segmentsFor(row.point).filter((s) => s.direction === "out");
+  const adjacentSegs = segmentsFor(row.point);
+  const outSegs = adjacentSegs.filter((s) => s.direction === "out");
   const options = [];
   const notes = [];
   const taken = new Set();
@@ -339,7 +340,8 @@ function buildRow(row, ctx, sidsFor) {
   // 1) aerovias declaradas: se conservan; se avisa si el AIP no las confirma
   for (const a of declaredAirways) {
     add(a);
-    if (!outSegs.some((s) => normAirway(a) === s.airway)) notes.push(`${a} no consta en el AIP desde ${row.point}`);
+    if (!adjacentSegs.some((s) => normAirway(a) === normAirway(s.airway)))
+      notes.push(`${a} no consta en el AIP desde ${row.point}`);
   }
   for (const k of kept) add(k);
 
@@ -350,12 +352,12 @@ function buildRow(row, ctx, sidsFor) {
     const v = verdict(row.point, target, probe, acc, fraMinFL);
     if (v.status !== "ERR") {
       add(target);
-      const same = outSegs.find((s) => s.to === target);
+      const same = adjacentSegs.find((s) => s.to === target || s.from === target);
       if (same) notes.push(`DCT ${target} es el tramo de ${same.airway}`);
       else if (v.status === "WRN") notes.push(`DCT ${target} solo con aviso (${v.reason})`);
       continue;
     }
-    const asAirway = outSegs.find((s) => s.to === target);
+    const asAirway = adjacentSegs.find((s) => s.to === target || s.from === target);
     if (asAirway) {
       add(asAirway.airway);
       notes.push(`${target} no es directo: ${asAirway.airway} ${flBand(asAirway)}`);
@@ -364,11 +366,27 @@ function buildRow(row, ctx, sidsFor) {
     }
   }
 
-  const inOptions = new Set(options.map((o) => o.split(" ")[0]).filter((v) => v !== "DCT"));
+  // 3) aerovias publicadas en el AIP: se anaden a la ruta de la fila sin
+  //    tocar dir, min, max, dests ni nodests, para que todos los puntos que
+  //    ya existen tengan las continuaciones del En-route.
+  const knownAirways = () =>
+    new Set(
+      options
+        .map((o) => o.split(" ")[0])
+        .filter((v) => AIRWAY_RE.test(v))
+        .map((v) => normAirway(v))
+    );
+  for (const s of adjacentSegs) {
+    if (!knownAirways().has(normAirway(s.airway))) add(s.airway);
+  }
+
+  const inOptions = new Set(
+    options.map((o) => normAirway(o.split(" ")[0])).filter((v) => v !== "DCT")
+  );
   const undeclared = [
     ...new Set(
-      outSegs
-        .filter((s) => !inOptions.has(s.airway) && !declaredAirways.some((a) => normAirway(a) === s.airway))
+      adjacentSegs
+        .filter((s) => !inOptions.has(normAirway(s.airway)))
         .map((s) => `${s.airway}->${s.to} ${flBand(s)}`)
     ),
   ];
