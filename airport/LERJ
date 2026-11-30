@@ -5,7 +5,7 @@
       "point": "MIRPO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,
@@ -19,7 +19,7 @@
       "point": "VEGEL",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,
@@ -33,7 +33,7 @@
       "point": "GARVU",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "alerts": [
             {
               "warn": true,

@@ -5,7 +5,7 @@
       "point": "KORAV",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,
@@ -19,7 +19,7 @@
       "point": "MEGAT",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,
@@ -33,7 +33,7 @@
       "point": "ROXER",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,
@@ -47,7 +47,7 @@
       "point": "FORNO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,

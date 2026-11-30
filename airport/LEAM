@@ -5,7 +5,7 @@
       "point": "AGIDO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 105,
           "max": 660,
           "route": [
@@ -25,7 +25,7 @@
       "point": "DOSEK",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 660,
           "route": [
@@ -45,7 +45,7 @@
       "point": "ESILA",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 135,
           "max": 660,
           "route": [
@@ -84,7 +84,7 @@
       "point": "RISPO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 660,
           "route": [
@@ -104,7 +104,7 @@
       "point": "VADAT",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 660,
           "route": [

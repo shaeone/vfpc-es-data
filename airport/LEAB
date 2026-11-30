@@ -5,7 +5,7 @@
       "point": "MOTIL",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,
@@ -45,7 +45,7 @@
       "point": "BLN",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "alerts": [
             {
               "warn": true,
@@ -72,7 +72,7 @@
       "point": "YES",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "alerts": [
             {
               "warn": true,

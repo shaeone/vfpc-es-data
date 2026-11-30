@@ -5,7 +5,7 @@
       "point": "BAMKU",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "alerts": [
             {
               "warn": true,
@@ -19,7 +19,7 @@
       "point": "DESUM",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 460,
           "route": [
@@ -38,7 +38,7 @@
       "point": "KEMEV",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "alerts": [
             {
               "warn": true,
@@ -52,7 +52,7 @@
       "point": "KORAL",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 65,
           "max": 195,
           "route": [
@@ -66,7 +66,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 460,
           "route": [
@@ -81,7 +81,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 460,
           "dests": [
@@ -98,7 +98,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 460,
           "dests": [
@@ -120,7 +120,7 @@
       "point": "LARYS",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 90,
           "dests": [
             "GCXO",
@@ -141,7 +141,7 @@
       "point": "LORPO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 90,
           "dests": [
             "GCLB",
@@ -161,7 +161,7 @@
       "point": "SAMAR",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 305,
           "route": [
@@ -175,7 +175,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 460,
           "route": [
@@ -195,7 +195,7 @@
       "point": "SOTAD",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 50,
           "alerts": [
             {
@@ -230,7 +230,7 @@
       "point": "VASTO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 460,
           "route": [

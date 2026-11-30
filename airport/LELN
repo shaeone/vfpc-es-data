@@ -31,7 +31,7 @@
       "point": "ROVAK",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,

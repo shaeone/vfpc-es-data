@@ -5,7 +5,7 @@
       "point": "BTZ",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,
@@ -32,7 +32,7 @@
       "point": "CEGAM",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "alerts": [
             {
               "warn": true,
@@ -46,7 +46,7 @@
       "point": "BLV",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "alerts": [
             {
               "warn": true,

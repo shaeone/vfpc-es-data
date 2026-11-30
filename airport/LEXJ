@@ -5,7 +5,7 @@
       "point": "BLV",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,
@@ -19,7 +19,7 @@
       "point": "XORNA",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,
@@ -33,7 +33,7 @@
       "point": "VADOX",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,
@@ -47,7 +47,7 @@
       "point": "OBETO",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "alerts": [
             {
               "warn": true,
@@ -61,7 +61,7 @@
       "point": "TITAN",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "alerts": [
             {
               "warn": true,

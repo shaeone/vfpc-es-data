@@ -5,7 +5,7 @@
       "point": "ARACO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 60,
           "dests": [
             "GCLA"
@@ -23,7 +23,7 @@
       "point": "KOPUD",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 60,
           "dests": [
             "GCFV"
@@ -41,7 +41,7 @@
       "point": "LARYS",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 60,
           "dests": [
             "GCRR"
@@ -59,7 +59,7 @@
       "point": "YELBE",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 90,
           "dests": [
             "GCLP",
@@ -78,7 +78,7 @@
       "point": "LPC",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 60,
           "alerts": [
             {
@@ -93,7 +93,7 @@
       "point": "TFN",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 100,
           "dests": [
             "GCXO"
@@ -111,7 +111,7 @@
       "point": "TFS",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 60,
           "dests": [
             "GCGM"

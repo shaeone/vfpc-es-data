@@ -5,7 +5,7 @@
       "point": "ALOSU",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 105,
           "max": 295,
           "dests": [
@@ -33,7 +33,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 105,
           "max": 335,
           "dests": [
@@ -56,7 +56,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 105,
           "max": 660,
           "route": [
@@ -75,7 +75,7 @@
       "point": "BARBO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 135,
           "max": 305,
           "route": [
@@ -94,7 +94,7 @@
       "point": "OSVAK",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 75,
           "max": 285,
           "dests": [
@@ -111,7 +111,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 75,
           "max": 305,
           "route": [
@@ -130,7 +130,7 @@
       "point": "REBUL",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 195,
           "dests": [
@@ -147,7 +147,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 305,
           "route": [
@@ -166,7 +166,7 @@
       "point": "VIBOK",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 105,
           "max": 195,
           "dests": [

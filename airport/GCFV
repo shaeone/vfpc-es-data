@@ -5,7 +5,7 @@
       "point": "KORAL",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 100,
           "max": 195,
           "route": [
@@ -19,7 +19,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 460,
           "route": [
@@ -34,7 +34,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 100,
           "max": 460,
           "dests": [
@@ -51,7 +51,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 100,
           "max": 460,
           "dests": [
@@ -73,7 +73,7 @@
       "point": "LARYS",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 140,
           "dests": [
             "GCXO",
@@ -92,7 +92,7 @@
       "point": "LORPO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 70,
           "dests": [
             "GCLB",
@@ -113,7 +113,7 @@
       "point": "LUNOB",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 60,
           "alerts": [
             {
@@ -128,7 +128,7 @@
       "point": "MAPED",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 50,
           "dests": [
             "GCRR"
@@ -146,7 +146,7 @@
       "point": "SAMAR",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 305,
           "route": [
@@ -160,7 +160,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 460,
           "route": [
@@ -180,7 +180,7 @@
       "point": "VASTO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 460,
           "route": [
@@ -195,7 +195,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 460,
           "route": [

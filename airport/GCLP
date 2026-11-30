@@ -5,7 +5,7 @@
       "point": "ARACO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 60,
           "max": 195,
           "dests": [
@@ -24,7 +24,7 @@
       "point": "BIMBO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 195,
           "route": [
@@ -39,7 +39,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 245,
           "route": [
@@ -56,7 +56,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "route": [
             "BIMBO UQ142",
@@ -70,7 +70,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 660,
           "route": [
@@ -84,7 +84,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 245,
           "max": 660,
           "route": [
@@ -103,7 +103,7 @@
       "point": "HIE",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 60,
           "dests": [
             "GCHI"
@@ -116,7 +116,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 660,
           "route": [
@@ -153,7 +153,7 @@
       "point": "KONBA",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 460,
           "route": [
@@ -172,7 +172,7 @@
       "point": "KOPUD",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 50,
           "dests": [
             "GCFV"
@@ -190,7 +190,7 @@
       "point": "KORAL",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 65,
           "max": 195,
           "route": [
@@ -204,7 +204,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 460,
           "route": [
@@ -219,7 +219,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 460,
           "dests": [
@@ -236,7 +236,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 460,
           "dests": [
@@ -258,7 +258,7 @@
       "point": "ODEGI",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 105,
           "max": 660,
           "dests": [
@@ -298,7 +298,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 660,
           "dests": [
@@ -342,7 +342,7 @@
       "point": "RASEP",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 60,
           "dests": [
             "GCRR"
@@ -360,7 +360,7 @@
       "point": "REMGI",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 145,
           "max": 660,
           "dests": [
@@ -399,7 +399,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 145,
           "max": 660,
           "dests": [
@@ -438,7 +438,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 660,
           "dests": [
@@ -482,7 +482,7 @@
       "point": "SAMAR",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 305,
           "route": [
@@ -496,7 +496,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 460,
           "route": [
@@ -516,7 +516,7 @@
       "point": "SARAY",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "alerts": [
             {
@@ -531,7 +531,7 @@
       "point": "TFN",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 60,
           "dests": [
             "GCXO"
@@ -549,7 +549,7 @@
       "point": "LOMAS",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 60,
           "max": 105,
           "dests": [
@@ -568,7 +568,7 @@
       "point": "MOVAS",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 60,
           "dests": [
             "GCGM"
@@ -586,7 +586,7 @@
       "point": "VASTO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 460,
           "route": [
@@ -600,7 +600,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "max": 460,
           "route": [

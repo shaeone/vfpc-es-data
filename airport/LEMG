@@ -5,7 +5,7 @@
       "point": "BLN",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 325,
           "dests": [
@@ -30,7 +30,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "route": [
             "N865",
@@ -51,7 +51,7 @@
       "point": "VIBAS",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 85,
           "route": [
             "M985"
@@ -64,7 +64,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 145,
           "route": [
             "T249"
@@ -77,7 +77,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 135,
           "route": [
             "N865"
@@ -95,7 +95,7 @@
       "point": "EPATA",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 145,
           "route": [
@@ -109,7 +109,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 145,
           "route": [
@@ -128,7 +128,7 @@
       "point": "RIXUR",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 145,
           "route": [
             "N851"
@@ -141,7 +141,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 135,
           "route": [
             "M445"
@@ -159,7 +159,7 @@
       "point": "UMUKA",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "route": [
             "M744"
@@ -177,7 +177,7 @@
       "point": "INKAL",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "route": [
             "L195"
@@ -195,7 +195,7 @@
       "point": "PIMOS",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 85,
           "route": [
             "M985",
@@ -230,7 +230,7 @@
       "point": "SVL",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 145,
           "route": [
             "Z180",
@@ -244,7 +244,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "route": [
             "M744"
@@ -257,7 +257,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "route": [
             "N747",

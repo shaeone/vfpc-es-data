@@ -5,7 +5,7 @@
       "point": "BAVER",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 175,
           "dests": [
@@ -22,7 +22,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 245,
           "dests": [
@@ -40,7 +40,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 660,
           "route": [
@@ -59,7 +59,7 @@
       "point": "EPAMA",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 245,
           "dests": [
@@ -81,7 +81,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 335,
           "dests": [
@@ -104,7 +104,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 345,
           "dests": [
@@ -142,7 +142,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 660,
           "route": [
@@ -161,7 +161,7 @@
       "point": "INSUB",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 660,
           "route": [
@@ -180,7 +180,7 @@
       "point": "KABRE",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 60,
           "max": 245,
           "dests": [
@@ -198,7 +198,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 195,
           "route": [
             "KABRE DCT ELTAN",
@@ -236,7 +236,7 @@
       "point": "MHN",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 660,
           "route": [
@@ -250,7 +250,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 660,
           "route": [
@@ -264,7 +264,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 660,
           "route": [
@@ -283,7 +283,7 @@
       "point": "XOSTA",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 315,
           "dests": [
@@ -304,7 +304,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 335,
           "dests": [
@@ -327,7 +327,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 175,
           "dests": [
@@ -344,7 +344,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 660,
           "route": [

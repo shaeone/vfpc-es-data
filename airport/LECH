@@ -5,7 +5,7 @@
       "point": "MATEX",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 305,
           "route": [
@@ -20,7 +20,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 660,
           "route": [
@@ -35,7 +35,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 145,
           "max": 660,
           "route": [
@@ -55,7 +55,7 @@
       "point": "NAVAR",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 660,
           "route": [
@@ -75,7 +75,7 @@
       "point": "TATOS",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 145,
           "max": 660,
           "route": [

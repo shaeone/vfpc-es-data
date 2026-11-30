@@ -9,7 +9,7 @@
                    "truncate":  false
                },
     "curl":  {
-                 "base_url":  "https://shaeone.github.io/vfpc-es-data/",
+                 "base_url":  "https://vfpc-es-data-g2tc57-preview.freebuff.site/",
                  "airport_endpoint":  "airport/",
                  "version_endpoint":  "version",
                  "timeout_sec":  30,

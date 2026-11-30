@@ -5,7 +5,7 @@
       "point": "KORAV",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,
@@ -19,7 +19,7 @@
       "point": "MEGAT",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,
@@ -33,7 +33,7 @@
       "point": "ROXER",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 145,
           "max": 245,
           "route": [
@@ -47,7 +47,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 145,
           "max": 335,
           "dests": [
@@ -67,7 +67,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 145,
           "alerts": [
             {
@@ -77,7 +77,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 145,
           "route": [
@@ -96,7 +96,7 @@
       "point": "FORNO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "alerts": [
             {
               "warn": true,
@@ -110,7 +110,7 @@
       "point": "DEMOS",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "alerts": [
             {
               "warn": true,

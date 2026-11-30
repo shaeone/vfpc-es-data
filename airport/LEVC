@@ -5,7 +5,7 @@
       "point": "ALT",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 100,
           "max": 235,
           "dests": [
@@ -21,7 +21,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 660,
           "route": [
@@ -35,7 +35,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 660,
           "route": [
@@ -49,7 +49,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 285,
           "route": [
@@ -63,7 +63,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 285,
           "route": [
@@ -82,7 +82,7 @@
       "point": "ASTRO",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 145,
           "max": 660,
           "route": [
@@ -96,7 +96,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 145,
           "max": 660,
           "route": [
@@ -115,7 +115,7 @@
       "point": "CENTA",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 305,
           "dests": [
@@ -136,7 +136,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 345,
           "dests": [
@@ -159,7 +159,7 @@
           ]
         },
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 660,
           "route": [
@@ -178,7 +178,7 @@
       "point": "MANDY",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 660,
           "route": [
@@ -197,7 +197,7 @@
       "point": "NARGO",
       "constraints": [
         {
-          "dir": "odd",
+          "dir": "ODD",
           "min": 95,
           "max": 660,
           "route": [
@@ -216,7 +216,7 @@
       "point": "ODSEN",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 165,
           "dests": [
@@ -233,7 +233,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 660,
           "route": [
@@ -252,7 +252,7 @@
       "point": "ORVUS",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 245,
           "dests": [
@@ -270,7 +270,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 660,
           "route": [
@@ -289,7 +289,7 @@
       "point": "SOPET",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 285,
           "dests": [
@@ -310,7 +310,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 345,
           "dests": [
@@ -333,7 +333,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 145,
           "max": 285,
           "dests": [
@@ -355,7 +355,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 305,
           "dests": [
@@ -372,7 +372,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 365,
           "dests": [
@@ -391,7 +391,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 660,
           "route": [
@@ -405,7 +405,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 145,
           "max": 660,
           "route": [
@@ -419,7 +419,7 @@
           ]
         },
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 95,
           "max": 660,
           "route": [
@@ -438,7 +438,7 @@
       "point": "TATOS",
       "constraints": [
         {
-          "dir": "even",
+          "dir": "EVEN",
           "min": 145,
           "max": 660,
           "route": [
