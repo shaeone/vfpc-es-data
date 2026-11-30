@@ -29,6 +29,6 @@ NARBO   NARBO1S NARBO1V note="-"
 # NEXEP: sin tramos de aerovia en el AIP
 NEXEP   NEXEP1S NEXEP1V min=165   max=195   route="BERUX" note="-"
 NEXEP   NEXEP1S NEXEP1V min=195   max=245   route="BERUX;PETEK;RIPEL" note="-"
-NEXEP   NEXEP1S NEXEP1V min=245   route="HIDRA;KOPAS;MUDOS;PASAS;PITAX" note="-"
+NEXEP   NEXEP1S NEXEP1V min=245   route="BERUX;HIDRA;KOPAS;MUDOS;PASAS;PETEK;PITAX;RIPEL" note="-"
 # RIVEM: sin tramos de aerovia en el AIP
-RIVEM   RIVEM1S RIVEM1V min=165   max=245   route="ADVAT;DIXIS" note="-"
+RIVEM   RIVEM1S RIVEM1V min=165   route="ADVAT;DIXIS" note="-"

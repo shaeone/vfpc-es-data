@@ -17,10 +17,9 @@ BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=95    route="LAVPA;N729;N
 BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=245   route="LAVPA;N729;N981" note="-"
 # HIE: Y611 <- ROSTA FL195-660 | Y611 -> URQUI FL145-660 | Z526 -> MERAN FL145-660
 HIE     HIE1N HIE1X HIE4B HIE6A dir=even   min=60    max=195   dests=GCHI  route="Y611;Z526" note="-"
-HIE     HIE1N HIE1X HIE4B HIE6A dir=even   min=195   max=305   dests=GCHI  route="ORVEK;Y611;Z526" note="-"
-HIE     HIE1N HIE1X HIE4B HIE6A dir=even   min=305   dests=GCHI  route="Y611;Z526" note="-"
+HIE     HIE1N HIE1X HIE4B HIE6A dir=even   min=195   dests=GCHI  route="ORVEK;Y611;Z526" note="-"
 HIE     HIE1N HIE1X HIE4B HIE6A dir=even   min=195   max=305   route="ORVEK;Y611;Z526" note="-"
-HIE     HIE1N HIE1X HIE4B HIE6A dir=even   min=305   route="ROSTA;Y611;Z526" note="-"
+HIE     HIE1N HIE1X HIE4B HIE6A dir=even   min=305   route="ORVEK;ROSTA;Y611;Z526" note="-"
 # LPC: sin tramos de aerovia en el AIP
 LPC     min=50    dests=GCLP,GCLB  note="-"
 # KONBA: N602 -> KASAS FL195-660 | N866 -> GURKA FL195-660

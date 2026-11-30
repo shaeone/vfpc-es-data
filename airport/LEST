@@ -157,11 +157,14 @@
         {
           "min": 245,
           "route": [
+            "BERUX",
             "HIDRA",
             "KOPAS",
             "MUDOS",
             "PASAS",
-            "PITAX"
+            "PETEK",
+            "PITAX",
+            "RIPEL"
           ]
         }
       ]
@@ -171,7 +174,6 @@
       "constraints": [
         {
           "min": 165,
-          "max": 245,
           "route": [
             "ADVAT",
             "DIXIS"

@@ -19,6 +19,7 @@
           "dir": "EVEN",
           "min": 245,
           "route": [
+            "CATON",
             "L150",
             "M985",
             "SOSAV",
@@ -40,6 +41,7 @@
           "dir": "ODD",
           "min": 245,
           "route": [
+            "CATON",
             "L150",
             "M985",
             "POBOS",
@@ -76,6 +78,7 @@
             "LEVS"
           ],
           "route": [
+            "CATON",
             "L150",
             "M985",
             "SOSAV",
@@ -116,6 +119,7 @@
             "LEXJ"
           ],
           "route": [
+            "CATON",
             "L150",
             "M985",
             "SOSAV",
@@ -152,6 +156,7 @@
             "LEAS"
           ],
           "route": [
+            "CATON",
             "L150",
             "M985",
             "SOSAV",
@@ -184,6 +189,7 @@
             "LELN"
           ],
           "route": [
+            "CATON",
             "L150",
             "M985",
             "SOSAV",
@@ -387,31 +393,6 @@
         {
           "dir": "EVEN",
           "min": 195,
-          "max": 245,
-          "dests": [
-            "LSZB",
-            "LFSB",
-            "LSZH",
-            "LSZS",
-            "LSZA",
-            "LSZR",
-            "LSZC",
-            "LSGS",
-            "LSTS",
-            "EDNY",
-            "LSGK",
-            "LSPM",
-            "LSMA"
-          ],
-          "route": [
-            "ARGOR",
-            "N608",
-            "N851"
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 245,
           "max": 365,
           "dests": [
             "LSZB",
@@ -429,15 +410,6 @@
             "LSMA"
           ],
           "route": [
-            "N608",
-            "N851"
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 195,
-          "max": 245,
-          "route": [
             "ARGOR",
             "N608",
             "N851"
@@ -445,8 +417,9 @@
         },
         {
           "dir": "EVEN",
-          "min": 245,
+          "min": 195,
           "route": [
+            "ARGOR",
             "N608",
             "N851"
           ]
@@ -578,6 +551,7 @@
             "LSMA"
           ],
           "route": [
+            "ARGOR",
             "BRUNO",
             "COMPI",
             "N608",
@@ -607,6 +581,7 @@
           "dir": "EVEN",
           "min": 245,
           "route": [
+            "ARGOR",
             "BRUNO",
             "COMPI",
             "N608",

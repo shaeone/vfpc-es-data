@@ -15,10 +15,9 @@ BIMBO   BIMBO2E BIMBO2F dir=even   min=195   route="LAVPA;N729;N981;Q206;UQ142" 
 BIMBO   BIMBO2E BIMBO2F dir=even   min=245   route="LAVPA;N729;N981" note="-"
 # HIE: Y611 <- ROSTA FL195-660 | Y611 -> URQUI FL145-660 | Z526 -> MERAN FL145-660
 HIE     HIE1E HIE1F    dir=even   min=195   max=305   route="ORVEK;Y611;Z526" note="-"
-HIE     HIE1E HIE1F    dir=even   min=305   route="Y611;Z526" note="-"
+HIE     HIE1E HIE1F    dir=even   min=195   route="ORVEK;Y611;Z526" note="-"
 HIE     HIE1E HIE1F    dir=even   min=70    max=195   dests=GCHI  route="Y611;Z526" note="-"
-HIE     HIE1E HIE1F    dir=even   min=195   max=305   dests=GCHI  route="ORVEK;Y611;Z526" note="-"
-HIE     HIE1E HIE1F    dir=even   min=305   dests=GCHI  route="Y611;Z526" note="-"
+HIE     HIE1E HIE1F    dir=even   min=195   dests=GCHI  route="ORVEK;Y611;Z526" note="-"
 # KONBA: N602 -> KASAS FL195-660 | N866 -> GURKA FL195-660
 KONBA   KONBA2E KONBA2F dir=even   min=195   max=460   route="N602;UN866" note="-"
 # KORAL: N871 <- LZR FL95-660
@@ -47,12 +46,11 @@ VASTO   VASTO1E VASTO1F dir=even   min=195   max=460   route="BAROK;NIDEB" note=
 FUFFU   FUFFU1E FUFFU1F dests=GCXO  note="-"
 # GDV: M660 -> ROTUM FL95-660 | N729 <- KASAS FL95-660 | N729 -> REMGI FL145-660 | N858 -> VASTO FL195-660 | N871 <- URQUI FL95-660 | N871 -> LZR FL95-660 | N873 <- LOMAS FL105-660 | N873 -> SAMAR FL195-660 | Q279 -> COSTI FL95-660 | T274 -> TFN FL95-660 | Z526 <- MERAN FL145-660
 GDV     GDV1E GDV1F    dir=odd    min=150   max=195   dests=GCFV  route="M660;N729;N858;N871;N873;Q279;T274" note="-"
-GDV     GDV1E GDV1F    dir=odd    min=195   max=305   dests=GCFV  route="BIPET;M660;N729;N858;N871;N873;Q279;T274" note="-"
-GDV     GDV1E GDV1F    dir=odd    min=305   dests=GCFV  route="M660;N729;N858;N871;N873;Q279;T274" note="-"
+GDV     GDV1E GDV1F    dir=odd    min=195   dests=GCFV  route="BIPET;M660;N729;N858;N871;N873;Q279;T274" note="-"
 GDV     GDV1E GDV1F    dir=odd    min=95    max=195   route="M660;N729;N858;N871;N873;Q279;T274" note="-"
+GDV     GDV1E GDV1F    dir=odd    min=195   route="BIPET;M660;N729;N858;N871;N873;Q279;T274" note="-"
 GDV     GDV1E GDV1F    dir=odd    min=195   max=305   route="BIPET;M660;N729;N858;N871;N873;Q279;T274" note="-"
-GDV     GDV1E GDV1F    dir=odd    min=305   route="M660;N729;N858;N871;N873;Q279;T274" note="-"
-GDV     GDV1E GDV1F    dir=odd    min=305   route="COSTI;M660;N729;N858;N871;N873;Q279;T274" note="-"
+GDV     GDV1E GDV1F    dir=odd    min=305   route="BIPET;COSTI;M660;N729;N858;N871;N873;Q279;T274" note="-"
 # MOROD: sin tramos de aerovia en el AIP
 MOROD   MOROD1E MOROD1F dir=even   min=50    dests=GCLA  note="-"
 # PELIN: sin tramos de aerovia en el AIP
@@ -63,5 +61,4 @@ TFS     dir=even   min=70    dests=GCGM  route="T770" note="-"
 DESUM   DESUM1E DESUM1F min=195   max=460   route="AKUDA" note="-"
 # KASAS: N602 <- KONBA FL195-660 | N602 -> TFN FL95-660 | N729 -> GDV FL95-660 | N729 <- GURKA FL95-660
 KASAS   KASAS2E KASAS2F min=95    max=145   route="N602;N729" note="-"
-KASAS   KASAS2E KASAS2F min=145   max=305   route="N602;N729;SAMAR" note="-"
-KASAS   KASAS2E KASAS2F min=305   route="N602;N729" note="-"
+KASAS   KASAS2E KASAS2F min=145   route="N602;N729;SAMAR" note="-"

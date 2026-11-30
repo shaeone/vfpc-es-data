@@ -15,8 +15,7 @@ BIMBO   BIMBO6T BIMBO6U dir=even   min=95    max=195   route="B18;LAVPA;N729;N98
 BIMBO   BIMBO6T BIMBO6U dir=even   min=245   route="LAVPA;N729;N981" note="-"
 # GDV: M660 -> ROTUM FL95-660 | N729 <- KASAS FL95-660 | N729 -> REMGI FL145-660 | N858 -> VASTO FL195-660 | N871 <- URQUI FL95-660 | N871 -> LZR FL95-660 | N873 <- LOMAS FL105-660 | N873 -> SAMAR FL195-660 | Q279 -> COSTI FL95-660 | T274 -> TFN FL95-660 | Z526 <- MERAN FL145-660
 GDV     GDV4T GDV4U    dir=odd    min=60    max=195   dests=GCFV  route="M660;N729;N858;N871;N873;Q279;T274" note="-"
-GDV     GDV4T GDV4U    dir=odd    min=195   max=305   dests=GCFV  route="BIPET;M660;N729;N858;N871;N873;Q279;T274" note="-"
-GDV     GDV4T GDV4U    dir=odd    min=305   dests=GCFV  route="M660;N729;N858;N871;N873;Q279;T274" note="-"
+GDV     GDV4T GDV4U    dir=odd    min=195   dests=GCFV  route="BIPET;M660;N729;N858;N871;N873;Q279;T274" note="-"
 # LPC: sin tramos de aerovia en el AIP
 LPC     dir=odd    min=60    dests=GCLB,GCLP  note="-"
 # KONBA: N602 -> KASAS FL195-660 | N866 -> GURKA FL195-660

@@ -21,7 +21,7 @@ INSUB   INSUB4E INSUB4F dir=odd    min=95    route="N856" note="-"
 # KABRE: sin tramos de aerovia en el AIP
 KABRE   KABRE4E KABRE4R dir=even   min=195   max=245   dests=LEMH,LESL  route="ELTAN" note="-"
 KABRE   KABRE4E KABRE4R dir=even   min=195   max=245   route="ELTAN" note="-"
-KABRE   KABRE4E KABRE4R dir=even   min=245   route="SOTAX" note="-"
+KABRE   KABRE4E KABRE4R dir=even   min=245   route="ELTAN;SOTAX" note="-"
 # LAMPA: sin tramos de aerovia en el AIP
 LAMPA   LAMPA4E LAMPA4F min=60    max=115   dests=LEPA,LESB  note="-"
 # MHN: M603 -> CDP FL95-660 | M603 <- MORSS FL115-660 | N851 -> ISTER FL195-660 | N851 <- PTC FL95-660 | N853 -> ELTAN FL95-660 | N853 <- MEROS FL95-660

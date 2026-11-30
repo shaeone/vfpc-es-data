@@ -202,25 +202,6 @@
         {
           "dir": "ODD",
           "min": 145,
-          "max": 245,
-          "dests": [
-            "LEBB",
-            "LEBG",
-            "LEPP",
-            "LERJ",
-            "LESO",
-            "LEVT",
-            "LEXJ"
-          ],
-          "route": [
-            "L110",
-            "N31",
-            "SLL"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 245,
           "max": 295,
           "dests": [
             "LEBB",
@@ -233,7 +214,8 @@
           ],
           "route": [
             "L110",
-            "N31"
+            "N31",
+            "SLL"
           ]
         },
         {
@@ -257,25 +239,6 @@
         {
           "dir": "ODD",
           "min": 145,
-          "max": 245,
-          "dests": [
-            "LEAS",
-            "LEVD",
-            "LELN",
-            "LPPR",
-            "LECO",
-            "LEST",
-            "LEVX"
-          ],
-          "route": [
-            "L110",
-            "N31",
-            "SLL"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 245,
           "max": 305,
           "dests": [
             "LEAS",
@@ -288,7 +251,8 @@
           ],
           "route": [
             "L110",
-            "N31"
+            "N31",
+            "SLL"
           ]
         },
         {
@@ -303,19 +267,10 @@
         {
           "dir": "ODD",
           "min": 145,
-          "max": 245,
           "route": [
             "L110",
             "N31",
             "SLL"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 245,
-          "route": [
-            "L110",
-            "N31"
           ]
         }
       ]

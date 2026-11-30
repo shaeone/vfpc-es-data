@@ -37,7 +37,7 @@ aeródromos españoles. No hay que tocar una línea de C++.
 
 ## Cobertura
 
-**46 aeródromos, 357 puntos de salida y 779 restricciones**, todos los que
+**46 aeródromos, 357 puntos de salida y 759 restricciones**, todos los que
 publican cartas SID en el AIP de ENAIRE (44 secciones AD 2; `LEPA`/`LESJ` son el
 mismo aeródromo).
 

@@ -22,6 +22,7 @@ ONUBA   ONUBA2Q ONUBA2S ONUBA2V dir=odd    route="N747" note="-"
 # SANTA: M744 -> ROSAL FL95-660 | M744 <- SVL FL95-660
 SANTA   SANTA2Q SANTA2S SANTA2V dir=even   max=55    route="M744" note="-"
 SANTA   SANTA2Q SANTA2S SANTA2V dir=even   min=55    max=145   route="M744;SVL" note="-"
-SANTA   SANTA2Q SANTA2S SANTA2V dir=even   min=145   route="M744" note="-"
+SANTA   SANTA2Q SANTA2S SANTA2V dir=even   min=145   max=245   route="M744" note="-"
+SANTA   SANTA2Q SANTA2S SANTA2V dir=even   min=245   route="M744;SVL" note="-"
 # OXACA: M30 <- HIJ FL145-660 | M30 -> PIMUR FL145-660 | N858 -> DIONY FL145-660 | N858 <- OSLEP FL195-660 | Z180 <- SVL FL145-660 | Z180 -> USIBA FL145-660
 OXACA   OXACA1Q OXACA1S dir=even   route="M30;N858;Z180" note="-"

@@ -10,9 +10,9 @@
 # NEXEP: sin tramos de aerovia en el AIP
 NEXEP   NEXEP1N NEXEP1U dir=even   min=165   max=195   route="BERUX" note="-"
 NEXEP   NEXEP1N NEXEP1U dir=even   min=195   max=245   route="BERUX;PETEK;RIPEL" note="-"
-NEXEP   NEXEP1N NEXEP1U dir=even   min=245   route="HIDRA;KOPAS;MUDOS;PASAS;PITAX" note="-"
+NEXEP   NEXEP1N NEXEP1U dir=even   min=245   route="BERUX;HIDRA;KOPAS;MUDOS;PASAS;PETEK;PITAX;RIPEL" note="-"
 # RIVEM: sin tramos de aerovia en el AIP
-RIVEM   RIVEM1N RIVEM1U dir=even   min=165   max=245   route="ADVAT;DIXIS" note="-"
+RIVEM   RIVEM1N RIVEM1U dir=even   min=165   route="ADVAT;DIXIS" note="-"
 # KORAV: N728 <- KORUL FL95-245 | N728 -> STG FL95-245
 KORAV   KORAV1N KORAV1U dir=even   route="N728" note="-"
 # MEGAT: P600 <- LOTEE FL95-245 | P600 -> STG FL95-245

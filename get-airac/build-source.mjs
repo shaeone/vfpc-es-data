@@ -205,21 +205,19 @@ function dctBands(from, to, acc, fraMinFL) {
     if (r.from !== from || r.to !== to || !r.available) continue;
     bands.push([r.minFL ?? 0, r.maxFL ?? 660]);
   }
-  if (bands.length) return { bands, note: "" };
-
   const o = fraDctRules(from).out;
   const i = fraDctRules(to).in;
   const outOk = o.allowed ? o.allowed.includes(to) : o.crossBorder === true;
   const inOk = i.allowed ? i.allowed.includes(from) : i.crossBorder === true;
-  if (!outOk || !inOk) return { bands: [], note: "" };
+  if (outOk && inOk) bands.push([fraMinFL, 660]);
 
   // El limite de nivel ya va en min/max de la fila, asi que no hace falta
   // aviso: si el vuelo cumple la banda, el plugin da OK. Solo se anota lo que
   // no se puede expresar con niveles: que el directo exige cruzar la frontera.
-  const note = o.allowed === null || i.allowed === null
+  const note = outOk && inOk && (o.allowed === null || i.allowed === null)
     ? `DCT ${to} solo en cruce de frontera (RAD 2B)`
     : "";
-  return { bands: [[fraMinFL, 660]], note };
+  return { bands, note };
 }
 
 // ------------------------------------------------------------------ lectura

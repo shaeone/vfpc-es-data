@@ -90,23 +90,11 @@
         {
           "dir": "EVEN",
           "min": 195,
-          "max": 305,
           "dests": [
             "GCHI"
           ],
           "route": [
             "ORVEK",
-            "Y611",
-            "Z526"
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 305,
-          "dests": [
-            "GCHI"
-          ],
-          "route": [
             "Y611",
             "Z526"
           ]
@@ -125,6 +113,7 @@
           "dir": "EVEN",
           "min": 305,
           "route": [
+            "ORVEK",
             "ROSTA",
             "Y611",
             "Z526"
