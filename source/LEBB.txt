@@ -26,3 +26,5 @@ AMTOS  dir=odd  min=95  route="L14"
 
 CALCE  dir=odd  min=75  max=335  dests=LECU,LEGT,LEMD,LETO,LEVS,LECO,LEST,LEVX,LEAS  route="M190"
 CALCE  dir=odd  min=75  route="M190"
+
+XIZCA	dir=even min=100 note=- 

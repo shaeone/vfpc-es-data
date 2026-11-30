@@ -343,7 +343,13 @@
       "constraints": [
         {
           "dir": "ODD",
-          "min": 145
+          "min": 145,
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
         },
         {
           "dir": "ODD",

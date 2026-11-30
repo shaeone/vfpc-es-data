@@ -357,6 +357,15 @@
           ]
         }
       ]
+    },
+    {
+      "point": "XIZCA",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 100
+        }
+      ]
     }
   ]
 }
