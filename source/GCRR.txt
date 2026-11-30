@@ -16,20 +16,22 @@ KEMEV   KEMEV3M KEMEV3N dir=odd    note="-"
 # KORAL: N871 <- LZR FL95-660
 KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=even   min=65    max=195   route="AMLOK;GLM" note="-"
 KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=even   min=65    max=195   route="G5" note="G5 no consta en el AIP ni en el RAD (solo carta SID)"
-KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=even   min=195   max=460   route="AMLOK;GLM" note="-"
-KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=even   min=195   max=460   route="UG5" note="UG5 no consta en el AIP ni en el RAD (solo carta SID)"
 KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=even   min=95    max=460   dests=GMAD  route="AMLOK;GLM" note="-"
 KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=odd    min=95    max=460   dests=GMAG  route="AMLOK;GLM" note="-"
+KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=even   min=195   max=460   route="AMLOK;GLM" note="-"
+KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=even   min=195   max=460   route="UG5" note="UG5 no consta en el AIP ni en el RAD (solo carta SID)"
 # LARYS: sin tramos de aerovia en el AIP
 LARYS   LARYS1M LARYS1N dir=even   min=90    dests=GCXO,GCLA,GCHI,GCGM  note="-"
 # LORPO: sin tramos de aerovia en el AIP
 LORPO   LORPO1N LORPO3M dir=even   min=90    dests=GCLB,GCLP,GCTS  note="-"
 # SAMAR: N873 <- GDV FL195-660
-SAMAR   SAMAR1Y SAMAR6M SAMAR8N dir=even   min=195   max=305   route="BEXAL;LIMAL;NEVTU" note="-"
+SAMAR   SAMAR1Y SAMAR6M SAMAR8N dir=even   min=195   max=305   route="BEXAL;NEVTU" note="-"
+SAMAR   SAMAR1Y SAMAR6M SAMAR8N dir=even   min=195   max=305   route="LIMAL" note="Cross GCD79D/W/T"
 SAMAR   SAMAR1Y SAMAR6M SAMAR8N dir=even   min=305   max=460   route="BEXAL;NEVTU" note="-"
 # SOTAD: sin tramos de aerovia en el AIP
 SOTAD   SOTAD3M SOTAD3N dir=odd    min=50    note="-"
 # TENDA: sin tramos de aerovia en el AIP
 TENDA   TENDA3N TENDA7M min=50    dests=GCFV  note="-"
 # VASTO: N858 <- GDV FL195-660
-VASTO   VASTO2Y VASTO7M VASTO8N dir=even   min=195   max=460   route="BAROK;NIDEB" note="-"
+VASTO   VASTO2Y VASTO7M VASTO8N dir=even   min=195   max=460   route="BAROK" note="VASTO DCT BAROK replaces SULAM DCT BAROK"
+VASTO   VASTO2Y VASTO7M VASTO8N dir=even   min=195   max=460   route="NIDEB" note="-"

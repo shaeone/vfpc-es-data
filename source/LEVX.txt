@@ -8,11 +8,12 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # NEXEP: sin tramos de aerovia en el AIP
-NEXEP   NEXEP1N NEXEP1U dir=even   min=165   max=195   route="BERUX" note="-"
-NEXEP   NEXEP1N NEXEP1U dir=even   min=195   max=245   route="BERUX;PETEK;RIPEL" note="-"
-NEXEP   NEXEP1N NEXEP1U dir=even   min=245   route="BERUX;HIDRA;KOPAS;MUDOS;PASAS;PETEK;PITAX;RIPEL" note="-"
+NEXEP   NEXEP1N NEXEP1U dir=even   min=165   max=195   route="BERUX" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+NEXEP   NEXEP1N NEXEP1U dir=even   min=195   max=245   route="BERUX;PETEK;RIPEL" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+NEXEP   NEXEP1N NEXEP1U dir=even   min=245   route="BERUX;PETEK;RIPEL" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+NEXEP   NEXEP1N NEXEP1U dir=even   min=245   route="HIDRA;KOPAS;MUDOS;PASAS;PITAX" note="-"
 # RIVEM: sin tramos de aerovia en el AIP
-RIVEM   RIVEM1N RIVEM1U dir=even   min=165   route="ADVAT;DIXIS" note="-"
+RIVEM   RIVEM1N RIVEM1U dir=even   min=165   route="ADVAT;DIXIS" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
 # KORAV: N728 <- KORUL FL95-245 | N728 -> STG FL95-245
 KORAV   KORAV1N KORAV1U dir=even   route="N728" note="-"
 # MEGAT: P600 <- LOTEE FL95-245 | P600 -> STG FL95-245
@@ -29,6 +30,7 @@ NARBO   NARBO1N NARBO1U dir=odd    note="-"
 DEMOS   DEMOS1N DEMOS1U dir=odd    min=55    max=245   route="GUNTI;KOMUT;LUTAK" note="-"
 DEMOS   DEMOS1N DEMOS1U dir=odd    min=245   route="ADVAT;GUNTI;KOMUT;KORUL;LOTEE;LUTAK;SOSOV" note="-"
 # STG: M190 <- ROXER FL95-245 | N725 -> LOMDA FL115-245 | N726 -> NARBO FL95-245 | N728 -> DEMOS FL95-245 | N728 <- KORAV FL95-245 | N733 -> ELTEP FL95-245 | P600 -> ASDEB FL95-245 | P600 <- MEGAT FL95-245
-STG     STG1N STG1U    min=115   max=195   route="N725;N726;N728;N733;P600" note="-"
-STG     STG1N STG1U    min=195   max=245   route="MUDOS;N725;N726;N728;N733;P600;PETEK;RETEN;RIPEL" note="-"
 STG     STG1N STG1U    min=95    max=195   route="N725;N726;N728;N733;P600" note="-"
+STG     STG1N STG1U    min=115   max=195   route="N725;N726;N728;N733;P600" note="-"
+STG     STG1N STG1U    min=195   max=245   route="MUDOS;PETEK;RETEN;RIPEL" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+STG     STG1N STG1U    min=195   max=245   route="N725;N726;N728;N733;P600" note="-"

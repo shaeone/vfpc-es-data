@@ -10,23 +10,23 @@
 # ARACO: sin tramos de aerovia en el AIP
 ARACO   ARACO1C ARACO1D ARACO1V ARACO1Y ARACO4B ARACO5A dir=even   min=60    max=195   dests=GCLA  note="-"
 # BIMBO: N729 -> GURKA FL95-660 | N981 -> PITAB FL195-660
-BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=95    max=195   route="LAVPA;N729;N981" note="-"
-BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=95    max=195   route="LAVPA;N729" note="-"
 BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=95    max=195   route="B18" note="B18 no consta en el AIP ni en el RAD (solo carta SID)"
+BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=95    max=195   route="LAVPA;N729" note="-"
+BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=95    max=195   route="LAVPA;N729;N981" note="-"
 BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=95    max=195   route="Q142" note="Q142 no consta en el AIP ni en el RAD (solo carta SID)"
-BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=195   max=245   route="LAVPA;UN729;UN981" note="-"
+BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=95    route="LAVPA;N729;N981" note="-"
 BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=195   max=245   route="LAVPA;N729;N981" note="-"
+BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=195   max=245   route="LAVPA;UN729;UN981" note="-"
 BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=195   max=245   route="UN745" note="UN745 no consta en el AIP desde BIMBO ni en el RAD"
 BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=195   max=245   route="UZ9" note="UZ9 no consta en el AIP ni en el RAD (solo carta SID)"
 BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=195   route="LAVPA;N729;N981" note="-"
 BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=195   route="Q206" note="Q206 no consta en el AIP ni en el RAD (solo carta SID)"
 BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=195   route="UQ142" note="UQ142 no consta en el AIP ni en el RAD (solo carta SID)"
-BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=95    route="LAVPA;N729;N981" note="-"
 BIMBO   BIMBO1C BIMBO1D BIMBO5B BIMBO8A dir=even   min=245   route="LAVPA;N729;N981" note="-"
 # HIE: Y611 <- ROSTA FL195-660 | Y611 -> URQUI FL145-660 | Z526 -> MERAN FL145-660
 HIE     HIE1N HIE1X HIE4B HIE6A dir=even   min=60    max=195   dests=GCHI  route="Y611;Z526" note="-"
-HIE     HIE1N HIE1X HIE4B HIE6A dir=even   min=195   dests=GCHI  route="ORVEK;Y611;Z526" note="-"
 HIE     HIE1N HIE1X HIE4B HIE6A dir=even   min=195   max=305   route="ORVEK;Y611;Z526" note="-"
+HIE     HIE1N HIE1X HIE4B HIE6A dir=even   min=195   dests=GCHI  route="ORVEK;Y611;Z526" note="-"
 HIE     HIE1N HIE1X HIE4B HIE6A dir=even   min=305   route="ORVEK;ROSTA;Y611;Z526" note="-"
 # LPC: sin tramos de aerovia en el AIP
 LPC     min=50    dests=GCLP,GCLB  note="-"
@@ -37,25 +37,26 @@ KOPUD   KOPUD1C KOPUD1D KOPUD2A KOPUD2B dir=even   min=50    dests=GCFV  note="-
 # KORAL: N871 <- LZR FL95-660
 KORAL   KORAL1A KORAL1C KORAL1D KORAL8B dir=even   min=65    max=195   route="AMLOK;GLM" note="-"
 KORAL   KORAL1A KORAL1C KORAL1D KORAL8B dir=even   min=65    max=195   route="G5" note="G5 no consta en el AIP ni en el RAD (solo carta SID)"
-KORAL   KORAL1A KORAL1C KORAL1D KORAL8B dir=even   min=195   max=460   route="AMLOK;GLM" note="-"
-KORAL   KORAL1A KORAL1C KORAL1D KORAL8B dir=even   min=195   max=460   route="UG5" note="UG5 no consta en el AIP ni en el RAD (solo carta SID)"
 KORAL   KORAL1A KORAL1C KORAL1D KORAL8B dir=even   min=95    max=460   dests=GMAD  route="AMLOK;GLM" note="-"
 KORAL   KORAL1A KORAL1C KORAL1D KORAL8B dir=odd    min=95    max=460   dests=GMAG  route="AMLOK;GLM" note="-"
+KORAL   KORAL1A KORAL1C KORAL1D KORAL8B dir=even   min=195   max=460   route="AMLOK;GLM" note="-"
+KORAL   KORAL1A KORAL1C KORAL1D KORAL8B dir=even   min=195   max=460   route="UG5" note="UG5 no consta en el AIP ni en el RAD (solo carta SID)"
 # ODEGI: N873 -> LOMAS FL105-660 | N873 <- UDATI FL105-660 | Z27 -> BIPET FL195-660 | Z353 <- ROTUM FL105-660
 ODEGI   ODEGI1L ODEGI1X ODEGI3A ODEGI3B dir=even   min=105   dests=A,B,C,D,F,G,H,I,J,K,M,N,O,P,Q,R,S,T,V,W,X,Y,Z  route="N873;Z27" note="-"
 ODEGI   ODEGI1L ODEGI1X ODEGI3A ODEGI3B dir=even   min=195   dests=A,B,C,D,F,G,H,I,J,K,M,N,O,P,Q,R,S,T,V,W,X,Y,Z  route="N873;Z27" note="-"
 # RASEP: sin tramos de aerovia en el AIP
 RASEP   RASEP1C RASEP1D RASEP2B RASEP3A dir=odd    min=60    dests=GCRR  note="-"
 # REMGI: N728 -> CABOJ FL95-660 | N728 <- LOMAS FL95-660 | N729 -> DEREV FL145-660 | N729 <- GDV FL145-660
+REMGI   REMGI1L REMGI1X REMGI3A REMGI3B dir=odd    min=95    dests=A,B,C,D,F,G,H,I,J,K,M,N,O,P,Q,R,S,T,V,W,X,Y,Z  route="N728;N729" note="-"
 REMGI   REMGI1L REMGI1X REMGI3A REMGI3B dir=odd    min=145   max=305   dests=A,B,C,D,F,G,H,I,J,K,M,N,O,P,Q,R,S,T,V,W,X,Y,Z  route="N728;N729" note="-"
 REMGI   REMGI1L REMGI1X REMGI3A REMGI3B dir=odd    min=145   max=305   dests=A,B,C,D,F,G,H,I,J,K,M,N,O,P,Q,R,S,T,V,W,X,Y,Z  route="N857" note="N857 no consta en el AIP desde REMGI ni en el RAD"
+REMGI   REMGI1L REMGI1X REMGI3A REMGI3B dir=odd    min=145   dests=A,B,C,D,F,G,H,I,J,K,M,N,O,P,Q,R,S,T,V,W,X,Y,Z  route="N728;N729" note="-"
 REMGI   REMGI1L REMGI1X REMGI3A REMGI3B dir=odd    min=305   dests=A,B,C,D,F,G,H,I,J,K,M,N,O,P,Q,R,S,T,V,W,X,Y,Z  route="DEREV;N728;N729" note="-"
 REMGI   REMGI1L REMGI1X REMGI3A REMGI3B dir=odd    min=305   dests=A,B,C,D,F,G,H,I,J,K,M,N,O,P,Q,R,S,T,V,W,X,Y,Z  route="N728;N729" note="-"
 REMGI   REMGI1L REMGI1X REMGI3A REMGI3B dir=odd    min=305   dests=A,B,C,D,F,G,H,I,J,K,M,N,O,P,Q,R,S,T,V,W,X,Y,Z  route="N857" note="N857 no consta en el AIP desde REMGI ni en el RAD"
-REMGI   REMGI1L REMGI1X REMGI3A REMGI3B dir=odd    min=145   dests=A,B,C,D,F,G,H,I,J,K,M,N,O,P,Q,R,S,T,V,W,X,Y,Z  route="N728;N729" note="-"
-REMGI   REMGI1L REMGI1X REMGI3A REMGI3B dir=odd    min=95    dests=A,B,C,D,F,G,H,I,J,K,M,N,O,P,Q,R,S,T,V,W,X,Y,Z  route="N728;N729" note="-"
 # SAMAR: N873 <- GDV FL195-660
-SAMAR   SAMAR1H SAMAR1X SAMAR6B SAMAR9A dir=even   min=195   max=305   route="BEXAL;LIMAL;NEVTU" note="-"
+SAMAR   SAMAR1H SAMAR1X SAMAR6B SAMAR9A dir=even   min=195   max=305   route="BEXAL;NEVTU" note="-"
+SAMAR   SAMAR1H SAMAR1X SAMAR6B SAMAR9A dir=even   min=195   max=305   route="LIMAL" note="Cross GCD79D/W/T"
 SAMAR   SAMAR1H SAMAR1X SAMAR6B SAMAR9A dir=even   min=305   max=460   route="BEXAL;NEVTU" note="-"
 # SARAY: sin tramos de aerovia en el AIP
 SARAY   SARAY1C SARAY1D SARAY1F SARAY2B SARAY3A SARAY9A dir=even   min=195   note="-"
@@ -66,7 +67,8 @@ LOMAS   LOMAS1C LOMAS1D LOMAS2A LOMAS2B dir=even   min=60    max=105   dests=GCT
 # MOVAS: sin tramos de aerovia en el AIP
 MOVAS   MOVAS1B MOVAS2A MOVAS2C MOVAS2D dir=even   min=60    dests=GCGM  note="-"
 # VASTO: N858 <- GDV FL195-660
-VASTO   VASTO1C VASTO1D VASTO6B VASTO9A dir=even   min=195   max=460   route="BAROK;NIDEB" note="-"
+VASTO   VASTO1C VASTO1D VASTO6B VASTO9A dir=even   min=195   max=460   route="BAROK" note="VASTO DCT BAROK replaces SULAM DCT BAROK"
+VASTO   VASTO1C VASTO1D VASTO6B VASTO9A dir=even   min=195   max=460   route="NIDEB" note="-"
 # COSTI: Q279 <- GDV FL95-660
 COSTI   COSTI1L COSTI1X COSTI5A COSTI5B note="-"
 # XORBO: sin tramos de aerovia en el AIP

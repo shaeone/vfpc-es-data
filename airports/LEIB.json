@@ -136,10 +136,6 @@
           "dir": "EVEN",
           "min": 195,
           "max": 245,
-          "dests": [
-            "LEMH",
-            "LESL"
-          ],
           "route": [
             "ELTAN"
           ]
@@ -148,6 +144,10 @@
           "dir": "EVEN",
           "min": 195,
           "max": 245,
+          "dests": [
+            "LEMH",
+            "LESL"
+          ],
           "route": [
             "ELTAN"
           ]
@@ -195,6 +195,17 @@
         {
           "dir": "ODD",
           "min": 95,
+          "max": 175,
+          "dests": [
+            "LEVC"
+          ],
+          "route": [
+            "M134"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
           "max": 315,
           "dests": [
             "LECU",
@@ -219,17 +230,6 @@
             "LESO",
             "LEVT",
             "LEXJ"
-          ],
-          "route": [
-            "M134"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 95,
-          "max": 175,
-          "dests": [
-            "LEVC"
           ],
           "route": [
             "M134"

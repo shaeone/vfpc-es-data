@@ -112,14 +112,6 @@
           "min": 105,
           "max": 195,
           "route": [
-            "L112"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 105,
-          "max": 195,
-          "route": [
             "B112"
           ],
           "alerts": [
@@ -127,6 +119,14 @@
               "warn": true,
               "note": "B112 no consta en el AIP ni en el RAD (solo carta SID)"
             }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 105,
+          "max": 195,
+          "route": [
+            "L112"
           ]
         },
         {
@@ -147,14 +147,6 @@
           "min": 105,
           "max": 195,
           "route": [
-            "L112"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 105,
-          "max": 195,
-          "route": [
             "B112"
           ],
           "alerts": [
@@ -162,6 +154,14 @@
               "warn": true,
               "note": "B112 no consta en el AIP ni en el RAD (solo carta SID)"
             }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 105,
+          "max": 195,
+          "route": [
+            "L112"
           ]
         },
         {

@@ -106,6 +106,12 @@
           "max": 195,
           "route": [
             "BERUX"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
           ]
         },
         {
@@ -115,19 +121,36 @@
             "BERUX",
             "PETEK",
             "RIPEL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
           ]
         },
         {
           "min": 245,
           "route": [
             "BERUX",
+            "PETEK",
+            "RIPEL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "min": 245,
+          "route": [
             "HIDRA",
             "KOPAS",
             "MUDOS",
             "PASAS",
-            "PETEK",
-            "PITAX",
-            "RIPEL"
+            "PITAX"
           ]
         }
       ]
@@ -140,6 +163,12 @@
           "route": [
             "ADVAT",
             "DIXIS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
           ]
         }
       ]

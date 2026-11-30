@@ -9,7 +9,8 @@
 
 # MAVOS: M30 <- LOTEE FL95-245 | M30 -> VES FL95-245 | N480 <- BALDA FL145-245
 MAVOS   MAVOS1M MAVOS1N dir=even   max=145   route="M30" note="-"
-MAVOS   MAVOS1M MAVOS1N dir=even   min=145   max=245   route="KORUL;M30" note="-"
+MAVOS   MAVOS1M MAVOS1N dir=even   min=145   max=245   route="KORUL" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+MAVOS   MAVOS1M MAVOS1N dir=even   min=145   max=245   route="M30" note="-"
 MAVOS   MAVOS1M MAVOS1N dir=even   min=245   route="M30" note="-"
 # AMAKA: M190 <- LASKU FL95-245 | M190 -> VES FL95-245
 AMAKA   AMAKA1M AMAKA1N AMAKA2E AMAKA3F dir=even   route="M190" note="-"

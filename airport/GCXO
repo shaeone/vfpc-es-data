@@ -21,9 +21,13 @@
           "min": 95,
           "max": 195,
           "route": [
-            "LAVPA",
-            "N729",
-            "N981"
+            "B18"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "B18 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
           ]
         },
         {
@@ -40,13 +44,9 @@
           "min": 95,
           "max": 195,
           "route": [
-            "B18"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "B18 no consta en el AIP ni en el RAD (solo carta SID)"
-            }
+            "LAVPA",
+            "N729",
+            "N981"
           ]
         },
         {
@@ -78,8 +78,8 @@
           "max": 245,
           "route": [
             "LAVPA",
-            "UN729",
-            "UN981"
+            "N729",
+            "N981"
           ]
         },
         {
@@ -88,8 +88,8 @@
           "max": 245,
           "route": [
             "LAVPA",
-            "N729",
-            "N981"
+            "UN729",
+            "UN981"
           ]
         },
         {
@@ -179,12 +179,9 @@
         },
         {
           "dir": "ODD",
-          "min": 195,
-          "dests": [
-            "GCFV"
-          ],
+          "min": 95,
+          "max": 195,
           "route": [
-            "BIPET",
             "M660",
             "N729",
             "N858",
@@ -210,36 +207,128 @@
         },
         {
           "dir": "ODD",
-          "min": 195,
-          "route": [
-            "BIPET",
-            "M660",
-            "N729",
-            "N858",
-            "N871",
-            "N873",
-            "Q279",
-            "T274"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 95,
-          "max": 195,
-          "route": [
-            "M660",
-            "N729",
-            "N858",
-            "N871",
-            "N873",
-            "Q279",
-            "T274"
-          ]
-        },
-        {
-          "dir": "ODD",
           "min": 145,
           "max": 195,
+          "route": [
+            "M660",
+            "N729",
+            "N858",
+            "N871",
+            "N873",
+            "Q279",
+            "T274"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 195,
+          "max": 305,
+          "route": [
+            "BIPET"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Cross GCD79B/C/N/E/T"
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 195,
+          "max": 305,
+          "route": [
+            "M660",
+            "N729",
+            "N858",
+            "N871",
+            "N873",
+            "Q279",
+            "T274"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 195,
+          "max": 305,
+          "dests": [
+            "GCFV"
+          ],
+          "route": [
+            "BIPET"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Cross GCD79B/C/N/E/T"
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 195,
+          "max": 305,
+          "dests": [
+            "GCFV"
+          ],
+          "route": [
+            "M660",
+            "N729",
+            "N858",
+            "N871",
+            "N873",
+            "Q279",
+            "T274"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 305,
+          "route": [
+            "BIPET"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Cross GCD79B/C/N/E/T"
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 305,
+          "route": [
+            "M660",
+            "N729",
+            "N858",
+            "N871",
+            "N873",
+            "Q279",
+            "T274"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 305,
+          "dests": [
+            "GCFV"
+          ],
+          "route": [
+            "BIPET"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Cross GCD79B/C/N/E/T"
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 305,
+          "dests": [
+            "GCFV"
+          ],
           "route": [
             "M660",
             "N729",
@@ -270,26 +359,6 @@
       "constraints": [
         {
           "dir": "EVEN",
-          "min": 195,
-          "max": 305,
-          "route": [
-            "ORVEK",
-            "Y611",
-            "Z526"
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 305,
-          "route": [
-            "ORVEK",
-            "ROSTA",
-            "Y611",
-            "Z526"
-          ]
-        },
-        {
-          "dir": "EVEN",
           "min": 70,
           "max": 195,
           "dests": [
@@ -303,11 +372,31 @@
         {
           "dir": "EVEN",
           "min": 195,
+          "max": 305,
+          "route": [
+            "ORVEK",
+            "Y611",
+            "Z526"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
           "dests": [
             "GCHI"
           ],
           "route": [
             "ORVEK",
+            "Y611",
+            "Z526"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 305,
+          "route": [
+            "ORVEK",
+            "ROSTA",
             "Y611",
             "Z526"
           ]
@@ -356,29 +445,6 @@
         },
         {
           "dir": "EVEN",
-          "min": 195,
-          "max": 460,
-          "route": [
-            "AMLOK",
-            "GLM"
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 195,
-          "max": 460,
-          "route": [
-            "UG5"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "UG5 no consta en el AIP ni en el RAD (solo carta SID)"
-            }
-          ]
-        },
-        {
-          "dir": "EVEN",
           "min": 95,
           "max": 460,
           "dests": [
@@ -399,6 +465,29 @@
           "route": [
             "AMLOK",
             "GLM"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
+            "AMLOK",
+            "GLM"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
+            "UG5"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "UG5 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
           ]
         }
       ]
@@ -424,8 +513,21 @@
           "max": 305,
           "route": [
             "BEXAL",
-            "LIMAL",
             "NEVTU"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 305,
+          "route": [
+            "LIMAL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Cross GCD79D/W/T"
+            }
           ]
         },
         {
@@ -468,7 +570,20 @@
           "min": 195,
           "max": 460,
           "route": [
-            "BAROK",
+            "BAROK"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "VASTO DCT BAROK replaces SULAM DCT BAROK"
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
             "NIDEB"
           ]
         }

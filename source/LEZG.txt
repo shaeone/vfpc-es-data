@@ -19,4 +19,7 @@ PONEN   PONEN1B PONEN2A route="N870;T600" note="-"
 CMA     CMA2E CMA3D    dir=odd    route="M176;Z596" note="-"
 # ALEPO: N10 <- NOLSA FL85-660 | N10 -> VASUM FL85-660 | N857 <- NOLSA FL85-660 | N857 -> VASUM FL85-660
 ALEPO   ALEPO2B        max=155   route="N10;N857" note="-"
-ALEPO   ALEPO2B        min=155   route="DGO;N10;N857" note="-"
+ALEPO   ALEPO2B        min=155   max=245   route="DGO" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+ALEPO   ALEPO2B        min=155   max=245   route="N10;N857" note="-"
+ALEPO   ALEPO2B        min=245   route="DGO" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+ALEPO   ALEPO2B        min=245   route="N10;N857" note="-"

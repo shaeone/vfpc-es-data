@@ -54,10 +54,107 @@
         },
         {
           "min": 155,
+          "max": 195,
           "route": [
-            "ALEPO",
+            "ALEPO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "min": 155,
+          "max": 195,
+          "route": [
+            "L176",
+            "N725",
+            "N867",
+            "N976",
+            "T429"
+          ]
+        },
+        {
+          "min": 155,
+          "max": 245,
+          "route": [
+            "ALEPO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "min": 155,
+          "max": 245,
+          "route": [
             "L176",
             "L866",
+            "N725",
+            "N858",
+            "N867",
+            "N976",
+            "T429"
+          ]
+        },
+        {
+          "min": 195,
+          "max": 245,
+          "route": [
+            "ALEPO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "min": 195,
+          "max": 245,
+          "route": [
+            "L176",
+            "N725",
+            "N858",
+            "N867",
+            "N976",
+            "T429"
+          ]
+        },
+        {
+          "min": 245,
+          "route": [
+            "ALEPO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "min": 245,
+          "route": [
+            "L176",
+            "L866",
+            "N725",
+            "N858",
+            "N867",
+            "N976",
+            "T429"
+          ]
+        },
+        {
+          "min": 245,
+          "route": [
+            "L176",
             "N725",
             "N858",
             "N867",

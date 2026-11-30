@@ -10,6 +10,12 @@
           "max": 195,
           "route": [
             "BERUX"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
           ]
         },
         {
@@ -20,6 +26,12 @@
             "BERUX",
             "PETEK",
             "RIPEL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
           ]
         },
         {
@@ -27,13 +39,25 @@
           "min": 245,
           "route": [
             "BERUX",
+            "PETEK",
+            "RIPEL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 245,
+          "route": [
             "HIDRA",
             "KOPAS",
             "MUDOS",
             "PASAS",
-            "PETEK",
-            "PITAX",
-            "RIPEL"
+            "PITAX"
           ]
         }
       ]
@@ -47,6 +71,12 @@
           "route": [
             "ADVAT",
             "DIXIS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
           ]
         }
       ]
@@ -147,6 +177,17 @@
       "point": "STG",
       "constraints": [
         {
+          "min": 95,
+          "max": 195,
+          "route": [
+            "N725",
+            "N726",
+            "N728",
+            "N733",
+            "P600"
+          ]
+        },
+        {
           "min": 115,
           "max": 195,
           "route": [
@@ -162,19 +203,20 @@
           "max": 245,
           "route": [
             "MUDOS",
-            "N725",
-            "N726",
-            "N728",
-            "N733",
-            "P600",
             "PETEK",
             "RETEN",
             "RIPEL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
           ]
         },
         {
-          "min": 95,
-          "max": 195,
+          "min": 195,
+          "max": 245,
           "route": [
             "N725",
             "N726",

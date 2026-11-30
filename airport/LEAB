@@ -36,8 +36,97 @@
         },
         {
           "min": 75,
+          "max": 95,
           "route": [
-            "CATON",
+            "CATON"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "min": 75,
+          "max": 245,
+          "route": [
+            "CATON"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "min": 75,
+          "max": 245,
+          "route": [
+            "L150",
+            "M985",
+            "Z224"
+          ]
+        },
+        {
+          "min": 95,
+          "max": 145,
+          "route": [
+            "CATON"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "min": 95,
+          "max": 145,
+          "route": [
+            "M985",
+            "Z224"
+          ]
+        },
+        {
+          "min": 145,
+          "max": 245,
+          "route": [
+            "CATON"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "min": 145,
+          "max": 245,
+          "route": [
+            "L150",
+            "M985",
+            "Z224"
+          ]
+        },
+        {
+          "min": 245,
+          "route": [
+            "CATON"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "min": 245,
+          "route": [
             "L150",
             "M985",
             "Z224"

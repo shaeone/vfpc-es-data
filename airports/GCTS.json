@@ -9,9 +9,13 @@
           "min": 95,
           "max": 195,
           "route": [
-            "LAVPA",
-            "N729",
-            "N981"
+            "B18"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "B18 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
           ]
         },
         {
@@ -28,13 +32,9 @@
           "min": 95,
           "max": 195,
           "route": [
-            "B18"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "B18 no consta en el AIP ni en el RAD (solo carta SID)"
-            }
+            "LAVPA",
+            "N729",
+            "N981"
           ]
         },
         {
@@ -67,7 +67,7 @@
           "route": [
             "LAVPA",
             "N729",
-            "UN981"
+            "N981"
           ]
         },
         {
@@ -77,7 +77,7 @@
           "route": [
             "LAVPA",
             "N729",
-            "N981"
+            "UN981"
           ]
         },
         {
@@ -159,6 +159,18 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "min": 70,
+          "max": 195,
+          "dests": [
+            "GCHI"
+          ],
+          "route": [
+            "Y611",
+            "Z526"
+          ]
+        },
+        {
+          "dir": "EVEN",
           "min": 195,
           "max": 305,
           "route": [
@@ -172,18 +184,6 @@
           "min": 195,
           "route": [
             "ORVEK",
-            "Y611",
-            "Z526"
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 70,
-          "max": 195,
-          "dests": [
-            "GCHI"
-          ],
-          "route": [
             "Y611",
             "Z526"
           ]
@@ -244,29 +244,6 @@
         },
         {
           "dir": "EVEN",
-          "min": 195,
-          "max": 460,
-          "route": [
-            "AMLOK",
-            "GLM"
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 195,
-          "max": 460,
-          "route": [
-            "UG5"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "UG5 no consta en el AIP ni en el RAD (solo carta SID)"
-            }
-          ]
-        },
-        {
-          "dir": "EVEN",
           "min": 95,
           "max": 460,
           "dests": [
@@ -287,6 +264,29 @@
           "route": [
             "AMLOK",
             "GLM"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
+            "AMLOK",
+            "GLM"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
+            "UG5"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "UG5 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
           ]
         }
       ]
@@ -379,6 +379,39 @@
       "constraints": [
         {
           "dir": "ODD",
+          "min": 95,
+          "dests": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T",
+            "V",
+            "W",
+            "X",
+            "Y",
+            "Z"
+          ],
+          "route": [
+            "N728",
+            "N729"
+          ]
+        },
+        {
+          "dir": "ODD",
           "min": 145,
           "max": 305,
           "dests": [
@@ -448,6 +481,39 @@
               "warn": true,
               "note": "N857 no consta en el AIP desde REMGI ni en el RAD"
             }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 145,
+          "dests": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T",
+            "V",
+            "W",
+            "X",
+            "Y",
+            "Z"
+          ],
+          "route": [
+            "N728",
+            "N729"
           ]
         },
         {
@@ -554,72 +620,6 @@
               "note": "N857 no consta en el AIP desde REMGI ni en el RAD"
             }
           ]
-        },
-        {
-          "dir": "ODD",
-          "min": 95,
-          "dests": [
-            "A",
-            "B",
-            "C",
-            "D",
-            "F",
-            "G",
-            "H",
-            "I",
-            "J",
-            "K",
-            "M",
-            "N",
-            "O",
-            "P",
-            "Q",
-            "R",
-            "S",
-            "T",
-            "V",
-            "W",
-            "X",
-            "Y",
-            "Z"
-          ],
-          "route": [
-            "N728",
-            "N729"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 145,
-          "dests": [
-            "A",
-            "B",
-            "C",
-            "D",
-            "F",
-            "G",
-            "H",
-            "I",
-            "J",
-            "K",
-            "M",
-            "N",
-            "O",
-            "P",
-            "Q",
-            "R",
-            "S",
-            "T",
-            "V",
-            "W",
-            "X",
-            "Y",
-            "Z"
-          ],
-          "route": [
-            "N728",
-            "N729"
-          ]
         }
       ]
     },
@@ -632,8 +632,21 @@
           "max": 305,
           "route": [
             "BEXAL",
-            "LIMAL",
             "NEVTU"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 305,
+          "route": [
+            "LIMAL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Cross GCD79D/W/T"
+            }
           ]
         },
         {
@@ -664,7 +677,20 @@
           "min": 195,
           "max": 460,
           "route": [
-            "BAROK",
+            "BAROK"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "VASTO DCT BAROK replaces SULAM DCT BAROK"
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
             "NIDEB"
           ]
         }
@@ -685,6 +711,20 @@
       "constraints": [
         {
           "dir": "ODD",
+          "min": 95,
+          "max": 195,
+          "route": [
+            "M660",
+            "N729",
+            "N858",
+            "N871",
+            "N873",
+            "Q279",
+            "T274"
+          ]
+        },
+        {
+          "dir": "ODD",
           "min": 150,
           "max": 195,
           "dests": [
@@ -703,39 +743,22 @@
         {
           "dir": "ODD",
           "min": 195,
-          "dests": [
-            "GCFV"
+          "max": 305,
+          "route": [
+            "BIPET"
           ],
-          "route": [
-            "BIPET",
-            "M660",
-            "N729",
-            "N858",
-            "N871",
-            "N873",
-            "Q279",
-            "T274"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 95,
-          "max": 195,
-          "route": [
-            "M660",
-            "N729",
-            "N858",
-            "N871",
-            "N873",
-            "Q279",
-            "T274"
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Cross GCD79B/C/N/E/T"
+            }
           ]
         },
         {
           "dir": "ODD",
           "min": 195,
+          "max": 305,
           "route": [
-            "BIPET",
             "M660",
             "N729",
             "N858",
@@ -749,8 +772,27 @@
           "dir": "ODD",
           "min": 195,
           "max": 305,
+          "dests": [
+            "GCFV"
+          ],
           "route": [
-            "BIPET",
+            "BIPET"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Cross GCD79B/C/N/E/T"
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 195,
+          "max": 305,
+          "dests": [
+            "GCFV"
+          ],
+          "route": [
             "M660",
             "N729",
             "N858",
@@ -764,8 +806,65 @@
           "dir": "ODD",
           "min": 305,
           "route": [
-            "BIPET",
+            "BIPET"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Cross GCD79B/C/N/E/T"
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 305,
+          "route": [
             "COSTI",
+            "M660",
+            "N729",
+            "N858",
+            "N871",
+            "N873",
+            "Q279",
+            "T274"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 305,
+          "route": [
+            "M660",
+            "N729",
+            "N858",
+            "N871",
+            "N873",
+            "Q279",
+            "T274"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 305,
+          "dests": [
+            "GCFV"
+          ],
+          "route": [
+            "BIPET"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Cross GCD79B/C/N/E/T"
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 305,
+          "dests": [
+            "GCFV"
+          ],
+          "route": [
             "M660",
             "N729",
             "N858",

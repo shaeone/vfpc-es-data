@@ -37,7 +37,7 @@ aeródromos españoles. No hay que tocar una línea de C++.
 
 ## Cobertura
 
-**46 aeródromos, 357 puntos de salida y 826 restricciones**, todos los que
+**46 aeródromos, 357 puntos de salida y 922 restricciones**, todos los que
 publican cartas SID en el AIP de ENAIRE (44 secciones AD 2; `LEPA`/`LESJ` son el
 mismo aeródromo).
 
@@ -56,7 +56,15 @@ Queda aviso (`WRN`) en lo que no consta ni en el AIP ni en el RAD: las aerovías
 que solo aparecen en cartas SID o en la red del país vecino (`G5`/`UG5`, `B112`,
 `N985`, `R42`, `Q142`, `Q206`, `UZ9`, `B18`...) y, si apareciera, cualquier
 directo que el RAD no publique. Un directo confirmado por 3B o por las listas
-de 2B va siempre con `note=-`.
+de 2B va sin aviso; solo lleva `note` si el RAD publica un *remark* operativo en
+esa fila.
+
+Los `note` de los directos reproducen los `Remarks` del RAD que aportan algo al
+vuelo: el permiso para entrar o salir de FRA al cruzar el límite superior del
+DCT, los cruces de áreas (`Cross GCD79B/C/N/E/T`), sustituciones de rutas
+(`VASTO DCT BAROK replaces SULAM DCT BAROK`), etc. El texto de conectividad FRA
+que ocupa párrafos enteros en el RAD se descarta para que la nota quepa en el
+plugin.
 
 Las aerovías que el AIP solo publica **de entrada** al punto de salida se
 eliminan: no son continuaciones válidas de una SID. La única excepción son las

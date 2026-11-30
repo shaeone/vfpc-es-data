@@ -24,5 +24,6 @@ RISPO   RISPO1A RISPO1B RISPO1X RISPO1Y RISPO2S RISPO2T dir=even   min=95    max
 RISPO   RISPO1A RISPO1B RISPO1X RISPO1Y RISPO2S RISPO2T dir=even   min=245   route="M143;TOSGA" note="-"
 # VADAT: N860 -> GONZA FL95-660 | N860 <- AMR FL95-660
 VADAT   VADAT1T VADAT2A VADAT2B VADAT2S dir=odd    min=95    max=145   route="N860" note="-"
-VADAT   VADAT1T VADAT2A VADAT2B VADAT2S dir=odd    min=145   max=245   route="GONZA;N860" note="-"
+VADAT   VADAT1T VADAT2A VADAT2B VADAT2S dir=odd    min=145   max=245   route="GONZA" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+VADAT   VADAT1T VADAT2A VADAT2B VADAT2S dir=odd    min=145   max=245   route="N860" note="-"
 VADAT   VADAT1T VADAT2A VADAT2B VADAT2S dir=odd    min=245   route="N860" note="-"

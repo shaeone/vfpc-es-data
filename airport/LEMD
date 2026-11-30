@@ -6,7 +6,17 @@
       "constraints": [
         {
           "dir": "EVEN",
-          "min": 115,
+          "min": 95,
+          "max": 345,
+          "dests": [
+            "LEBB",
+            "LEBG",
+            "LEPP",
+            "LERJ",
+            "LESO",
+            "LEVT",
+            "LEXJ"
+          ],
           "route": [
             "N858",
             "N865",
@@ -43,17 +53,7 @@
         },
         {
           "dir": "EVEN",
-          "min": 95,
-          "max": 345,
-          "dests": [
-            "LEBB",
-            "LEBG",
-            "LEPP",
-            "LERJ",
-            "LESO",
-            "LEVT",
-            "LEXJ"
-          ],
+          "min": 115,
           "route": [
             "N858",
             "N865",
@@ -65,6 +65,26 @@
     {
       "point": "RBO",
       "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 115,
+          "max": 345,
+          "dests": [
+            "LEBB",
+            "LEBG",
+            "LEPP",
+            "LERJ",
+            "LESO",
+            "LEVT",
+            "LEXJ"
+          ],
+          "route": [
+            "L150",
+            "L184",
+            "N867",
+            "N870"
+          ]
+        },
         {
           "dir": "EVEN",
           "min": 115,
@@ -84,40 +104,12 @@
             "N867",
             "N870"
           ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 115,
-          "max": 345,
-          "dests": [
-            "LEBB",
-            "LEBG",
-            "LEPP",
-            "LERJ",
-            "LESO",
-            "LEVT",
-            "LEXJ"
-          ],
-          "route": [
-            "L150",
-            "L184",
-            "N867",
-            "N870"
-          ]
         }
       ]
     },
     {
       "point": "PINAR",
       "constraints": [
-        {
-          "dir": "EVEN",
-          "min": 95,
-          "route": [
-            "N10",
-            "N870"
-          ]
-        },
         {
           "dir": "EVEN",
           "min": 95,
@@ -133,6 +125,14 @@
             "N10",
             "N870"
           ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "route": [
+            "N10",
+            "N870"
+          ]
         }
       ]
     },
@@ -140,8 +140,33 @@
       "point": "NANDO",
       "constraints": [
         {
-          "dir": "EVEN",
-          "min": 155,
+          "dir": "ODD",
+          "min": 95,
+          "max": 305,
+          "dests": [
+            "LEAL",
+            "LELC",
+            "LEVC",
+            "LEMI"
+          ],
+          "route": [
+            "L150",
+            "M871",
+            "T257"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 325,
+          "dests": [
+            "LEIB",
+            "LEMH",
+            "LEPA",
+            "LESB",
+            "LESJ",
+            "LESL"
+          ],
           "route": [
             "L150",
             "M871",
@@ -174,22 +199,6 @@
           ]
         },
         {
-          "dir": "ODD",
-          "min": 95,
-          "max": 305,
-          "dests": [
-            "LEAL",
-            "LELC",
-            "LEVC",
-            "LEMI"
-          ],
-          "route": [
-            "L150",
-            "M871",
-            "T257"
-          ]
-        },
-        {
           "dir": "EVEN",
           "min": 155,
           "max": 325,
@@ -208,17 +217,8 @@
           ]
         },
         {
-          "dir": "ODD",
-          "min": 95,
-          "max": 325,
-          "dests": [
-            "LEIB",
-            "LEMH",
-            "LEPA",
-            "LESB",
-            "LESJ",
-            "LESL"
-          ],
+          "dir": "EVEN",
+          "min": 155,
           "route": [
             "L150",
             "M871",
@@ -230,16 +230,6 @@
     {
       "point": "VTB",
       "constraints": [
-        {
-          "dir": "ODD",
-          "min": 105,
-          "route": [
-            "N10",
-            "N865",
-            "N867",
-            "N871"
-          ]
-        },
         {
           "dir": "ODD",
           "min": 105,
@@ -260,6 +250,16 @@
             "N867",
             "N871"
           ]
+        },
+        {
+          "dir": "ODD",
+          "min": 105,
+          "route": [
+            "N10",
+            "N865",
+            "N867",
+            "N871"
+          ]
         }
       ]
     },
@@ -268,7 +268,8 @@
       "constraints": [
         {
           "dir": "ODD",
-          "min": 145,
+          "min": 95,
+          "max": 245,
           "route": [
             "L185",
             "N975",
@@ -277,8 +278,7 @@
         },
         {
           "dir": "ODD",
-          "min": 95,
-          "max": 245,
+          "min": 145,
           "route": [
             "L185",
             "N975",
@@ -293,6 +293,7 @@
         {
           "dir": "ODD",
           "min": 115,
+          "max": 245,
           "route": [
             "M191",
             "N873",
@@ -315,7 +316,6 @@
         {
           "dir": "ODD",
           "min": 115,
-          "max": 245,
           "route": [
             "M191",
             "N873",
@@ -327,28 +327,6 @@
     {
       "point": "ZMR",
       "constraints": [
-        {
-          "dir": "EVEN",
-          "min": 125,
-          "route": [
-            "L155",
-            "M30",
-            "N733",
-            "N873",
-            "N976"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 115,
-          "route": [
-            "L155",
-            "M30",
-            "N733",
-            "N873",
-            "N976"
-          ]
-        },
         {
           "dir": "ODD",
           "min": 105,
@@ -379,12 +357,34 @@
           ]
         },
         {
+          "dir": "ODD",
+          "min": 115,
+          "route": [
+            "L155",
+            "M30",
+            "N733",
+            "N873",
+            "N976"
+          ]
+        },
+        {
           "dir": "EVEN",
           "min": 125,
           "max": 315,
           "dests": [
             "LEAS"
           ],
+          "route": [
+            "L155",
+            "M30",
+            "N733",
+            "N873",
+            "N976"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 125,
           "route": [
             "L155",
             "M30",

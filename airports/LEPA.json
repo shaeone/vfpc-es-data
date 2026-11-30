@@ -8,12 +8,6 @@
           "dir": "ODD",
           "min": 145,
           "max": 245,
-          "dests": [
-            "LEAL",
-            "LELC",
-            "LEVC",
-            "LEMI"
-          ],
           "route": [
             "M603"
           ]
@@ -22,6 +16,12 @@
           "dir": "ODD",
           "min": 145,
           "max": 245,
+          "dests": [
+            "LEAL",
+            "LELC",
+            "LEVC",
+            "LEMI"
+          ],
           "route": [
             "M603"
           ]
@@ -75,10 +75,6 @@
           "dir": "EVEN",
           "min": 95,
           "max": 245,
-          "dests": [
-            "LEZG",
-            "LEDA"
-          ],
           "route": [
             "N863"
           ]
@@ -102,20 +98,14 @@
         },
         {
           "dir": "EVEN",
-          "min": 245,
-          "max": 335,
+          "min": 95,
+          "max": 245,
           "dests": [
-            "LEBB",
-            "LEBG",
-            "LEPP",
-            "LERJ",
-            "LESO",
-            "LEVT",
-            "LEXJ"
+            "LEZG",
+            "LEDA"
           ],
           "route": [
-            "N863",
-            "PAPOS"
+            "N863"
           ]
         },
         {
@@ -146,6 +136,24 @@
           ],
           "route": [
             "N863"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 245,
+          "max": 335,
+          "dests": [
+            "LEBB",
+            "LEBG",
+            "LEPP",
+            "LERJ",
+            "LESO",
+            "LEVT",
+            "LEXJ"
+          ],
+          "route": [
+            "N863",
+            "PAPOS"
           ]
         },
         {
@@ -181,14 +189,6 @@
         },
         {
           "dir": "EVEN",
-          "min": 95,
-          "max": 245,
-          "route": [
-            "N863"
-          ]
-        },
-        {
-          "dir": "EVEN",
           "min": 245,
           "route": [
             "N863",
@@ -200,6 +200,15 @@
     {
       "point": "EPAMA",
       "constraints": [
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 245,
+          "route": [
+            "N733",
+            "N856"
+          ]
+        },
         {
           "dir": "ODD",
           "min": 95,
@@ -251,15 +260,6 @@
         },
         {
           "dir": "ODD",
-          "min": 95,
-          "max": 245,
-          "route": [
-            "N733",
-            "N856"
-          ]
-        },
-        {
-          "dir": "ODD",
           "min": 245,
           "route": [
             "IXUPA",
@@ -293,19 +293,19 @@
       "constraints": [
         {
           "dir": "EVEN",
-          "min": 150,
-          "max": 185,
-          "dests": [
-            "LESU"
-          ],
+          "min": 145,
+          "max": 245,
           "route": [
             "N861"
           ]
         },
         {
           "dir": "EVEN",
-          "min": 145,
-          "max": 245,
+          "min": 150,
+          "max": 185,
+          "dests": [
+            "LESU"
+          ],
           "route": [
             "N861"
           ]
@@ -365,15 +365,6 @@
         },
         {
           "dir": "EVEN",
-          "min": 245,
-          "route": [
-            "LAPIT",
-            "N853",
-            "Z82"
-          ]
-        },
-        {
-          "dir": "EVEN",
           "min": 95,
           "max": 245,
           "dests": [
@@ -433,6 +424,15 @@
             "LFMK",
             "LFMW"
           ],
+          "route": [
+            "LAPIT",
+            "N853",
+            "Z82"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 245,
           "route": [
             "LAPIT",
             "N853",

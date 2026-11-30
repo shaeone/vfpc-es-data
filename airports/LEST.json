@@ -28,6 +28,28 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "min": 95,
+          "max": 145,
+          "route": [
+            "M190"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 145,
+          "route": [
+            "R42"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "R42 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
           "min": 145,
           "max": 245,
           "route": [
@@ -56,28 +78,6 @@
           "min": 145,
           "route": [
             "M190"
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 95,
-          "max": 145,
-          "route": [
-            "M190"
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 95,
-          "max": 145,
-          "route": [
-            "R42"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "R42 no consta en el AIP ni en el RAD (solo carta SID)"
-            }
           ]
         }
       ]
@@ -156,6 +156,12 @@
           "max": 195,
           "route": [
             "BERUX"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
           ]
         },
         {
@@ -165,19 +171,36 @@
             "BERUX",
             "PETEK",
             "RIPEL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
           ]
         },
         {
           "min": 245,
           "route": [
             "BERUX",
+            "PETEK",
+            "RIPEL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "min": 245,
+          "route": [
             "HIDRA",
             "KOPAS",
             "MUDOS",
             "PASAS",
-            "PETEK",
-            "PITAX",
-            "RIPEL"
+            "PITAX"
           ]
         }
       ]
@@ -190,6 +213,12 @@
           "route": [
             "ADVAT",
             "DIXIS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
           ]
         }
       ]

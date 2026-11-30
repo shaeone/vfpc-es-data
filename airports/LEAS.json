@@ -16,7 +16,20 @@
           "min": 145,
           "max": 245,
           "route": [
-            "KORUL",
+            "KORUL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 145,
+          "max": 245,
+          "route": [
             "M30"
           ]
         },

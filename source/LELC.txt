@@ -15,12 +15,12 @@ ALT     ALT2E          dir=even   min=145   max=335   dests=LEVX,LEST,LECO,LEAS 
 ALT     ALT2E          dir=even   min=145   max=345   dests=LEBB,LEBG,LEPP,LERJ,LESO,LEVT,LEXJ  route="L150;L34;N851;Y810" note="-"
 ALT     ALT2E          dir=even   min=145   route="L150;L34;N851;Y810" note="-"
 # DIMER: L112 <- DINCO FL95-285 | L112 -> PALOS FL105-285
-DIMER   DIMER2A        dir=odd    min=105   max=195   route="L112" note="-"
 DIMER   DIMER2A        dir=odd    min=105   max=195   route="B112" note="B112 no consta en el AIP ni en el RAD (solo carta SID)"
+DIMER   DIMER2A        dir=odd    min=105   max=195   route="L112" note="-"
 DIMER   DIMER2A        dir=odd    min=145   max=285   route="UL112" note="-"
 # PALOS: L112 -> OSVAN FL95-285 | L112 <- DIMER FL105-285
-PALOS   PALOS1A PALOS1B dir=odd    min=105   max=195   route="L112" note="-"
 PALOS   PALOS1A PALOS1B dir=odd    min=105   max=195   route="B112" note="B112 no consta en el AIP ni en el RAD (solo carta SID)"
+PALOS   PALOS1A PALOS1B dir=odd    min=105   max=195   route="L112" note="-"
 PALOS   PALOS1A PALOS1B dir=odd    min=145   max=285   route="UL112" note="-"
 # VSJ: Y810 -> BANSO FL95-285 | Y810 <- ALT FL95-285
 VSJ     dir=even   min=30    max=235   dests=LEVC  route="Y810" note="-"

@@ -24,8 +24,9 @@ LOMDA   LOMDA1H LOMDA1P LOMDA1R min=115   max=245   route="N725" note="-"
 # NARBO: N726 <- STG FL95-245
 NARBO   NARBO1H NARBO1P NARBO1R note="-"
 # NEXEP: sin tramos de aerovia en el AIP
-NEXEP   NEXEP1H NEXEP1P NEXEP1R min=165   max=195   route="BERUX" note="-"
-NEXEP   NEXEP1H NEXEP1P NEXEP1R min=195   max=245   route="BERUX;PETEK;RIPEL" note="-"
-NEXEP   NEXEP1H NEXEP1P NEXEP1R min=245   route="BERUX;HIDRA;KOPAS;MUDOS;PASAS;PETEK;PITAX;RIPEL" note="-"
+NEXEP   NEXEP1H NEXEP1P NEXEP1R min=165   max=195   route="BERUX" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+NEXEP   NEXEP1H NEXEP1P NEXEP1R min=195   max=245   route="BERUX;PETEK;RIPEL" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+NEXEP   NEXEP1H NEXEP1P NEXEP1R min=245   route="BERUX;PETEK;RIPEL" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+NEXEP   NEXEP1H NEXEP1P NEXEP1R min=245   route="HIDRA;KOPAS;MUDOS;PASAS;PITAX" note="-"
 # RIVEM: sin tramos de aerovia en el AIP
-RIVEM   RIVEM1H RIVEM1P RIVEM1R min=165   route="ADVAT;DIXIS" note="-"
+RIVEM   RIVEM1H RIVEM1P RIVEM1R min=165   route="ADVAT;DIXIS" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"

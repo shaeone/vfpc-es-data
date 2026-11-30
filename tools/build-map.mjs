@@ -343,6 +343,19 @@ function outgoing(point, constraints, arp) {
             if (sc <= 0) continue; // tramo previo: se omite
             if (!best || sc > best.sc) best = { s, far, farPos, sc };
           }
+          if (!best) {
+            // Ningun tramo se aleja del aerodromo (pasa en las islas: la SID
+            // sale al norte y la aerovia vuelve al sur). Se usa entonces el que
+            // el AIP publica saliendo del punto, que es la continuacion real.
+            for (const s of cands) {
+              if (s.from !== point) continue; // publicado saliendo del punto
+              const far = other(s, point);
+              const farPos = coords.get(far);
+              if (!farPos) continue;
+              const sc = awayScore(here, { lat: farPos[0], lon: farPos[1] }, arp);
+              if (!best || sc > best.sc) best = { s, far, farPos, sc };
+            }
+          }
           if (best) {
             const { s, far, farPos, sc } = best;
             // el nombre que se muestra es el designador del AIP (N871, no

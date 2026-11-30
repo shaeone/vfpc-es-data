@@ -90,6 +90,21 @@
         {
           "dir": "EVEN",
           "min": 95,
+          "max": 245,
+          "dests": [
+            "LEGE",
+            "LEAP",
+            "EG",
+            "EI"
+          ],
+          "route": [
+            "N853",
+            "Z82"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
           "max": 345,
           "dests": [
             "LFBD",
@@ -135,21 +150,6 @@
             "LSM",
             "EDDS",
             "EDNY"
-          ],
-          "route": [
-            "N853",
-            "Z82"
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 95,
-          "max": 245,
-          "dests": [
-            "LEGE",
-            "LEAP",
-            "EG",
-            "EI"
           ],
           "route": [
             "N853",
@@ -291,7 +291,7 @@
         },
         {
           "dir": "ODD",
-          "min": 145,
+          "min": 95,
           "route": [
             "L129",
             "N859",
@@ -309,7 +309,7 @@
         },
         {
           "dir": "ODD",
-          "min": 95,
+          "min": 145,
           "route": [
             "L129",
             "N859",

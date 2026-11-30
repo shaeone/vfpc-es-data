@@ -68,8 +68,40 @@
         },
         {
           "min": 155,
+          "max": 245,
           "route": [
-            "DGO",
+            "DGO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "min": 155,
+          "max": 245,
+          "route": [
+            "N10",
+            "N857"
+          ]
+        },
+        {
+          "min": 245,
+          "route": [
+            "DGO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "min": 245,
+          "route": [
             "N10",
             "N857"
           ]

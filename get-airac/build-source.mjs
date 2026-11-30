@@ -106,6 +106,7 @@ const dctRowsFor = (point) =>
       minFL: parseFL(r["Lower Vert. Limit (FL)"]),
       maxFL: parseFL(r["Upper Vert. Limit (FL)"]),
       available: /^y/i.test(r["Available or Not (Y/N)"] ?? ""),
+      remarks: (r["Remarks"] ?? "").trim(),
     }));
 
 // --- listas blancas de DCT en FRA (Annex 2B), por punto
@@ -168,8 +169,8 @@ function targetsBefore(text, needle) {
 
 function fraDctRules(point) {
   if (ruleCache.has(point)) return ruleCache.get(point);
-  const out = { allowed: null, ids: [], crossBorder: false };
-  const inb = { allowed: null, ids: [], crossBorder: false };
+  const out = { allowed: null, ids: [], crossBorder: false, remarks: [] };
+  const inb = { allowed: null, ids: [], crossBorder: false, remarks: [] };
   for (const r of rad.airwayRules) {
     const u = r["Utilization"];
     if (!u) continue;
@@ -180,6 +181,8 @@ function fraDctRules(point) {
     const bucket = isOut ? out : inb;
     bucket.allowed = bucket.allowed ?? [];
     if (!bucket.ids.includes(r["ID"])) bucket.ids.push(r["ID"]);
+    const remark = (r["Remarks"] ?? "").trim();
+    if (remark && !bucket.remarks.includes(remark)) bucket.remarks.push(remark);
     const targets = isOut ? targetsAfter(exc, `${point} DCT `) : targetsBefore(exc, `DCT ${point}`);
     for (const t of targets) if (t !== point && !bucket.allowed.includes(t)) bucket.allowed.push(t);
     if (exc.includes("BDRY")) bucket.crossBorder = true;
@@ -203,24 +206,42 @@ function fraDctRules(point) {
  * Devuelve { bands: [[lo, hi], ...], note } con note "" cuando el RAD publica
  * el directo tal cual, o una observacion del RAD cuando depende de 2B.
  */
+// Los Remarks del RAD mezclan avisos utiles ("VASTO DCT BAROK replaces...",
+// "Cross GCD79B/C/N/E/T") con parrafos de boilerplate FRA que no caben en una
+// nota del plugin. Se queda solo lo corto y con contenido operativo.
+const REMARK_NOISE = /HISPAFRA|ESPORTFRA|Annex|DCT ID|AD relevance|Please check|structural constraint|Some DCTs continue|RAD Annex|connectivity/i;
+function cleanRemarks(list) {
+  const out = [];
+  for (const raw of list) {
+    for (const piece of String(raw).split(/;\s*/)) {
+      const text = piece.replace(/\s+/g, " ").replace(/[.;]+$/, "").trim();
+      if (!text || text.length > 110 || REMARK_NOISE.test(text)) continue;
+      if (!out.includes(text)) out.push(text);
+    }
+  }
+  return out.slice(0, 3);
+}
+
 function dctBands(from, to, acc, fraMinFL) {
   const bands = [];
+  const remarks = [];
   for (const r of dctRowsFor(from)) {
     if (r.from !== from || r.to !== to || !r.available) continue;
     bands.push([r.minFL ?? 0, r.maxFL ?? 660]);
+    if (r.remarks && !remarks.includes(r.remarks)) remarks.push(r.remarks);
   }
   const o = fraDctRules(from).out;
   const i = fraDctRules(to).in;
   const outOk = o.allowed ? o.allowed.includes(to) : o.crossBorder === true;
   const inOk = i.allowed ? i.allowed.includes(from) : i.crossBorder === true;
-  if (outOk && inOk) bands.push([fraMinFL, 660]);
+  if (outOk && inOk) {
+    bands.push([fraMinFL, 660]);
+    for (const r of [...o.remarks, ...i.remarks]) if (!remarks.includes(r)) remarks.push(r);
+  }
 
-  // El limite de nivel ya va en min/max de la fila, asi que no hace falta
-  // aviso: si el vuelo cumple la banda, el plugin da OK. Solo se anota lo que
-  // no se puede expresar con niveles: que el directo exige cruzar la frontera.
-  const note = outOk && inOk && (o.allowed === null || i.allowed === null)
-    ? `DCT ${to} solo en cruce de frontera (RAD 2B)`
-    : "";
+  // El limite de nivel ya va en min/max, asi que el unico aviso que se escribe
+  // es el que publica el propio RAD en la columna Remarks (si lo hay).
+  const note = cleanRemarks(remarks).join("; ");
   return { bands, note };
 }
 
@@ -370,8 +391,12 @@ function buildRow(row, ctx, sidsFor) {
     if (r.from !== row.point || !r.available) continue;
     if (r.to === row.point || items.has(r.to)) continue;
     if (AIRWAY_RE.test(r.to)) continue;
-    const kept = clip([[r.minFL ?? 0, r.maxFL ?? 660]]);
-    if (kept.length) add(r.to, kept);
+    // Mismo calculo que un directo declarado (bandas 3B/2B y Remarks), para que
+    // el aviso del RAD no dependa de si la fuente lo nombraba: si no, al
+    // regenerar se fusionaba con las rutas sin aviso y el fichero oscilaba.
+    const { bands, note } = dctBands(row.point, r.to, acc, fraMinFL);
+    const kept = clip(bands.length ? bands : [[r.minFL ?? 0, r.maxFL ?? 660]]);
+    if (kept.length) add(r.to, kept, note);
   }
 
   // 4) aerovias publicadas en el AIP: solo las que salen del punto y caen
@@ -535,6 +560,37 @@ for (const ad of airports) {
     noRouteKept.add(r.point);
     return true;
   });
+
+  // Orden total dentro de cada punto: el orden del RAD no basta para desempatar
+  // filas con los mismos niveles y aviso, y sin un criterio fijo el fichero
+  // oscila entre dos ordenaciones al regenerarlo. Los puntos conservan el orden
+  // en que aparecen (RAD/ENR), pero sus filas salen siempre igual.
+  const rank = (r) => [
+    r.constraint.min ?? 0,
+    r.constraint.max ?? 660,
+    r.constraint.dir ?? "",
+    (r.constraint.dests ?? []).join(","),
+    (r.constraint.nodests ?? []).join(","),
+    [...(r.constraint.route ?? [])].sort().join(";"),
+    r.constraint.alerts[0].note,
+    r.sids.join(" "),
+  ];
+  const byPoint = new Map();
+  for (const r of kept) {
+    if (!byPoint.has(r.point)) byPoint.set(r.point, []);
+    byPoint.get(r.point).push(r);
+  }
+  kept = [...byPoint.values()].flatMap((list) =>
+    list.sort((a, b) => {
+      const x = rank(a);
+      const y = rank(b);
+      for (let i = 0; i < x.length; i++) {
+        const c = typeof x[i] === "number" ? x[i] - y[i] : String(x[i]).localeCompare(String(y[i]));
+        if (c) return c;
+      }
+      return 0;
+    })
+  );
 
   // ---------------------------------------------------------------- TXT
   const segmentNote = (point) => {

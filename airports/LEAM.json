@@ -120,7 +120,20 @@
           "min": 145,
           "max": 245,
           "route": [
-            "GONZA",
+            "GONZA"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 145,
+          "max": 245,
+          "route": [
             "N860"
           ]
         },

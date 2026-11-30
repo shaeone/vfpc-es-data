@@ -29,29 +29,6 @@
         },
         {
           "dir": "EVEN",
-          "min": 195,
-          "max": 460,
-          "route": [
-            "AMLOK",
-            "GLM"
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 195,
-          "max": 460,
-          "route": [
-            "UG5"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "UG5 no consta en el AIP ni en el RAD (solo carta SID)"
-            }
-          ]
-        },
-        {
-          "dir": "EVEN",
           "min": 100,
           "max": 460,
           "dests": [
@@ -72,6 +49,29 @@
           "route": [
             "AMLOK",
             "GLM"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
+            "AMLOK",
+            "GLM"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
+            "UG5"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "UG5 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
           ]
         }
       ]
@@ -134,8 +134,21 @@
           "max": 305,
           "route": [
             "BEXAL",
-            "LIMAL",
             "NEVTU"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 305,
+          "route": [
+            "LIMAL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Cross GCD79D/W/T"
+            }
           ]
         },
         {
@@ -157,7 +170,20 @@
           "min": 195,
           "max": 460,
           "route": [
-            "BAROK",
+            "BAROK"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "VASTO DCT BAROK replaces SULAM DCT BAROK"
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
             "NIDEB"
           ]
         }

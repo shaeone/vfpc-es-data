@@ -28,6 +28,55 @@
           ]
         },
         {
+          "dir": "ODD",
+          "min": 95,
+          "max": 245,
+          "dests": [
+            "LEMH",
+            "LESL"
+          ],
+          "route": [
+            "L110",
+            "L16",
+            "M984",
+            "MAK",
+            "N855",
+            "N975"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 305,
+          "dests": [
+            "LEPA",
+            "LEIB",
+            "LESB",
+            "LESJ"
+          ],
+          "route": [
+            "L110",
+            "L16",
+            "M984",
+            "MAK",
+            "N855",
+            "N975"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 460,
+          "route": [
+            "L110",
+            "L16",
+            "M984",
+            "MAK",
+            "N855",
+            "N975"
+          ]
+        },
+        {
           "dir": "EVEN",
           "min": 245,
           "max": 460,
@@ -75,55 +124,6 @@
         },
         {
           "dir": "ODD",
-          "min": 95,
-          "max": 305,
-          "dests": [
-            "LEPA",
-            "LEIB",
-            "LESB",
-            "LESJ"
-          ],
-          "route": [
-            "L110",
-            "L16",
-            "M984",
-            "MAK",
-            "N855",
-            "N975"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 95,
-          "max": 245,
-          "dests": [
-            "LEMH",
-            "LESL"
-          ],
-          "route": [
-            "L110",
-            "L16",
-            "M984",
-            "MAK",
-            "N855",
-            "N975"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 95,
-          "max": 460,
-          "route": [
-            "L110",
-            "L16",
-            "M984",
-            "MAK",
-            "N855",
-            "N975"
-          ]
-        },
-        {
-          "dir": "ODD",
           "min": 460,
           "route": [
             "L110",
@@ -150,6 +150,51 @@
     {
       "point": "MAMUK",
       "constraints": [
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 145,
+          "route": [
+            "L110",
+            "N31"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 145,
+          "dests": [
+            "LEAS",
+            "LEVD",
+            "LELN",
+            "LPPR",
+            "LECO",
+            "LEST",
+            "LEVX"
+          ],
+          "route": [
+            "L110",
+            "N31"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 145,
+          "dests": [
+            "LEBB",
+            "LEBG",
+            "LEPP",
+            "LERJ",
+            "LESO",
+            "LEVT",
+            "LEXJ"
+          ],
+          "route": [
+            "L110",
+            "N31"
+          ]
+        },
         {
           "dir": "ODD",
           "min": 95,
@@ -183,24 +228,6 @@
         },
         {
           "dir": "ODD",
-          "min": 95,
-          "max": 145,
-          "dests": [
-            "LEBB",
-            "LEBG",
-            "LEPP",
-            "LERJ",
-            "LESO",
-            "LEVT",
-            "LEXJ"
-          ],
-          "route": [
-            "L110",
-            "N31"
-          ]
-        },
-        {
-          "dir": "ODD",
           "min": 145,
           "max": 295,
           "dests": [
@@ -220,24 +247,6 @@
         },
         {
           "dir": "ODD",
-          "min": 95,
-          "max": 145,
-          "dests": [
-            "LEAS",
-            "LEVD",
-            "LELN",
-            "LPPR",
-            "LECO",
-            "LEST",
-            "LEVX"
-          ],
-          "route": [
-            "L110",
-            "N31"
-          ]
-        },
-        {
-          "dir": "ODD",
           "min": 145,
           "max": 305,
           "dests": [
@@ -253,15 +262,6 @@
             "L110",
             "N31",
             "SLL"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 95,
-          "max": 145,
-          "route": [
-            "L110",
-            "N31"
           ]
         },
         {

@@ -5,6 +5,48 @@
       "point": "ALT",
       "constraints": [
         {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 285,
+          "route": [
+            "L150",
+            "L34",
+            "N851",
+            "Y810"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 285,
+          "route": [
+            "L150",
+            "L34",
+            "N851",
+            "Y810"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "route": [
+            "L150",
+            "L34",
+            "N851",
+            "Y810"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "route": [
+            "L150",
+            "L34",
+            "N851",
+            "Y810"
+          ]
+        },
+        {
           "dir": "ODD",
           "min": 100,
           "max": 235,
@@ -13,48 +55,6 @@
             "LEMI",
             "LEAL"
           ],
-          "route": [
-            "L150",
-            "L34",
-            "N851",
-            "Y810"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 95,
-          "route": [
-            "L150",
-            "L34",
-            "N851",
-            "Y810"
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 95,
-          "route": [
-            "L150",
-            "L34",
-            "N851",
-            "Y810"
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 95,
-          "max": 285,
-          "route": [
-            "L150",
-            "L34",
-            "N851",
-            "Y810"
-          ]
-        },
-        {
-          "dir": "ODD",
-          "min": 95,
-          "max": 285,
           "route": [
             "L150",
             "L34",
@@ -70,8 +70,22 @@
         {
           "dir": "EVEN",
           "min": 145,
+          "max": 245,
           "route": [
-            "CATON",
+            "CATON"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 145,
+          "max": 245,
+          "route": [
             "L150",
             "M985",
             "Z224"
@@ -80,8 +94,66 @@
         {
           "dir": "ODD",
           "min": 145,
+          "max": 245,
           "route": [
-            "CATON",
+            "CATON"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 145,
+          "max": 245,
+          "route": [
+            "L150",
+            "M985",
+            "Z224"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 245,
+          "route": [
+            "CATON"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 245,
+          "route": [
+            "L150",
+            "M985",
+            "Z224"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 245,
+          "route": [
+            "CATON"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 245,
+          "route": [
             "L150",
             "M985",
             "Z224"
@@ -228,32 +300,9 @@
         {
           "dir": "EVEN",
           "min": 95,
-          "max": 345,
+          "max": 305,
           "dests": [
-            "LEBB",
-            "LEBG",
-            "LEPP",
-            "LERJ",
-            "LESO",
-            "LEVT",
-            "LEXJ"
-          ],
-          "route": [
-            "M445",
-            "M985",
-            "N608"
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 145,
-          "max": 285,
-          "dests": [
-            "LEBL",
-            "LEDA",
-            "LERS",
-            "LEGE",
-            "LELL"
+            "LFMP"
           ],
           "route": [
             "M445",
@@ -264,9 +313,15 @@
         {
           "dir": "EVEN",
           "min": 95,
-          "max": 305,
+          "max": 345,
           "dests": [
-            "LFMP"
+            "LEBB",
+            "LEBG",
+            "LEPP",
+            "LERJ",
+            "LESO",
+            "LEVT",
+            "LEXJ"
           ],
           "route": [
             "M445",
@@ -292,6 +347,23 @@
         {
           "dir": "EVEN",
           "min": 95,
+          "route": [
+            "M445",
+            "M985",
+            "N608"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 145,
+          "max": 285,
+          "dests": [
+            "LEBL",
+            "LEDA",
+            "LERS",
+            "LEGE",
+            "LELL"
+          ],
           "route": [
             "M445",
             "M985",

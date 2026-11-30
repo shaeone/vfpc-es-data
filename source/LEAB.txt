@@ -13,7 +13,15 @@ MOTIL   dir=even   route="L150" note="-"
 SOSAV   SOSAV3A SOSAV3B route="L150;L45" note="-"
 # ASTRO: L150 <- SOSAV FL145-660 | L150 -> NARGO FL145-660 | M985 <- POBOS FL95-660 | M985 -> SERRA FL95-660 | Z224 -> LASPO FL95-660
 ASTRO   max=75    route="L150;M985;Z224" note="-"
-ASTRO   min=75    route="CATON;L150;M985;Z224" note="-"
+ASTRO   min=75    max=95    route="CATON" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+ASTRO   min=75    max=245   route="CATON" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+ASTRO   min=75    max=245   route="L150;M985;Z224" note="-"
+ASTRO   min=95    max=145   route="CATON" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+ASTRO   min=95    max=145   route="M985;Z224" note="-"
+ASTRO   min=145   max=245   route="CATON" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+ASTRO   min=145   max=245   route="L150;M985;Z224" note="-"
+ASTRO   min=245   route="CATON" note="It is posible to enter/exit FRA climbing/descending across upper boundary of this DCT"
+ASTRO   min=245   route="L150;M985;Z224" note="-"
 # BLN: L27 -> ANZAN FL95-660 | L27 <- MAR FL95-660 | M192 -> BAZAS FL105-660 | N747 <- KUKAL FL95-660 | N747 -> YES FL95-660 | N865 <- TINEK FL135-660 | N865 -> MORAL FL95-660 | N869 <- ANZAN FL95-660 | N869 -> MGA FL95-660
 BLN     dir=odd    route="L27;M192;N747;N865;N869" note="-"
 # ANANA: M143 <- ULSES FL95-660 | M143 -> YES FL95-660
