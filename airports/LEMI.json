@@ -9,7 +9,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L150->MAGAL FL75-660, L34->VLC FL95-660, N851->SUMMO FL95-660, Y810->VSJ FL95-285"
             }
           ]
         }
@@ -22,7 +22,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N851->ALT FL105-660, N860->DOSEK FL95-660"
             }
           ]
         }
@@ -36,7 +36,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L112->DIMER FL95-285"
             }
           ]
         }

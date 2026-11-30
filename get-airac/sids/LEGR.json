@@ -1,0 +1,143 @@
+{
+  "icao": "LEGR",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEGR_SID_1_es.pdf",
+    "LE_AD_2_LEGR_SID_2_es.pdf",
+    "LE_AD_2_LEGR_SID_3_es.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "BLN3N",
+      "exit": "BLN",
+      "runways": [
+        "09"
+      ],
+      "points": [
+        "GR400",
+        "GR420",
+        "VIBAS",
+        "BLN"
+      ]
+    },
+    {
+      "designator": "BLN3V",
+      "exit": "BLN",
+      "runways": [
+        "27"
+      ],
+      "points": [
+        "GR500",
+        "GR505",
+        "BLN"
+      ]
+    },
+    {
+      "designator": "EPATA1M",
+      "exit": "EPATA",
+      "runways": [
+        "27"
+      ],
+      "points": [
+        "GR500",
+        "GR515",
+        "EPATA"
+      ]
+    },
+    {
+      "designator": "EPATA1N",
+      "exit": "EPATA",
+      "runways": [
+        "09",
+        "27"
+      ]
+    },
+    {
+      "designator": "MAR2N",
+      "exit": "MAR",
+      "runways": [
+        "09"
+      ],
+      "points": [
+        "GR400",
+        "GR405",
+        "GR410",
+        "MAR"
+      ]
+    },
+    {
+      "designator": "MAR4V",
+      "exit": "MAR",
+      "runways": [
+        "27"
+      ],
+      "points": [
+        "GR500",
+        "GR520",
+        "MAR"
+      ]
+    },
+    {
+      "designator": "MGA1M",
+      "exit": "MGA",
+      "runways": [
+        "27"
+      ],
+      "points": [
+        "GR500",
+        "GR525",
+        "MGA"
+      ]
+    },
+    {
+      "designator": "MGA1N",
+      "exit": "MGA",
+      "runways": [
+        "09"
+      ],
+      "points": [
+        "GR400",
+        "GR405",
+        "GR410",
+        "MGA"
+      ]
+    },
+    {
+      "designator": "VIBAS1C",
+      "exit": "VIBAS",
+      "runways": [
+        "09"
+      ]
+    },
+    {
+      "designator": "VIBAS1W",
+      "exit": "VIBAS",
+      "runways": [
+        "09"
+      ]
+    },
+    {
+      "designator": "VIBAS4N",
+      "exit": "VIBAS",
+      "runways": [
+        "09"
+      ],
+      "points": [
+        "GR400",
+        "GR420",
+        "VIBAS"
+      ]
+    },
+    {
+      "designator": "VIBAS4V",
+      "exit": "VIBAS",
+      "runways": [
+        "27"
+      ],
+      "points": [
+        "GR500",
+        "VIBAS"
+      ]
+    }
+  ]
+}

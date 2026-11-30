@@ -9,13 +9,13 @@
           "min": 95,
           "max": 305,
           "route": [
-            "MATEX N608",
-            "MATEX DCT DORMI"
+            "N608",
+            "DORMI"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT DORMI es el tramo de N608; AIP tambien: M182->SAURA FL95-285, Z475->OSLAP FL145-660"
             }
           ]
         },
@@ -24,13 +24,13 @@
           "min": 95,
           "max": 660,
           "route": [
-            "MATEX M182",
-            "MATEX DCT AMPOL"
+            "M182",
+            "AMPOL"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N608->DORMI FL95-660, Z475->OSLAP FL145-660"
             }
           ]
         },
@@ -39,13 +39,13 @@
           "min": 145,
           "max": 660,
           "route": [
-            "MATEX Z475",
-            "MATEX DCT OSLAP"
+            "Z475",
+            "OSLAP"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT OSLAP es el tramo de Z475; AIP tambien: M182->SAURA FL95-285, N608->DORMI FL95-660"
             }
           ]
         }
@@ -59,13 +59,13 @@
           "min": 95,
           "max": 660,
           "route": [
-            "NAVAR T412",
-            "NAVAR DCT LOTOS"
+            "T412",
+            "LOTOS"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -79,13 +79,13 @@
           "min": 145,
           "max": 660,
           "route": [
-            "TATOS N860",
-            "TATOS DCT PLANA"
+            "N860",
+            "PLANA"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT PLANA es el tramo de N860"
             }
           ]
         }

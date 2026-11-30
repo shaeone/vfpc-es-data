@@ -9,13 +9,13 @@
           "min": 95,
           "max": 195,
           "route": [
-            "BIMBO B18",
-            "BIMBO Q142"
+            "B18",
+            "Q142"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. B18 no consta en el AIP desde BIMBO; Q142 no consta en el AIP desde BIMBO; AIP tambien: N729->GURKA FL95-660, N981->PITAB FL195-660"
             }
           ]
         },
@@ -24,12 +24,12 @@
           "min": 95,
           "max": 660,
           "route": [
-            "BIMBO DCT LAVPA"
+            "LAVPA"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N729->GURKA FL95-660, N981->PITAB FL195-660"
             }
           ]
         },
@@ -38,14 +38,14 @@
           "min": 195,
           "max": 245,
           "route": [
-            "BIMBO UN981",
-            "BIMBO UN745",
-            "BIMBO UZ9"
+            "UN981",
+            "UN745",
+            "UZ9"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UN745 no consta en el AIP desde BIMBO; UZ9 no consta en el AIP desde BIMBO; AIP tambien: N729->GURKA FL95-660"
             }
           ]
         },
@@ -53,13 +53,13 @@
           "dir": "EVEN",
           "min": 195,
           "route": [
-            "BIMBO Q206",
-            "BIMBO UQ142"
+            "Q206",
+            "UQ142"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. Q206 no consta en el AIP desde BIMBO; UQ142 no consta en el AIP desde BIMBO; AIP tambien: N729->GURKA FL95-660, N981->PITAB FL195-660"
             }
           ]
         },
@@ -67,13 +67,10 @@
           "dir": "EVEN",
           "min": 245,
           "max": 660,
-          "route": [
-            "BIMBO DCT"
-          ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N729->GURKA FL95-660, N981->PITAB FL195-660"
             }
           ]
         }
@@ -87,12 +84,12 @@
           "min": 195,
           "max": 305,
           "route": [
-            "HIE DCT ORVEK"
+            "ORVEK"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: Y611->URQUI FL145-660, Z526->MERAN FL145-660"
             }
           ]
         },
@@ -101,12 +98,12 @@
           "min": 195,
           "max": 660,
           "route": [
-            "HIE Y611"
+            "Y611"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: Z526->MERAN FL145-660"
             }
           ]
         },
@@ -119,7 +116,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: Y611->URQUI FL145-660, Z526->MERAN FL145-660"
             }
           ]
         }
@@ -133,12 +130,12 @@
           "min": 195,
           "max": 460,
           "route": [
-            "KONBA UN866"
+            "UN866"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N602->KASAS FL195-660"
             }
           ]
         }
@@ -152,12 +149,12 @@
           "min": 65,
           "max": 195,
           "route": [
-            "KORAL G5"
+            "G5"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. G5 no consta en el AIP desde KORAL"
             }
           ]
         },
@@ -166,13 +163,13 @@
           "min": 195,
           "max": 460,
           "route": [
-            "KORAL UG5",
-            "KORAL UN871"
+            "UG5",
+            "UN871"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UG5 no consta en el AIP desde KORAL; UN871 no consta en el AIP desde KORAL"
             }
           ]
         },
@@ -184,12 +181,12 @@
             "GMAD"
           ],
           "route": [
-            "KORAL DCT AMLOK"
+            "AMLOK"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -201,12 +198,12 @@
             "GMAG"
           ],
           "route": [
-            "KORAL DCT GLM"
+            "GLM"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -245,13 +242,13 @@
             "Z"
           ],
           "route": [
-            "ODEGI Z353",
-            "ODEGI N873"
+            "Z353",
+            "N873"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. Z353 no consta en el AIP desde ODEGI; AIP tambien: Z27->BIPET FL195-660"
             }
           ]
         },
@@ -285,12 +282,12 @@
             "Z"
           ],
           "route": [
-            "ODEGI Z27"
+            "Z27"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N873->LOMAS FL105-660"
             }
           ]
         }
@@ -308,7 +305,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -347,12 +344,14 @@
             "Z"
           ],
           "route": [
-            "REMGI N729 DEREV N857"
+            "N729",
+            "N857",
+            "DEREV"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N857 no consta en el AIP desde REMGI; DCT DEREV es el tramo de N729; AIP tambien: N728->CABOJ FL95-660"
             }
           ]
         },
@@ -386,12 +385,12 @@
             "Z"
           ],
           "route": [
-            "REMGI N728"
+            "N728"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N729->DEREV FL145-660"
             }
           ]
         },
@@ -425,12 +424,12 @@
             "Z"
           ],
           "route": [
-            "REMGI N729"
+            "N729"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N728->CABOJ FL95-660"
             }
           ]
         }
@@ -444,12 +443,12 @@
           "min": 195,
           "max": 305,
           "route": [
-            "SAMAR DCT LIMAL"
+            "LIMAL"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -458,13 +457,13 @@
           "min": 195,
           "max": 460,
           "route": [
-            "SAMAR DCT BEXAL",
-            "SAMAR DCT NEVTU"
+            "BEXAL",
+            "NEVTU"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -479,7 +478,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -493,13 +492,13 @@
           "min": 195,
           "max": 460,
           "route": [
-            "VASTO DCT NIDEB",
-            "VASTO DCT BAROK"
+            "NIDEB",
+            "BAROK"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -508,12 +507,12 @@
           "min": 195,
           "max": 460,
           "route": [
-            "VASTO UN858"
+            "UN858"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UN858 no consta en el AIP desde VASTO"
             }
           ]
         }
@@ -529,7 +528,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -547,7 +546,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M660->ROTUM FL95-660, N729->REMGI FL145-660, N858->VASTO FL195-660, N871->LZR FL95-660, N873->SAMAR FL195-660, Q279->COSTI FL95-660, T274->TFN FL95-660"
             }
           ]
         },
@@ -556,12 +555,12 @@
           "min": 95,
           "max": 660,
           "route": [
-            "GDV Q279"
+            "Q279"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M660->ROTUM FL95-660, N729->REMGI FL145-660, N858->VASTO FL195-660, N871->LZR FL95-660, N873->SAMAR FL195-660, T274->TFN FL95-660"
             }
           ]
         },
@@ -570,12 +569,13 @@
           "min": 95,
           "max": 660,
           "route": [
-            "GDV DCT COSTI Q279"
+            "Q279",
+            "COSTI"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT COSTI es el tramo de Q279; AIP tambien: M660->ROTUM FL95-660, N729->REMGI FL145-660, N858->VASTO FL195-660, N871->LZR FL95-660, N873->SAMAR FL195-660, T274->TFN FL95-660"
             }
           ]
         }
@@ -593,7 +593,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -611,7 +611,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -629,7 +629,51 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: T770->URQUI FL95-660"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "DESUM",
+      "constraints": [
+        {
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "KASAS",
+      "constraints": [
+        {
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N602"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N729->GDV FL95-660"
+            }
+          ]
+        },
+        {
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N729"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N602->TFN FL95-660"
             }
           ]
         }

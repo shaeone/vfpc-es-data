@@ -10,12 +10,12 @@
           "max": 660,
           "route": [
             "M192",
-            "DCT ROLAS"
+            "ROLAS"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -30,12 +30,12 @@
           "max": 660,
           "route": [
             "N860",
-            "DCT RESTU"
+            "RESTU"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -50,12 +50,12 @@
           "max": 660,
           "route": [
             "N865",
-            "DCT UNTOS"
+            "UNTOS"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -69,12 +69,12 @@
           "max": 660,
           "route": [
             "L112",
-            "DCT NESDA"
+            "NESDA"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -89,12 +89,12 @@
           "max": 660,
           "route": [
             "M143",
-            "DCT TOSGA"
+            "TOSGA"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -113,7 +113,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }

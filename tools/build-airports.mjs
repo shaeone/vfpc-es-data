@@ -1,10 +1,7 @@
 #!/usr/bin/env bun
 /**
- * Genera data/airports/<ICAO>.json a partir de data/source/<ICAO>.csv o
- * data/source/<ICAO>.txt.
- *
- * Formato CSV (separador de listas: ";"):
- *   point,sids,dir,min,max,dests,nodests,route,note
+ * Genera airports/<ICAO>.json (lo que sirve el worker al plugin) a partir de
+ * source/<ICAO>.txt.
  *
  * Formato TXT (una linea por punto, opciones clave=valor):
  *   BARDI  BARDI3V BARDI3B  dir=odd min=240 max=340 dests=LE,GC route="NANDO2U SIE2U;SIE3B" note="Texto con espacios"
@@ -20,6 +17,9 @@
  *
  * Varias filas/lineas con el mismo `point` se convierten en restricciones
  * alternativas de ese punto (se evaluan en orden).
+ *
+ * Tambien acepta .csv (point,sids,dir,min,max,dests,nodests,route,note) por si
+ * alguien prepara un aerodromo a mano en hoja de calculo.
  *
  * Los ficheros que empiezan por "_" (p. ej. _ARCHIVO-MADRE.txt) se ignoran:
  * sirven de plantilla y no se convierten en aerodromo.

@@ -1,0 +1,102 @@
+{
+  "icao": "LECH",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LECH_SID_1_es.pdf",
+    "LE_AD_2_LECH_SID_2_es.pdf",
+    "LE_AD_2_LECH_SID_3_es.pdf",
+    "LE_AD_2_LECH_SID_4_es.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "MATEX1W",
+      "exit": "MATEX",
+      "runways": [
+        "06"
+      ],
+      "points": [
+        "CH801",
+        "CH802",
+        "MATEX"
+      ]
+    },
+    {
+      "designator": "MATEX3P",
+      "exit": "MATEX",
+      "runways": [
+        "06"
+      ]
+    },
+    {
+      "designator": "MATEX3Q",
+      "exit": "MATEX",
+      "runways": [
+        "24"
+      ]
+    },
+    {
+      "designator": "NAVAR1V",
+      "exit": "NAVAR",
+      "runways": [
+        "24"
+      ],
+      "points": [
+        "CH500",
+        "CH503",
+        "CH504",
+        "CH505",
+        "CH506",
+        "CH507",
+        "NAVAR"
+      ]
+    },
+    {
+      "designator": "NAVAR1W",
+      "exit": "NAVAR",
+      "runways": [
+        "06"
+      ],
+      "points": [
+        "NAVAR"
+      ]
+    },
+    {
+      "designator": "NAVAR2P",
+      "exit": "NAVAR",
+      "runways": [
+        "06"
+      ]
+    },
+    {
+      "designator": "NAVAR2Q",
+      "exit": "NAVAR",
+      "runways": [
+        "24"
+      ]
+    },
+    {
+      "designator": "TATOS1V",
+      "exit": "TATOS",
+      "runways": [],
+      "points": [
+        "CH501",
+        "CH502",
+        "TATOS"
+      ]
+    },
+    {
+      "designator": "TATOS2Q",
+      "exit": "TATOS",
+      "runways": [
+        "24"
+      ]
+    },
+    {
+      "designator": "TATOS3P",
+      "exit": "TATOS",
+      "runways": [
+        "06"
+      ]
+    }
+  ]
+}

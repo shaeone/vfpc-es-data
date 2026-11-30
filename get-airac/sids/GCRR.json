@@ -1,0 +1,199 @@
+{
+  "icao": "GCRR",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_GCRR_SID_1_es.pdf",
+    "LE_AD_2_GCRR_SID_2_es.pdf",
+    "LE_AD_2_GCRR_SID_3_es.pdf",
+    "LE_AD_2_GCRR_SID_4_es.pdf",
+    "LE_AD_2_GCRR_SID_5_es.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "BAMKU2M",
+      "exit": "BAMKU",
+      "runways": [
+        "03"
+      ]
+    },
+    {
+      "designator": "BAMKU3N",
+      "exit": "BAMKU",
+      "runways": [
+        "21"
+      ]
+    },
+    {
+      "designator": "DESUM1M",
+      "exit": "DESUM",
+      "runways": [
+        "03"
+      ]
+    },
+    {
+      "designator": "DESUM1Y",
+      "exit": "DESUM",
+      "runways": [
+        "03"
+      ]
+    },
+    {
+      "designator": "DESUM2N",
+      "exit": "DESUM",
+      "runways": [
+        "21"
+      ]
+    },
+    {
+      "designator": "KEMEV3M",
+      "exit": "KEMEV",
+      "runways": [
+        "03"
+      ]
+    },
+    {
+      "designator": "KEMEV3N",
+      "exit": "KEMEV",
+      "runways": [
+        "21"
+      ]
+    },
+    {
+      "designator": "KORAL1G",
+      "exit": "KORAL",
+      "runways": [
+        "21"
+      ]
+    },
+    {
+      "designator": "KORAL1P",
+      "exit": "KORAL",
+      "runways": [
+        "03"
+      ]
+    },
+    {
+      "designator": "KORAL7M",
+      "exit": "KORAL",
+      "runways": [
+        "03"
+      ]
+    },
+    {
+      "designator": "KORAL9N",
+      "exit": "KORAL",
+      "runways": [
+        "21"
+      ]
+    },
+    {
+      "designator": "LARYS1M",
+      "exit": "LARYS",
+      "runways": [
+        "03"
+      ]
+    },
+    {
+      "designator": "LARYS1N",
+      "exit": "LARYS",
+      "runways": [
+        "21"
+      ]
+    },
+    {
+      "designator": "LORPO1N",
+      "exit": "LORPO",
+      "runways": [
+        "21"
+      ]
+    },
+    {
+      "designator": "LORPO3M",
+      "exit": "LORPO",
+      "runways": [
+        "03"
+      ]
+    },
+    {
+      "designator": "SAMAR1Y",
+      "exit": "SAMAR",
+      "runways": [
+        "03"
+      ],
+      "points": [
+        "RR450",
+        "PEPES",
+        "SAMAR"
+      ]
+    },
+    {
+      "designator": "SAMAR6M",
+      "exit": "SAMAR",
+      "runways": [
+        "03"
+      ]
+    },
+    {
+      "designator": "SAMAR8N",
+      "exit": "SAMAR",
+      "runways": [
+        "21"
+      ]
+    },
+    {
+      "designator": "SOTAD3M",
+      "exit": "SOTAD",
+      "runways": [
+        "03"
+      ]
+    },
+    {
+      "designator": "SOTAD3N",
+      "exit": "SOTAD",
+      "runways": [
+        "21"
+      ]
+    },
+    {
+      "designator": "TENDA3N",
+      "exit": "TENDA",
+      "runways": [
+        "21"
+      ]
+    },
+    {
+      "designator": "TENDA7M",
+      "exit": "TENDA",
+      "runways": [
+        "03"
+      ]
+    },
+    {
+      "designator": "VASTO2Y",
+      "exit": "VASTO",
+      "runways": [
+        "03"
+      ],
+      "points": [
+        "RR450",
+        "KUCOS",
+        "MANZU",
+        "VASTO"
+      ]
+    },
+    {
+      "designator": "VASTO7M",
+      "exit": "VASTO",
+      "runways": [
+        "03"
+      ]
+    },
+    {
+      "designator": "VASTO8N",
+      "exit": "VASTO",
+      "runways": [
+        "21"
+      ]
+    }
+  ]
+}

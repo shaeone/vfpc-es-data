@@ -1,0 +1,529 @@
+{
+  "icao": "LEMG",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEMG_SID_1_en.pdf",
+    "LE_AD_2_LEMG_SID_2_en.pdf",
+    "LE_AD_2_LEMG_SID_3_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "BLN4L",
+      "exit": "BLN",
+      "runways": [
+        "30"
+      ],
+      "points": [
+        "MG930",
+        "MG901",
+        "MG902",
+        "MG903",
+        "BLN"
+      ]
+    },
+    {
+      "designator": "BLN5H",
+      "exit": "BLN",
+      "runways": [
+        "13"
+      ],
+      "points": [
+        "MG813",
+        "MG801",
+        "MG555",
+        "PIZCU",
+        "MG803",
+        "GDA",
+        "BLN"
+      ]
+    },
+    {
+      "designator": "BLN5P",
+      "exit": "BLN",
+      "runways": [
+        "31"
+      ],
+      "points": [
+        "MG931",
+        "MG901",
+        "MG902",
+        "MG903",
+        "BLN"
+      ]
+    },
+    {
+      "designator": "EPATA1H",
+      "exit": "EPATA",
+      "runways": [
+        "13"
+      ],
+      "points": [
+        "MG813",
+        "EPATA"
+      ]
+    },
+    {
+      "designator": "EPATA1L",
+      "exit": "EPATA",
+      "runways": [
+        "30"
+      ],
+      "points": [
+        "MG930",
+        "MG901",
+        "MG941",
+        "MG942",
+        "MG626",
+        "EPATA"
+      ]
+    },
+    {
+      "designator": "EPATA1P",
+      "exit": "EPATA",
+      "runways": [
+        "31"
+      ],
+      "points": [
+        "MG931",
+        "MG901",
+        "MG941",
+        "MG942",
+        "MG626",
+        "EPATA"
+      ]
+    },
+    {
+      "designator": "EPATA1Q",
+      "exit": "EPATA",
+      "runways": [
+        "31"
+      ],
+      "points": [
+        "MG942",
+        "MG626",
+        "EPATA"
+      ]
+    },
+    {
+      "designator": "EPATA1V",
+      "exit": "EPATA",
+      "runways": [
+        "30"
+      ],
+      "points": [
+        "MG942",
+        "MG626",
+        "EPATA"
+      ]
+    },
+    {
+      "designator": "GDA2H",
+      "exit": "GDA",
+      "runways": [
+        "13"
+      ],
+      "points": [
+        "MG813",
+        "MG801",
+        "MG555",
+        "PIZCU",
+        "MG803",
+        "GDA"
+      ]
+    },
+    {
+      "designator": "GDA2L",
+      "exit": "GDA",
+      "runways": [
+        "30"
+      ],
+      "points": [
+        "MG930",
+        "MG901",
+        "MG902",
+        "GDA"
+      ]
+    },
+    {
+      "designator": "GDA2P",
+      "exit": "GDA",
+      "runways": [
+        "31"
+      ],
+      "points": [
+        "MG931",
+        "MG901",
+        "MG902",
+        "GDA"
+      ]
+    },
+    {
+      "designator": "INKAL1L",
+      "exit": "INKAL",
+      "runways": [
+        "30"
+      ],
+      "points": [
+        "MG930",
+        "MG901",
+        "MG902",
+        "MG904",
+        "INKAL"
+      ]
+    },
+    {
+      "designator": "INKAL3H",
+      "exit": "INKAL",
+      "runways": [
+        "13"
+      ],
+      "points": [
+        "MG813",
+        "MG801",
+        "MG821",
+        "INKAL"
+      ]
+    },
+    {
+      "designator": "INKAL3P",
+      "exit": "INKAL",
+      "runways": [
+        "31"
+      ],
+      "points": [
+        "MG931",
+        "MG901",
+        "MG902",
+        "MG904",
+        "INKAL"
+      ]
+    },
+    {
+      "designator": "JRZ2L",
+      "exit": "JRZ",
+      "runways": [
+        "30"
+      ],
+      "points": [
+        "MG930",
+        "MG901",
+        "MG911",
+        "MG912",
+        "MG913",
+        "MG842",
+        "JRZ"
+      ]
+    },
+    {
+      "designator": "JRZ3H",
+      "exit": "JRZ",
+      "runways": [
+        "13"
+      ],
+      "points": [
+        "MG833",
+        "MG834",
+        "MG841",
+        "MG452",
+        "MG842",
+        "MG843",
+        "JRZ"
+      ]
+    },
+    {
+      "designator": "JRZ3P",
+      "exit": "JRZ",
+      "runways": [
+        "31"
+      ],
+      "points": [
+        "MG931",
+        "MG901",
+        "MG911",
+        "MG912",
+        "MG913",
+        "MG842",
+        "JRZ"
+      ]
+    },
+    {
+      "designator": "NESDA1L",
+      "exit": "NESDA",
+      "runways": [
+        "30"
+      ],
+      "points": [
+        "MG930",
+        "MG901",
+        "MG902",
+        "MG904",
+        "NESDA"
+      ]
+    },
+    {
+      "designator": "NESDA2H",
+      "exit": "NESDA",
+      "runways": [
+        "13"
+      ],
+      "points": [
+        "MG813",
+        "MG801",
+        "MG821",
+        "MG822",
+        "IBACO",
+        "MG823",
+        "NESDA"
+      ]
+    },
+    {
+      "designator": "NESDA2P",
+      "exit": "NESDA",
+      "runways": [
+        "31"
+      ],
+      "points": [
+        "MG931",
+        "MG901",
+        "MG902",
+        "MG904",
+        "NESDA"
+      ]
+    },
+    {
+      "designator": "PIMOS1L",
+      "exit": "PIMOS",
+      "runways": [
+        "30"
+      ],
+      "points": [
+        "MG930",
+        "MG901",
+        "MG911",
+        "MG912",
+        "MG913",
+        "LUNUM",
+        "PIMOS"
+      ]
+    },
+    {
+      "designator": "PIMOS3H",
+      "exit": "PIMOS",
+      "runways": [
+        "13"
+      ],
+      "points": [
+        "MG833",
+        "MG834",
+        "PIMOS"
+      ]
+    },
+    {
+      "designator": "PIMOS3P",
+      "exit": "PIMOS",
+      "runways": [
+        "31"
+      ],
+      "points": [
+        "MG931",
+        "MG901",
+        "MG911",
+        "MG912",
+        "MG913",
+        "LUNUM",
+        "PIMOS"
+      ]
+    },
+    {
+      "designator": "RIXUR1H",
+      "exit": "RIXUR",
+      "runways": [
+        "13"
+      ],
+      "points": [
+        "MG813",
+        "MG801",
+        "MG821",
+        "MG822",
+        "IBACO",
+        "MG823",
+        "RIXUR"
+      ]
+    },
+    {
+      "designator": "RIXUR1L",
+      "exit": "RIXUR",
+      "runways": [
+        "30"
+      ],
+      "points": [
+        "MG930",
+        "MG901",
+        "MG902",
+        "RIXUR"
+      ]
+    },
+    {
+      "designator": "RIXUR1P",
+      "exit": "RIXUR",
+      "runways": [
+        "31"
+      ],
+      "points": [
+        "MG931",
+        "MG901",
+        "MG902",
+        "RIXUR"
+      ]
+    },
+    {
+      "designator": "SVL3L",
+      "exit": "SVL",
+      "runways": [
+        "30"
+      ],
+      "points": [
+        "MG930",
+        "MG901",
+        "MG911",
+        "MG921",
+        "MG922",
+        "SVL"
+      ]
+    },
+    {
+      "designator": "SVL4H",
+      "exit": "SVL",
+      "runways": [
+        "13"
+      ],
+      "points": [
+        "MG833",
+        "MG834",
+        "MG841",
+        "MG452",
+        "MG842",
+        "MG843",
+        "MG460",
+        "MG844",
+        "SVL"
+      ]
+    },
+    {
+      "designator": "SVL4P",
+      "exit": "SVL",
+      "runways": [
+        "31"
+      ],
+      "points": [
+        "MG931",
+        "MG901",
+        "MG911",
+        "MG921",
+        "MG922",
+        "SVL"
+      ]
+    },
+    {
+      "designator": "UMUKA1H",
+      "exit": "UMUKA",
+      "runways": [
+        "13"
+      ],
+      "points": [
+        "MG813",
+        "MG801",
+        "MG821",
+        "MG822",
+        "UMUKA"
+      ]
+    },
+    {
+      "designator": "UMUKA1L",
+      "exit": "UMUKA",
+      "runways": [
+        "30"
+      ],
+      "points": [
+        "MG930",
+        "MG901",
+        "MG902",
+        "MG904",
+        "UMUKA"
+      ]
+    },
+    {
+      "designator": "UMUKA1P",
+      "exit": "UMUKA",
+      "runways": [
+        "31"
+      ],
+      "points": [
+        "MG931",
+        "MG901",
+        "MG902",
+        "MG904",
+        "UMUKA"
+      ]
+    },
+    {
+      "designator": "VIBAS1L",
+      "exit": "VIBAS",
+      "runways": [
+        "30"
+      ],
+      "points": [
+        "MG930",
+        "MG901",
+        "MG902",
+        "GDA",
+        "VIBAS"
+      ]
+    },
+    {
+      "designator": "VIBAS4H",
+      "exit": "VIBAS",
+      "runways": [
+        "13"
+      ],
+      "points": [
+        "MG813",
+        "MG801",
+        "MG821",
+        "MG822",
+        "IBACO",
+        "MG823",
+        "RIXUR",
+        "VIBAS"
+      ]
+    },
+    {
+      "designator": "VIBAS4P",
+      "exit": "VIBAS",
+      "runways": [
+        "31"
+      ],
+      "points": [
+        "MG931",
+        "MG901",
+        "MG902",
+        "GDA",
+        "VIBAS"
+      ]
+    }
+  ],
+  "ignored": [
+    "AL3H",
+    "BAS4H",
+    "LED27A",
+    "LED27B",
+    "LEMG1H",
+    "LEMG1L",
+    "LEMG1P",
+    "LER86B",
+    "NKAL3H",
+    "VL4H",
+    "XUR1L",
+    "XUR1P"
+  ]
+}

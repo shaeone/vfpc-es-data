@@ -1,0 +1,56 @@
+{
+  "icao": "LELN",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LELN_SID_1_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "RATAS1H",
+      "exit": "RATAS",
+      "runways": [
+        "05"
+      ]
+    },
+    {
+      "designator": "RATAS2G",
+      "exit": "RATAS",
+      "runways": [
+        "05"
+      ]
+    },
+    {
+      "designator": "ROVAK1G",
+      "exit": "ROVAK",
+      "runways": [
+        "05"
+      ]
+    },
+    {
+      "designator": "ROVAK1H",
+      "exit": "ROVAK",
+      "runways": [
+        "05"
+      ]
+    },
+    {
+      "designator": "ZMR1H",
+      "exit": "ZMR",
+      "runways": [
+        "05"
+      ]
+    },
+    {
+      "designator": "ZMR2G",
+      "exit": "ZMR",
+      "runways": [
+        "05"
+      ]
+    }
+  ],
+  "ignored": [
+    "LER71A",
+    "VAK1G",
+    "VAK1H"
+  ]
+}

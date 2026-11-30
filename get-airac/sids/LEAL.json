@@ -1,0 +1,142 @@
+{
+  "icao": "LEAL",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEAL_SID_1_en.pdf",
+    "LE_AD_2_LEAL_SID_2_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "ASTRO4A",
+      "exit": "ASTRO",
+      "runways": [
+        "10"
+      ]
+    },
+    {
+      "designator": "ASTRO5D",
+      "exit": "ASTRO",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "CATON3C",
+      "exit": "CATON",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "CATON4A",
+      "exit": "CATON",
+      "runways": [
+        "10"
+      ]
+    },
+    {
+      "designator": "CATON4C",
+      "exit": "CATON",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "MAGAL2D",
+      "exit": "MAGAL",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "MAGAL3A",
+      "exit": "MAGAL",
+      "runways": [
+        "10"
+      ]
+    },
+    {
+      "designator": "MITOS2C",
+      "exit": "MITOS",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "MITOS3A",
+      "exit": "MITOS",
+      "runways": [
+        "10"
+      ]
+    },
+    {
+      "designator": "RESTU3A",
+      "exit": "RESTU",
+      "runways": [
+        "10"
+      ]
+    },
+    {
+      "designator": "RESTU3B",
+      "exit": "RESTU",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "SOPET2F",
+      "exit": "SOPET",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "SOPET2G",
+      "exit": "SOPET",
+      "runways": [
+        "10"
+      ]
+    },
+    {
+      "designator": "VLC4A",
+      "exit": "VLC",
+      "runways": [
+        "10"
+      ]
+    },
+    {
+      "designator": "VLC4D",
+      "exit": "VLC",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "YES3D",
+      "exit": "YES",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "YES4A",
+      "exit": "YES",
+      "runways": [
+        "10"
+      ]
+    }
+  ],
+  "ignored": [
+    "ITOS2C",
+    "LED21B",
+    "LED35A",
+    "LED35B",
+    "LED97B",
+    "LETR60L",
+    "LETR66H",
+    "LETR66L",
+    "LETR67H",
+    "LETR67L",
+    "PET2G"
+  ]
+}

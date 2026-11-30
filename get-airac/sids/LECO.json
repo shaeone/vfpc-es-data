@@ -1,0 +1,184 @@
+{
+  "icao": "LECO",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LECO_SID_1_es.pdf",
+    "LE_AD_2_LECO_SID_2_es.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "DEMOS1H",
+      "exit": "DEMOS",
+      "runways": []
+    },
+    {
+      "designator": "DEMOS1P",
+      "exit": "DEMOS",
+      "runways": [
+        "21"
+      ]
+    },
+    {
+      "designator": "DEMOS1R",
+      "exit": "DEMOS",
+      "runways": [
+        "03"
+      ]
+    },
+    {
+      "designator": "FORNO1H",
+      "exit": "FORNO",
+      "runways": []
+    },
+    {
+      "designator": "FORNO1P",
+      "exit": "FORNO",
+      "runways": []
+    },
+    {
+      "designator": "FORNO1R",
+      "exit": "FORNO",
+      "runways": []
+    },
+    {
+      "designator": "KORAV1H",
+      "exit": "KORAV",
+      "runways": []
+    },
+    {
+      "designator": "KORAV1P",
+      "exit": "KORAV",
+      "runways": []
+    },
+    {
+      "designator": "KORAV1R",
+      "exit": "KORAV",
+      "runways": [],
+      "points": [
+        "CO600",
+        "KORAV"
+      ]
+    },
+    {
+      "designator": "LOMDA1H",
+      "exit": "LOMDA",
+      "runways": []
+    },
+    {
+      "designator": "LOMDA1P",
+      "exit": "LOMDA",
+      "runways": []
+    },
+    {
+      "designator": "LOMDA1R",
+      "exit": "LOMDA",
+      "runways": [],
+      "points": [
+        "CO600",
+        "LOMDA"
+      ]
+    },
+    {
+      "designator": "MEGAT1H",
+      "exit": "MEGAT",
+      "runways": []
+    },
+    {
+      "designator": "MEGAT1P",
+      "exit": "MEGAT",
+      "runways": []
+    },
+    {
+      "designator": "MEGAT1R",
+      "exit": "MEGAT",
+      "runways": [],
+      "points": [
+        "CO600",
+        "MEGAT"
+      ]
+    },
+    {
+      "designator": "NARBO1H",
+      "exit": "NARBO",
+      "runways": []
+    },
+    {
+      "designator": "NARBO1P",
+      "exit": "NARBO",
+      "runways": []
+    },
+    {
+      "designator": "NARBO1R",
+      "exit": "NARBO",
+      "runways": [],
+      "points": [
+        "CO600",
+        "CO403",
+        "CO610",
+        "NARBO"
+      ]
+    },
+    {
+      "designator": "NEXEP1H",
+      "exit": "NEXEP",
+      "runways": []
+    },
+    {
+      "designator": "NEXEP1P",
+      "exit": "NEXEP",
+      "runways": []
+    },
+    {
+      "designator": "NEXEP1R",
+      "exit": "NEXEP",
+      "runways": [],
+      "points": [
+        "CO600",
+        "CO403",
+        "NEXEP"
+      ]
+    },
+    {
+      "designator": "RIVEM1H",
+      "exit": "RIVEM",
+      "runways": []
+    },
+    {
+      "designator": "RIVEM1P",
+      "exit": "RIVEM",
+      "runways": []
+    },
+    {
+      "designator": "RIVEM1R",
+      "exit": "RIVEM",
+      "runways": [],
+      "points": [
+        "CO600",
+        "RIVEM"
+      ]
+    },
+    {
+      "designator": "ROXER1H",
+      "exit": "ROXER",
+      "runways": []
+    },
+    {
+      "designator": "ROXER1P",
+      "exit": "ROXER",
+      "runways": []
+    },
+    {
+      "designator": "ROXER1R",
+      "exit": "ROXER",
+      "runways": [],
+      "points": [
+        "CO600",
+        "ROXER"
+      ]
+    }
+  ],
+  "ignored": [
+    "LECO1H",
+    "LECO1R"
+  ]
+}

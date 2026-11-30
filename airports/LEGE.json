@@ -19,12 +19,13 @@
             "EN"
           ],
           "route": [
-            "BGR N855 KANIG"
+            "N855",
+            "KANIG"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT KANIG es el tramo de N855; AIP tambien: L110->DIBER FL95-660, L16->NUCAT FL75-195, M984->BISBA FL95-145, N975->BISBA FL95-660"
             }
           ]
         },
@@ -39,12 +40,12 @@
             "LESJ"
           ],
           "route": [
-            "BGR N855"
+            "N855"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L110->DIBER FL95-660, L16->NUCAT FL75-195, M984->BISBA FL95-145, N975->BISBA FL95-660"
             }
           ]
         },
@@ -57,12 +58,12 @@
             "LESL"
           ],
           "route": [
-            "BGR L16"
+            "L16"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L110->DIBER FL95-660, M984->BISBA FL95-145, N855->KANIG FL95-660, N975->BISBA FL95-660"
             }
           ]
         },
@@ -71,12 +72,12 @@
           "min": 95,
           "max": 660,
           "route": [
-            "BGR L16"
+            "L16"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L110->DIBER FL95-660, M984->BISBA FL95-145, N855->KANIG FL95-660, N975->BISBA FL95-660"
             }
           ]
         },
@@ -85,12 +86,12 @@
           "min": 95,
           "max": 660,
           "route": [
-            "BGR N855"
+            "N855"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L110->DIBER FL95-660, L16->NUCAT FL75-195, M984->BISBA FL95-145, N975->BISBA FL95-660"
             }
           ]
         }
@@ -102,13 +103,10 @@
         {
           "dir": "EVEN",
           "min": 195,
-          "route": [
-            "GEANT DCT"
-          ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N727->GIR FL195-660"
             }
           ]
         }
@@ -128,12 +126,12 @@
             "LESU"
           ],
           "route": [
-            "MAMUK L110"
+            "L110"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N31->SLL FL125-245"
             }
           ]
         },
@@ -151,12 +149,12 @@
             "LEXJ"
           ],
           "route": [
-            "MAMUK L110"
+            "L110"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N31->SLL FL125-245"
             }
           ]
         },
@@ -174,12 +172,12 @@
             "LEVX"
           ],
           "route": [
-            "MAMUK L110"
+            "L110"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N31->SLL FL125-245"
             }
           ]
         },
@@ -188,12 +186,12 @@
           "min": 95,
           "max": 660,
           "route": [
-            "MAMUK L110"
+            "L110"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N31->SLL FL125-245"
             }
           ]
         }
@@ -208,13 +206,10 @@
           "dests": [
             "LERS"
           ],
-          "route": [
-            "VIBOK"
-          ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->REBUL FL105-660, T410->SLL FL145-660"
             }
           ]
         }

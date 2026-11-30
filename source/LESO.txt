@@ -1,10 +1,16 @@
-# LESO - importado de Sid.json (grupo 2, 20 aeropuertos) (esquema antiguo)
-# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
-# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
-BTZ  dir=even
+# LESO - puntos de salida SID: SID del AIP, aerovias y directos permitidos
+# Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
+# Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
+# route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
+# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
+# Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
-PPN
-
-CEGAM  dir=odd
-
-BLV  dir=odd
+# BTZ: sin tramos de aerovia en el AIP
+BTZ     dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+# PPN: L866 -> PIPOR FL195-660 | L866 <- VEGEL FL65-195 | M176 -> EXEMU FL145-660 | M299 -> GOMSO FL75-245 | M299 <- KUDEX FL65-195 | M601 -> MALOB FL65-660 | M601 <- TURPU FL65-660 | N10 -> NOLSA FL65-660 | N10 <- DITOP FL65-145 | N857 -> NOLSA FL65-660 | N857 <- NETUK FL195-660 | N976 -> ERAKI FL195-660 | N976 <- MIRPO FL145-660 | N995 -> LATEK FL195-660 | P152 -> PODUX FL85-660 | P152 <- TURPU FL65-660 | T424 <- ARVID FL195-660
+PPN     PPN1B PPN1C PPN1Z PPN2U PPN2W note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M299->GOMSO FL75-245, M601->MALOB FL65-660, N10->NOLSA FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
+# CEGAM: L176 -> BAGAS FL95-660 | L176 <- DGO FL95-660 | M601 -> BLV FL95-660 | M601 <- MALOB FL75-660
+CEGAM   CEGAM2E CEGAM2Y CEGAM2Z CEGAM3D dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L176->BAGAS FL95-660, M601->BLV FL95-660"
+# BLV: L14 <- AMTOS FL95-660 | L14 -> POPUL FL145-660 | M190 <- ICASO FL75-660 | M190 -> CALCE FL95-660 | M601 <- CEGAM FL95-660 | N75 -> DOSUL FL95-660 | N867 <- MAPAX FL95-660 | N867 -> DGO FL145-660 | P87 -> XIZCA FL95-660 | T429 -> VRA FL95-145
+BLV     BLV2A BLV2Y BLV2Z BLV4B dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L14->POPUL FL145-660, M190->CALCE FL95-660, N75->DOSUL FL95-660, N867->DGO FL145-660, P87->XIZCA FL95-660, T429->VRA FL95-145"

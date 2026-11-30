@@ -23,12 +23,12 @@
             "LEVS"
           ],
           "route": [
-            "ALOSU M601"
+            "M601"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -46,12 +46,12 @@
             "LEVX"
           ],
           "route": [
-            "ALOSU M601"
+            "M601"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -60,12 +60,12 @@
           "min": 105,
           "max": 660,
           "route": [
-            "ALOSU M601"
+            "M601"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -79,12 +79,12 @@
           "min": 135,
           "max": 305,
           "route": [
-            "BARBO N608"
+            "N608"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -101,12 +101,12 @@
             "LEVC"
           ],
           "route": [
-            "OSVAK L110"
+            "L110"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -115,12 +115,12 @@
           "min": 75,
           "max": 305,
           "route": [
-            "OSVAK L110"
+            "L110"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -137,12 +137,12 @@
             "LEGE"
           ],
           "route": [
-            "REBUL L110"
+            "L110"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->GEMAS FL105-660, N863->ARBEK FL115-660"
             }
           ]
         },
@@ -151,12 +151,12 @@
           "min": 95,
           "max": 305,
           "route": [
-            "REBUL L110"
+            "L110"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->GEMAS FL105-660, N863->ARBEK FL115-660"
             }
           ]
         }
@@ -173,13 +173,10 @@
             "LERS",
             "LEBL"
           ],
-          "route": [
-            "VIBOK"
-          ],
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->REBUL FL105-660, T410->SLL FL145-660"
             }
           ]
         }

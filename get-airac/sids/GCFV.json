@@ -1,0 +1,206 @@
+{
+  "icao": "GCFV",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_GCFV_SID_1_es.pdf",
+    "LE_AD_2_GCFV_SID_2_en.pdf",
+    "LE_AD_2_GCFV_SID_3_es.pdf",
+    "LE_AD_2_GCFV_SID_4_es.pdf",
+    "LE_AD_2_GCFV_SID_5_es.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "KORAL1Q",
+      "exit": "KORAL",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "KORAL1S",
+      "exit": "KORAL",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "KORAL1W",
+      "exit": "KORAL",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "KORAL7R",
+      "exit": "KORAL",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "LARYS1G",
+      "exit": "LARYS",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "LARYS4R",
+      "exit": "LARYS",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "LARYS5Q",
+      "exit": "LARYS",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "LORPO4Q",
+      "exit": "LORPO",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "LORPO4R",
+      "exit": "LORPO",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "LORPO5Q",
+      "exit": "LORPO",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "LORPO5R",
+      "exit": "LORPO",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "FV780",
+        "FV781",
+        "LORPO"
+      ]
+    },
+    {
+      "designator": "LUNOB3R",
+      "exit": "LUNOB",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "LUNOB4Q",
+      "exit": "LUNOB",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "LUNOB5Q",
+      "exit": "LUNOB",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "MAPED3R",
+      "exit": "MAPED",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "MAPED4Q",
+      "exit": "MAPED",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "MAPED5Q",
+      "exit": "MAPED",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "SAMAR1Q",
+      "exit": "SAMAR",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "SAMAR1S",
+      "exit": "SAMAR",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "SAMAR7R",
+      "exit": "SAMAR",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "FV780",
+        "FV781",
+        "ARGOX",
+        "PEPES",
+        "SAMAR"
+      ]
+    },
+    {
+      "designator": "VASTO1Q",
+      "exit": "VASTO",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "VASTO1S",
+      "exit": "VASTO",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "ADOVO",
+        "FV672",
+        "LTE",
+        "YOLAS",
+        "VASTO"
+      ]
+    },
+    {
+      "designator": "VASTO8R",
+      "exit": "VASTO",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "FV780",
+        "FV781",
+        "ARGOX",
+        "YOLAS",
+        "VASTO"
+      ]
+    }
+  ],
+  "ignored": [
+    "GCD79A",
+    "GCD79C",
+    "GCFV1Q",
+    "GCFV1R"
+  ]
+}

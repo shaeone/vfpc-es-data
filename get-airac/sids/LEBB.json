@@ -1,0 +1,279 @@
+{
+  "icao": "LEBB",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEBB_SID_1_es.pdf",
+    "LE_AD_2_LEBB_SID_2_es.pdf",
+    "LE_AD_2_LEBB_SID_3_es.pdf",
+    "LE_AD_2_LEBB_SID_4_es.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "AMTOS4R",
+      "exit": "AMTOS",
+      "runways": [],
+      "points": [
+        "BB400",
+        "OXERA",
+        "BB401",
+        "BB402",
+        "AMTOS"
+      ]
+    },
+    {
+      "designator": "AMTOS4S",
+      "exit": "AMTOS",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "AMTOS5A",
+      "exit": "AMTOS",
+      "runways": [],
+      "points": [
+        "BB500",
+        "AMTOS"
+      ]
+    },
+    {
+      "designator": "AMTOS6B",
+      "exit": "AMTOS",
+      "runways": [],
+      "points": [
+        "LUKEP",
+        "AMTOS"
+      ]
+    },
+    {
+      "designator": "CALCE5R",
+      "exit": "CALCE",
+      "runways": [],
+      "points": [
+        "BB400",
+        "OXERA",
+        "BLV",
+        "CALCE"
+      ]
+    },
+    {
+      "designator": "CALCE5S",
+      "exit": "CALCE",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "CALCE6B",
+      "exit": "CALCE",
+      "runways": [],
+      "points": [
+        "LUKEP",
+        "CALCE"
+      ]
+    },
+    {
+      "designator": "CALCE7A",
+      "exit": "CALCE",
+      "runways": [],
+      "points": [
+        "BB500",
+        "CALCE"
+      ]
+    },
+    {
+      "designator": "DOSUL4R",
+      "exit": "DOSUL",
+      "runways": [],
+      "points": [
+        "BB400",
+        "OXERA",
+        "BB403",
+        "BB404",
+        "BB405",
+        "BB406",
+        "DOSUL"
+      ]
+    },
+    {
+      "designator": "DOSUL4S",
+      "exit": "DOSUL",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "DOSUL5A",
+      "exit": "DOSUL",
+      "runways": [],
+      "points": [
+        "BB500",
+        "DOSUL"
+      ]
+    },
+    {
+      "designator": "DOSUL5B",
+      "exit": "DOSUL",
+      "runways": [],
+      "points": [
+        "LUKEP",
+        "DOSUL"
+      ]
+    },
+    {
+      "designator": "MAPAX4R",
+      "exit": "MAPAX",
+      "runways": [],
+      "points": [
+        "BB400",
+        "OXERA",
+        "BB403",
+        "BB404",
+        "BB405",
+        "MAPAX"
+      ]
+    },
+    {
+      "designator": "MAPAX4S",
+      "exit": "MAPAX",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "MAPAX5A",
+      "exit": "MAPAX",
+      "runways": [],
+      "points": [
+        "BB500",
+        "MAPAX"
+      ]
+    },
+    {
+      "designator": "MAPAX5B",
+      "exit": "MAPAX",
+      "runways": [],
+      "points": [
+        "LUKEP",
+        "MAPAX"
+      ]
+    },
+    {
+      "designator": "PPN3H",
+      "exit": "PPN",
+      "runways": [],
+      "points": [
+        "BB700",
+        "PPN"
+      ]
+    },
+    {
+      "designator": "PPN3R",
+      "exit": "PPN",
+      "runways": [],
+      "points": [
+        "BB400",
+        "OXERA",
+        "BB407",
+        "ICASO",
+        "PPN"
+      ]
+    },
+    {
+      "designator": "PPN3S",
+      "exit": "PPN",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "PPN4E",
+      "exit": "PPN",
+      "runways": [],
+      "points": [
+        "BB500",
+        "BB501",
+        "ICASO",
+        "PPN"
+      ]
+    },
+    {
+      "designator": "SSN3R",
+      "exit": "SSN",
+      "runways": [],
+      "points": [
+        "BB400",
+        "OXERA",
+        "BB407",
+        "ICASO",
+        "SSN"
+      ]
+    },
+    {
+      "designator": "SSN3S",
+      "exit": "SSN",
+      "runways": [
+        "28"
+      ]
+    },
+    {
+      "designator": "SSN4A",
+      "exit": "SSN",
+      "runways": [],
+      "points": [
+        "BB500",
+        "BB501",
+        "ICASO",
+        "SSN"
+      ]
+    },
+    {
+      "designator": "SSN4B",
+      "exit": "SSN",
+      "runways": [],
+      "points": [
+        "LUKEP",
+        "SSN"
+      ]
+    },
+    {
+      "designator": "XIZCA1A",
+      "exit": "XIZCA",
+      "runways": [],
+      "points": [
+        "BB500",
+        "XIZCA"
+      ]
+    },
+    {
+      "designator": "XIZCA1B",
+      "exit": "XIZCA",
+      "runways": []
+    },
+    {
+      "designator": "XIZCA1R",
+      "exit": "XIZCA",
+      "runways": [],
+      "points": [
+        "BB400",
+        "OXERA",
+        "BB403",
+        "BB404",
+        "XIZCA"
+      ]
+    },
+    {
+      "designator": "XIZCA1S",
+      "exit": "XIZCA",
+      "runways": [
+        "28"
+      ]
+    }
+  ],
+  "ignored": [
+    "LEBB1A",
+    "LEBB1B",
+    "LEBB1R",
+    "LEBB1S"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "icao": "LEAB",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEAB_SID_1_es.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "SOSAV3A",
+      "exit": "SOSAV",
+      "runways": [
+        "09"
+      ]
+    },
+    {
+      "designator": "SOSAV3B",
+      "exit": "SOSAV",
+      "runways": [
+        "09"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "icao": "LEMI",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEMI_SID_1_en.pdf",
+    "LE_AD_2_LEMI_SID_2_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "ALT1L",
+      "exit": "ALT",
+      "runways": [
+        "05"
+      ]
+    },
+    {
+      "designator": "ALT1S",
+      "exit": "ALT",
+      "runways": [
+        "23"
+      ]
+    },
+    {
+      "designator": "DINCO1L",
+      "exit": "DINCO",
+      "runways": [
+        "05"
+      ]
+    },
+    {
+      "designator": "DINCO1S",
+      "exit": "DINCO",
+      "runways": [
+        "23"
+      ]
+    },
+    {
+      "designator": "RESTU1L",
+      "exit": "RESTU",
+      "runways": [
+        "05"
+      ]
+    },
+    {
+      "designator": "RESTU1S",
+      "exit": "RESTU",
+      "runways": [
+        "23"
+      ]
+    }
+  ],
+  "ignored": [
+    "LED97B",
+    "NCO1L",
+    "TU1L",
+    "TU1S"
+  ]
+}

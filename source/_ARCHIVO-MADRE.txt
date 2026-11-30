@@ -49,10 +49,14 @@
 # nodests=LF,LP
 #     Prefijos de destino EXCLUIDOS. Se puede combinar con dests.
 #
-# route="NANDO2U SIE2U;SIE3B"
-#     Rutas de continuación válidas. ";" separa alternativas; dentro de cada
-#     alternativa, los puntos van en orden y separados por espacios.
-#     Hace falta comillas porque lleva espacios.
+# route="N861;RODRA"
+#     Rutas de continuación válidas, escritas como lo que sigue al punto.
+#     ";" separa alternativas. Una aerovia se escribe sola ("N861") y un
+#     directo también ("RODRA"), SIN la palabra DCT.
+#     NO se repite el punto de salida: el plugin ya quita del principio de la
+#     ruta el punto de la SID antes de compararla, así que "GALAT N861" no
+#     coincide nunca y da RTE.
+#     Varios tokens seguidos ("N861 RODRA") exigen esa secuencia completa.
 #
 # note=- | note="texto" | (sin note)
 #     Es el interruptor del aviso WRN. Ver el apartado 3.
@@ -104,7 +108,7 @@
 # ---------------------------------------------------------------------------
 #
 # Un punto con todas las opciones y aviso propio:
-# EJEMP  EJEMP1A EJEMP2B  dir=even min=240 max=340 dests="LE GC EG" nodests=LF route="NANDO2U SIE2U;SIE3B" note="Ejemplo: aviso personalizado"
+# EJEMP  EJEMP1A EJEMP2B  dir=even min=240 max=340 dests="LE GC EG" nodests=LF route="N861;RODRA" note="Ejemplo: aviso personalizado"
 #
 # El mismo punto, alternativa para otra salida y ya completo (sin WRN):
 # EJEMP  EJEMP3C  dir=odd min=260 max=340 dests=LE note=-

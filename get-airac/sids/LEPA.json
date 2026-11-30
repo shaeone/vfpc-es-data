@@ -1,0 +1,462 @@
+{
+  "icao": "LEPA",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEPA_LESJ_SID_1_en.pdf",
+    "LE_AD_2_LEPA_LESJ_SID_2_en.pdf",
+    "LE_AD_2_LEPA_LESJ_SID_3_en.pdf",
+    "LE_AD_2_LEPA_LESJ_SID_4_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "BAVER3Z",
+      "exit": "BAVER",
+      "runways": [
+        "24L",
+        "24R"
+      ],
+      "points": [
+        "BITLO",
+        "BAVER"
+      ]
+    },
+    {
+      "designator": "BAVER4S",
+      "exit": "BAVER",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "BAVER4T",
+      "exit": "BAVER",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "BAVER5A",
+      "exit": "BAVER",
+      "runways": [
+        "24R"
+      ],
+      "points": [
+        "BITLO",
+        "BAVER"
+      ]
+    },
+    {
+      "designator": "BAVER6B",
+      "exit": "BAVER",
+      "runways": [
+        "06R"
+      ]
+    },
+    {
+      "designator": "BAVER6G",
+      "exit": "BAVER",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "CDP2E",
+      "exit": "CDP",
+      "runways": [
+        "06R"
+      ]
+    },
+    {
+      "designator": "CDP2L",
+      "exit": "CDP",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "DRAGO3Z",
+      "exit": "DRAGO",
+      "runways": [
+        "24L",
+        "24R"
+      ]
+    },
+    {
+      "designator": "DRAGO4L",
+      "exit": "DRAGO",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "DRAGO5A",
+      "exit": "DRAGO",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "DRAGO5B",
+      "exit": "DRAGO",
+      "runways": [
+        "06R"
+      ]
+    },
+    {
+      "designator": "DRAGO5N",
+      "exit": "DRAGO",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "DRAGO5R",
+      "exit": "DRAGO",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "EPAMA3Z",
+      "exit": "EPAMA",
+      "runways": [
+        "24L",
+        "24R"
+      ]
+    },
+    {
+      "designator": "EPAMA4A",
+      "exit": "EPAMA",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "EPAMA4L",
+      "exit": "EPAMA",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "EPAMA4N",
+      "exit": "EPAMA",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "EPAMA4R",
+      "exit": "EPAMA",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "EPAMA5B",
+      "exit": "EPAMA",
+      "runways": [
+        "06R"
+      ]
+    },
+    {
+      "designator": "ESPOR3Z",
+      "exit": "ESPOR",
+      "runways": [
+        "24L",
+        "24R"
+      ]
+    },
+    {
+      "designator": "ESPOR4L",
+      "exit": "ESPOR",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "ESPOR5A",
+      "exit": "ESPOR",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "ESPOR5B",
+      "exit": "ESPOR",
+      "runways": [
+        "06R"
+      ]
+    },
+    {
+      "designator": "ESPOR5N",
+      "exit": "ESPOR",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "ESPOR5R",
+      "exit": "ESPOR",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "GALAT3Z",
+      "exit": "GALAT",
+      "runways": [
+        "24L",
+        "24R"
+      ]
+    },
+    {
+      "designator": "GALAT4L",
+      "exit": "GALAT",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "GALAT5A",
+      "exit": "GALAT",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "GALAT5B",
+      "exit": "GALAT",
+      "runways": [
+        "06R"
+      ]
+    },
+    {
+      "designator": "GALAT5N",
+      "exit": "GALAT",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "GALAT5R",
+      "exit": "GALAT",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "ISTER3G",
+      "exit": "ISTER",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "ISTER3L",
+      "exit": "ISTER",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "ISTER5A",
+      "exit": "ISTER",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "ISTER6B",
+      "exit": "ISTER",
+      "runways": [
+        "06R"
+      ]
+    },
+    {
+      "designator": "MEBUT4G",
+      "exit": "MEBUT",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "MEBUT6A",
+      "exit": "MEBUT",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "MEBUT6B",
+      "exit": "MEBUT",
+      "runways": [
+        "06R"
+      ]
+    },
+    {
+      "designator": "MEBUT6L",
+      "exit": "MEBUT",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "MEROS4G",
+      "exit": "MEROS",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "MEROS4L",
+      "exit": "MEROS",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "MEROS6A",
+      "exit": "MEROS",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "MEROS9B",
+      "exit": "MEROS",
+      "runways": [
+        "06R"
+      ]
+    },
+    {
+      "designator": "MORSS4G",
+      "exit": "MORSS",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "MORSS4L",
+      "exit": "MORSS",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "MORSS6A",
+      "exit": "MORSS",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "MORSS7E",
+      "exit": "MORSS",
+      "runways": [
+        "06R"
+      ]
+    },
+    {
+      "designator": "NELUX3A",
+      "exit": "NELUX",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "NELUX3Z",
+      "exit": "NELUX",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "NELUX4B",
+      "exit": "NELUX",
+      "runways": [
+        "06R"
+      ]
+    },
+    {
+      "designator": "NELUX4L",
+      "exit": "NELUX",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "OSGAL4G",
+      "exit": "OSGAL",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "OSGAL6A",
+      "exit": "OSGAL",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "OSGAL6B",
+      "exit": "OSGAL",
+      "runways": [
+        "06R"
+      ]
+    },
+    {
+      "designator": "OSGAL6L",
+      "exit": "OSGAL",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "PTC4G",
+      "exit": "PTC",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "PTC5A",
+      "exit": "PTC",
+      "runways": [
+        "24R"
+      ]
+    },
+    {
+      "designator": "TONIS3L",
+      "exit": "TONIS",
+      "runways": [
+        "06L"
+      ]
+    },
+    {
+      "designator": "TONIS5E",
+      "exit": "TONIS",
+      "runways": [
+        "06R"
+      ]
+    }
+  ],
+  "ignored": [
+    "AL6A",
+    "AMA4L",
+    "AMA5B",
+    "ER6G",
+    "LED21B",
+    "LEPA2A",
+    "LEPA3B",
+    "LEPA3L",
+    "LEPA3Z",
+    "LETR67L",
+    "LETR68L",
+    "STER3L",
+    "STER6B",
+    "VER6B",
+    "VER6G"
+  ]
+}

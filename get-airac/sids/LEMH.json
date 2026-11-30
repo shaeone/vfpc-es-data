@@ -1,0 +1,218 @@
+{
+  "icao": "LEMH",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEMH_SID_1_en.pdf",
+    "LE_AD_2_LEMH_SID_2_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "BAVER2H",
+      "exit": "BAVER",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "BAVER3C",
+      "exit": "BAVER",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "BAVER3D",
+      "exit": "BAVER",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "EDULI2H",
+      "exit": "EDULI",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "EDULI3C",
+      "exit": "EDULI",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "EDULI3D",
+      "exit": "EDULI",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "EPAMA2H",
+      "exit": "EPAMA",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "EPAMA3C",
+      "exit": "EPAMA",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "EPAMA3D",
+      "exit": "EPAMA",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "ISTER2C",
+      "exit": "ISTER",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "ISTER2D",
+      "exit": "ISTER",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "LUNIK4C",
+      "exit": "LUNIK",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "LUNIK4D",
+      "exit": "LUNIK",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "MAMEB1H",
+      "exit": "MAMEB",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "MAMEB2C",
+      "exit": "MAMEB",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "MAMEB2D",
+      "exit": "MAMEB",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "MEROS2C",
+      "exit": "MEROS",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "MEROS3D",
+      "exit": "MEROS",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "MJV4H",
+      "exit": "MJV",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "MJV5C",
+      "exit": "MJV",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "MJV5D",
+      "exit": "MJV",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "MORSS3C",
+      "exit": "MORSS",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "MORSS3D",
+      "exit": "MORSS",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "NEVIC1H",
+      "exit": "NEVIC",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "NEVIC2C",
+      "exit": "NEVIC",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "NEVIC2D",
+      "exit": "NEVIC",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "SARGO3C",
+      "exit": "SARGO",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "SARGO4G",
+      "exit": "SARGO",
+      "runways": [
+        "19"
+      ]
+    }
+  ],
+  "ignored": [
+    "IC2C",
+    "JV5C",
+    "LED21B",
+    "LETR67L",
+    "LETR68L",
+    "LI3C",
+    "MA3C",
+    "RGO4G",
+    "SS3C",
+    "SS3D"
+  ]
+}

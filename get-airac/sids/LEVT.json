@@ -1,0 +1,109 @@
+{
+  "icao": "LEVT",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEVT_SID_1_en.pdf",
+    "LE_AD_2_LEVT_SID_2_en.pdf",
+    "LE_AD_2_LEVT_SID_3_en.pdf",
+    "LE_AD_2_LEVT_SID_4_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "BLV2N",
+      "exit": "BLV",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "BLV2X",
+      "exit": "BLV",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "BLV3D",
+      "exit": "BLV",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "CEGAM3B",
+      "exit": "CEGAM",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "CEGAM4F",
+      "exit": "CEGAM",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "DGO1M",
+      "exit": "DGO",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "DGO2B",
+      "exit": "DGO",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "NEA4D",
+      "exit": "NEA",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "PPN1Y",
+      "exit": "PPN",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "PPN2D",
+      "exit": "PPN",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "PPN3A",
+      "exit": "PPN",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "RATAS1L",
+      "exit": "RATAS",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "VRA2A",
+      "exit": "VRA",
+      "runways": [
+        "04"
+      ]
+    }
+  ],
+  "ignored": [
+    "LED47A",
+    "LER99A",
+    "LER99B",
+    "LER99C"
+  ]
+}

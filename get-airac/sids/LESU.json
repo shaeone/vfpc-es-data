@@ -1,0 +1,22 @@
+{
+  "icao": "LESU",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LESU_SID_1_es.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "REBUL1Z",
+      "exit": "REBUL",
+      "runways": [
+        "21"
+      ],
+      "points": [
+        "SU500",
+        "SU501",
+        "SU502",
+        "REBUL"
+      ]
+    }
+  ]
+}

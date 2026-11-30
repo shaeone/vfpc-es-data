@@ -1,0 +1,172 @@
+{
+  "icao": "LEVC",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEVC_SID_1_en.pdf",
+    "LE_AD_2_LEVC_SID_2_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "ALT5B",
+      "exit": "ALT",
+      "runways": [
+        "12"
+      ]
+    },
+    {
+      "designator": "ALT6A",
+      "exit": "ALT",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "ASTRO6F",
+      "exit": "ASTRO",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "ASTRO6G",
+      "exit": "ASTRO",
+      "runways": [
+        "12"
+      ]
+    },
+    {
+      "designator": "CENTA8A",
+      "exit": "CENTA",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "CENTA8G",
+      "exit": "CENTA",
+      "runways": [
+        "12"
+      ]
+    },
+    {
+      "designator": "MANDY7G",
+      "exit": "MANDY",
+      "runways": [
+        "12"
+      ]
+    },
+    {
+      "designator": "MANDY8A",
+      "exit": "MANDY",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "NARGO4A",
+      "exit": "NARGO",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "NARGO4B",
+      "exit": "NARGO",
+      "runways": [
+        "12"
+      ]
+    },
+    {
+      "designator": "ODSEN1B",
+      "exit": "ODSEN",
+      "runways": [
+        "12"
+      ]
+    },
+    {
+      "designator": "ODSEN2A",
+      "exit": "ODSEN",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "ODSEN2H",
+      "exit": "ODSEN",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "ORVUS1G",
+      "exit": "ORVUS",
+      "runways": [
+        "12"
+      ]
+    },
+    {
+      "designator": "ORVUS2A",
+      "exit": "ORVUS",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "ORVUS2B",
+      "exit": "ORVUS",
+      "runways": [
+        "12"
+      ]
+    },
+    {
+      "designator": "ORVUS2H",
+      "exit": "ORVUS",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "SOPET5B",
+      "exit": "SOPET",
+      "runways": [
+        "12"
+      ]
+    },
+    {
+      "designator": "SOPET6A",
+      "exit": "SOPET",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "TATOS5B",
+      "exit": "TATOS",
+      "runways": [
+        "12"
+      ]
+    },
+    {
+      "designator": "TATOS7A",
+      "exit": "TATOS",
+      "runways": [
+        "30"
+      ]
+    }
+  ],
+  "ignored": [
+    "DSEN1B",
+    "DSEN2A",
+    "DSEN2H",
+    "LED21B",
+    "LETR60L",
+    "LETR67L",
+    "NDY7G",
+    "PET5B",
+    "PET6A",
+    "RVUS1G",
+    "RVUS2A",
+    "RVUS2B",
+    "RVUS2H"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "icao": "LEXJ",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEXJ_SID_1_en.pdf",
+    "LE_AD_2_LEXJ_SID_2_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "BLV6R",
+      "exit": "BLV",
+      "runways": [
+        "29"
+      ]
+    },
+    {
+      "designator": "CALCE7J",
+      "exit": "CALCE",
+      "runways": [
+        "11"
+      ]
+    },
+    {
+      "designator": "OBETO3D",
+      "exit": "OBETO",
+      "runways": [
+        "11"
+      ]
+    },
+    {
+      "designator": "OBETO4C",
+      "exit": "OBETO",
+      "runways": [
+        "29"
+      ]
+    },
+    {
+      "designator": "TITAN4C",
+      "exit": "TITAN",
+      "runways": [
+        "11"
+      ]
+    },
+    {
+      "designator": "TITAN7A",
+      "exit": "TITAN",
+      "runways": [
+        "29"
+      ]
+    },
+    {
+      "designator": "TITAN8B",
+      "exit": "TITAN",
+      "runways": [
+        "11"
+      ]
+    },
+    {
+      "designator": "VADOX4B",
+      "exit": "VADOX",
+      "runways": [
+        "11"
+      ]
+    },
+    {
+      "designator": "VADOX6A",
+      "exit": "VADOX",
+      "runways": [
+        "29"
+      ]
+    },
+    {
+      "designator": "XORNA6A",
+      "exit": "XORNA",
+      "runways": [
+        "29"
+      ]
+    },
+    {
+      "designator": "XORNA6B",
+      "exit": "XORNA",
+      "runways": [
+        "11"
+      ]
+    }
+  ]
+}

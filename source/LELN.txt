@@ -1,8 +1,14 @@
-# LELN - importado de Sid.json (grupo 2, 20 aeropuertos) (esquema antiguo)
-# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
-# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
-RATAS
+# LELN - puntos de salida SID: SID del AIP, aerovias y directos permitidos
+# Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
+# Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
+# route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
+# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
+# Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
-ZMR
-
-ROVAK  dir=even
+# RATAS: N725 -> KOHDE FL115-660 | N725 <- NEDUS FL115-660 | N864 -> NEA FL95-660 | N864 <- TITAN FL95-660
+RATAS   RATAS1H RATAS2G note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->KOHDE FL115-660, N864->NEA FL95-660"
+# ZMR: L155 -> AVILA FL115-660 | L155 <- ADORO FL105-660 | M30 -> MELON FL145-660 | M30 <- VETAN FL125-660 | N733 -> ZANKO FL145-660 | N733 <- DESAT FL115-660 | N745 <- TOSDI FL105-660 | N873 -> NUBLO FL145-660 | N873 <- BARDI FL145-660 | N976 -> NEA FL105-660 | N976 <- ARDID FL195-660 | Y27 <- LARVO FL210-245 | Z406 <- GODIV FL105-660
+ZMR     ZMR1H ZMR2G    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L155->AVILA FL115-660, M30->MELON FL145-660, N733->ZANKO FL145-660, N873->NUBLO FL145-660, N976->NEA FL105-660"
+# ROVAK: M30 -> OMESI FL125-245 | M30 <- GOTOX FL125-245 | N725 <- LARVO FL135-245 | N725 -> SUSOS FL135-245
+ROVAK   ROVAK1G ROVAK1H dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M30->OMESI FL125-245, N725->SUSOS FL135-245"

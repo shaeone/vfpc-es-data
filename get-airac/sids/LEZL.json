@@ -1,0 +1,176 @@
+{
+  "icao": "LEZL",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEZL_SID_1_en.pdf",
+    "LE_AD_2_LEZL_SID_2_en.pdf",
+    "LE_AD_2_LEZL_SID_3_en.pdf",
+    "LE_AD_2_LEZL_SID_4_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "BUDIT3R",
+      "exit": "BUDIT",
+      "runways": [
+        "09"
+      ],
+      "points": [
+        "ZL001",
+        "SVL",
+        "AMOTA",
+        "VEREG",
+        "KOSEL",
+        "BUDIT"
+      ]
+    },
+    {
+      "designator": "BUDIT4G",
+      "exit": "BUDIT",
+      "runways": [
+        "27"
+      ]
+    },
+    {
+      "designator": "CLANA4G",
+      "exit": "CLANA",
+      "runways": [
+        "27"
+      ]
+    },
+    {
+      "designator": "CLANA4R",
+      "exit": "CLANA",
+      "runways": [
+        "09"
+      ]
+    },
+    {
+      "designator": "HIJ2P",
+      "exit": "HIJ",
+      "runways": [
+        "27"
+      ]
+    },
+    {
+      "designator": "HIJ3R",
+      "exit": "HIJ",
+      "runways": [
+        "09"
+      ]
+    },
+    {
+      "designator": "HIJ5G",
+      "exit": "HIJ",
+      "runways": [
+        "27"
+      ]
+    },
+    {
+      "designator": "JRZ3G",
+      "exit": "JRZ",
+      "runways": [
+        "27"
+      ]
+    },
+    {
+      "designator": "JRZ3R",
+      "exit": "JRZ",
+      "runways": [
+        "09"
+      ]
+    },
+    {
+      "designator": "MAR4G",
+      "exit": "MAR",
+      "runways": [
+        "27"
+      ]
+    },
+    {
+      "designator": "MAR4R",
+      "exit": "MAR",
+      "runways": [
+        "09"
+      ]
+    },
+    {
+      "designator": "ONUBA3G",
+      "exit": "ONUBA",
+      "runways": [
+        "27"
+      ]
+    },
+    {
+      "designator": "ONUBA5R",
+      "exit": "ONUBA",
+      "runways": [
+        "09"
+      ]
+    },
+    {
+      "designator": "SANTA3P",
+      "exit": "SANTA",
+      "runways": [
+        "27"
+      ]
+    },
+    {
+      "designator": "SANTA4R",
+      "exit": "SANTA",
+      "runways": [
+        "09"
+      ]
+    },
+    {
+      "designator": "SANTA5G",
+      "exit": "SANTA",
+      "runways": [
+        "27"
+      ]
+    },
+    {
+      "designator": "VIBAS3R",
+      "exit": "VIBAS",
+      "runways": [
+        "09"
+      ]
+    },
+    {
+      "designator": "VIBAS4G",
+      "exit": "VIBAS",
+      "runways": [
+        "27"
+      ]
+    },
+    {
+      "designator": "VJF3G",
+      "exit": "VJF",
+      "runways": [
+        "27"
+      ]
+    },
+    {
+      "designator": "VJF4R",
+      "exit": "VJF",
+      "runways": [
+        "09"
+      ]
+    }
+  ],
+  "ignored": [
+    "AS4G",
+    "BAS3R",
+    "BAS4G",
+    "DIT4G",
+    "IT3R",
+    "LED27A",
+    "LED27B",
+    "LED90A",
+    "LED90B",
+    "LED90C",
+    "LER86A",
+    "LER86B",
+    "NUBA3G",
+    "NUBA5R"
+  ]
+}

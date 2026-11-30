@@ -1,0 +1,75 @@
+{
+  "icao": "LEBA",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEBA_SID_1_es.pdf",
+    "LE_AD_2_LEBA_SID_2_es.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "ALCOL1E",
+      "exit": "ALCOL",
+      "runways": [
+        "03"
+      ],
+      "points": [
+        "BA400",
+        "ALCOL"
+      ]
+    },
+    {
+      "designator": "ALCOL1F",
+      "exit": "ALCOL",
+      "runways": [
+        "21"
+      ],
+      "points": [
+        "BA500",
+        "BA510",
+        "ALCOL"
+      ]
+    },
+    {
+      "designator": "AMOTA1E",
+      "exit": "AMOTA",
+      "runways": [
+        "03"
+      ],
+      "points": [
+        "BA400",
+        "BA710",
+        "AMOTA"
+      ]
+    },
+    {
+      "designator": "AMOTA1F",
+      "exit": "AMOTA",
+      "runways": [
+        "21"
+      ],
+      "points": [
+        "BA500",
+        "AMOTA"
+      ]
+    },
+    {
+      "designator": "PIPHU1E",
+      "exit": "PIPHU",
+      "runways": [
+        "03"
+      ],
+      "points": [
+        "BA400",
+        "BA410",
+        "PIPHU"
+      ]
+    },
+    {
+      "designator": "PIPHU1F",
+      "exit": "PIPHU",
+      "runways": [
+        "21"
+      ]
+    }
+  ]
+}

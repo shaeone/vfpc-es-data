@@ -1,4 +1,9 @@
-aip-pdf/
+# caché de get-airac/: índice del AIP, cartas SID, RAD y AIXM (se bajan solos)
+get-airac/cache/
+
+# copias de seguridad locales de source/
+backup/
+
 Thumbs.db
 desktop.ini
 *.log

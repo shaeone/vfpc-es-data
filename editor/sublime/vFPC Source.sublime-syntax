@@ -1,6 +1,6 @@
 %YAML 1.2
 ---
-# Sintaxis de las fuentes de datos de vFPC España (spain/data/source/*.txt).
+# Sintaxis de las fuentes de datos de vFPC España (source/*.txt).
 #
 # Una línea = una restricción de un punto de salida:
 #

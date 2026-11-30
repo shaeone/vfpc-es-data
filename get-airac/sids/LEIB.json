@@ -1,0 +1,200 @@
+{
+  "icao": "LEIB",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEIB_SID_1_en.pdf",
+    "LE_AD_2_LEIB_SID_2_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "BAVER5E",
+      "exit": "BAVER",
+      "runways": [
+        "24"
+      ],
+      "points": [
+        "IB600",
+        "IB605",
+        "BAVER"
+      ]
+    },
+    {
+      "designator": "BAVER5R",
+      "exit": "BAVER",
+      "runways": [
+        "06"
+      ],
+      "points": [
+        "IB500",
+        "IB510",
+        "IB511",
+        "IB512",
+        "BAVER"
+      ]
+    },
+    {
+      "designator": "EPAMA4E",
+      "exit": "EPAMA",
+      "runways": [
+        "24"
+      ],
+      "points": [
+        "IB600",
+        "IB601",
+        "EPAMA"
+      ]
+    },
+    {
+      "designator": "EPAMA4F",
+      "exit": "EPAMA",
+      "runways": [
+        "06"
+      ],
+      "points": [
+        "IB500",
+        "IB501",
+        "IB502",
+        "EPAMA"
+      ]
+    },
+    {
+      "designator": "INSUB4E",
+      "exit": "INSUB",
+      "runways": [
+        "24"
+      ],
+      "points": [
+        "IB610",
+        "IB611",
+        "MOLAR",
+        "INSUB"
+      ]
+    },
+    {
+      "designator": "INSUB4F",
+      "exit": "INSUB",
+      "runways": [
+        "06"
+      ],
+      "points": [
+        "IB500",
+        "IB510",
+        "INSUB"
+      ]
+    },
+    {
+      "designator": "KABRE4E",
+      "exit": "KABRE",
+      "runways": [
+        "24"
+      ],
+      "points": [
+        "IB610",
+        "IB611",
+        "MOLAR",
+        "KABRE"
+      ]
+    },
+    {
+      "designator": "KABRE4R",
+      "exit": "KABRE",
+      "runways": [
+        "06"
+      ],
+      "points": [
+        "IB500",
+        "IB520",
+        "LAMPA",
+        "KABRE"
+      ]
+    },
+    {
+      "designator": "LAMPA4E",
+      "exit": "LAMPA",
+      "runways": [
+        "24"
+      ],
+      "points": [
+        "IB610",
+        "IB611",
+        "MOLAR",
+        "LAMPA"
+      ]
+    },
+    {
+      "designator": "LAMPA4F",
+      "exit": "LAMPA",
+      "runways": [
+        "06"
+      ],
+      "points": [
+        "IB500",
+        "IB520",
+        "LAMPA"
+      ]
+    },
+    {
+      "designator": "MHN7E",
+      "exit": "MHN",
+      "runways": [
+        "24"
+      ],
+      "points": [
+        "IB610",
+        "IB611",
+        "MOLAR",
+        "KABRE",
+        "MHN"
+      ]
+    },
+    {
+      "designator": "MHN7F",
+      "exit": "MHN",
+      "runways": [
+        "06"
+      ],
+      "points": [
+        "IB500",
+        "IB520",
+        "LAMPA",
+        "KABRE",
+        "MHN"
+      ]
+    },
+    {
+      "designator": "XOSTA5E",
+      "exit": "XOSTA",
+      "runways": [
+        "24"
+      ],
+      "points": [
+        "IB600",
+        "IB605",
+        "XOSTA"
+      ]
+    },
+    {
+      "designator": "XOSTA5F",
+      "exit": "XOSTA",
+      "runways": [
+        "06"
+      ],
+      "points": [
+        "IB500",
+        "IB501",
+        "IB502",
+        "IB503",
+        "XOSTA"
+      ]
+    }
+  ],
+  "ignored": [
+    "LED21B",
+    "LEIB1E",
+    "LEIB1W",
+    "LETR67L",
+    "LETR68L",
+    "NSUB4E",
+    "RE4R"
+  ]
+}

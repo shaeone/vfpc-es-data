@@ -1,0 +1,444 @@
+{
+  "icao": "LEMD",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEMD_SID_1_en.pdf",
+    "LE_AD_2_LEMD_SID_2_en.pdf",
+    "LE_AD_2_LEMD_SID_3_en.pdf",
+    "LE_AD_2_LEMD_SID_4_en.pdf",
+    "LE_AD_2_LEMD_SID_5_en.pdf",
+    "LE_AD_2_LEMD_SID_6_en.pdf",
+    "LE_AD_2_LEMD_SID_7_en.pdf",
+    "LE_AD_2_LEMD_SID_8_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "BARDI3B",
+      "exit": "BARDI",
+      "runways": [
+        "14R"
+      ]
+    },
+    {
+      "designator": "BARDI3N",
+      "exit": "BARDI",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "BARDI3S",
+      "exit": "BARDI",
+      "runways": [
+        "14R"
+      ]
+    },
+    {
+      "designator": "BARDI3V",
+      "exit": "BARDI",
+      "runways": [
+        "14L"
+      ]
+    },
+    {
+      "designator": "BARDI3X",
+      "exit": "BARDI",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "BARDI6W",
+      "exit": "BARDI",
+      "runways": [
+        "36R"
+      ]
+    },
+    {
+      "designator": "BARDI7L",
+      "exit": "BARDI",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "CCS2S",
+      "exit": "CCS",
+      "runways": [
+        "14R"
+      ]
+    },
+    {
+      "designator": "CCS2X",
+      "exit": "CCS",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "CCS4B",
+      "exit": "CCS",
+      "runways": [
+        "14R"
+      ]
+    },
+    {
+      "designator": "CCS4N",
+      "exit": "CCS",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "CCS4V",
+      "exit": "CCS",
+      "runways": [
+        "14L"
+      ]
+    },
+    {
+      "designator": "CCS5W",
+      "exit": "CCS",
+      "runways": [
+        "36R"
+      ]
+    },
+    {
+      "designator": "CCS6L",
+      "exit": "CCS",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "NANDO2U",
+      "exit": "NANDO",
+      "runways": [
+        "14L"
+      ]
+    },
+    {
+      "designator": "NANDO3B",
+      "exit": "NANDO",
+      "runways": [
+        "14R"
+      ]
+    },
+    {
+      "designator": "NANDO3N",
+      "exit": "NANDO",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "NANDO3R",
+      "exit": "NANDO",
+      "runways": [
+        "36R"
+      ]
+    },
+    {
+      "designator": "NANDO3V",
+      "exit": "NANDO",
+      "runways": [
+        "14L"
+      ]
+    },
+    {
+      "designator": "NANDO6W",
+      "exit": "NANDO",
+      "runways": [
+        "36R"
+      ]
+    },
+    {
+      "designator": "PINAR2U",
+      "exit": "PINAR",
+      "runways": [
+        "14L"
+      ],
+      "points": [
+        "MD050",
+        "MD051",
+        "MD826",
+        "RBO",
+        "PINAR"
+      ]
+    },
+    {
+      "designator": "PINAR3V",
+      "exit": "PINAR",
+      "runways": [
+        "14L"
+      ]
+    },
+    {
+      "designator": "PINAR4B",
+      "exit": "PINAR",
+      "runways": [
+        "14R"
+      ]
+    },
+    {
+      "designator": "PINAR4N",
+      "exit": "PINAR",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "PINAR4R",
+      "exit": "PINAR",
+      "runways": [
+        "36R"
+      ]
+    },
+    {
+      "designator": "PINAR7W",
+      "exit": "PINAR",
+      "runways": [
+        "36R"
+      ]
+    },
+    {
+      "designator": "RBO2U",
+      "exit": "RBO",
+      "runways": [
+        "14L"
+      ],
+      "points": [
+        "MD050",
+        "MD051",
+        "MD826",
+        "RBO"
+      ]
+    },
+    {
+      "designator": "RBO3B",
+      "exit": "RBO",
+      "runways": [
+        "14R"
+      ]
+    },
+    {
+      "designator": "RBO3V",
+      "exit": "RBO",
+      "runways": [
+        "14L"
+      ]
+    },
+    {
+      "designator": "RBO4N",
+      "exit": "RBO",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "RBO4R",
+      "exit": "RBO",
+      "runways": [
+        "36R"
+      ]
+    },
+    {
+      "designator": "RBO7W",
+      "exit": "RBO",
+      "runways": [
+        "36R"
+      ]
+    },
+    {
+      "designator": "SIE1X",
+      "exit": "SIE",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "SIE2N",
+      "exit": "SIE",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "SIE2S",
+      "exit": "SIE",
+      "runways": [
+        "14R"
+      ]
+    },
+    {
+      "designator": "SIE2U",
+      "exit": "SIE",
+      "runways": [
+        "14L"
+      ]
+    },
+    {
+      "designator": "SIE3W",
+      "exit": "SIE",
+      "runways": [
+        "36R"
+      ]
+    },
+    {
+      "designator": "SIE4B",
+      "exit": "SIE",
+      "runways": [
+        "14R"
+      ]
+    },
+    {
+      "designator": "SIE5V",
+      "exit": "SIE",
+      "runways": [
+        "14L"
+      ]
+    },
+    {
+      "designator": "SIE6L",
+      "exit": "SIE",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "VTB2N",
+      "exit": "VTB",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "VTB2R",
+      "exit": "VTB",
+      "runways": [
+        "36R"
+      ]
+    },
+    {
+      "designator": "VTB2S",
+      "exit": "VTB",
+      "runways": [
+        "14R"
+      ]
+    },
+    {
+      "designator": "VTB2X",
+      "exit": "VTB",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "VTB3B",
+      "exit": "VTB",
+      "runways": [
+        "14R"
+      ]
+    },
+    {
+      "designator": "VTB3V",
+      "exit": "VTB",
+      "runways": [
+        "14L"
+      ]
+    },
+    {
+      "designator": "VTB6L",
+      "exit": "VTB",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "VTB7W",
+      "exit": "VTB",
+      "runways": [
+        "36R"
+      ]
+    },
+    {
+      "designator": "ZMR2N",
+      "exit": "ZMR",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "ZMR2S",
+      "exit": "ZMR",
+      "runways": [
+        "14R"
+      ]
+    },
+    {
+      "designator": "ZMR3B",
+      "exit": "ZMR",
+      "runways": [
+        "14R"
+      ]
+    },
+    {
+      "designator": "ZMR3V",
+      "exit": "ZMR",
+      "runways": [
+        "14L"
+      ]
+    },
+    {
+      "designator": "ZMR3W",
+      "exit": "ZMR",
+      "runways": [
+        "36R"
+      ]
+    },
+    {
+      "designator": "ZMR3X",
+      "exit": "ZMR",
+      "runways": [
+        "36L"
+      ]
+    },
+    {
+      "designator": "ZMR7L",
+      "exit": "ZMR",
+      "runways": [
+        "36L"
+      ]
+    }
+  ],
+  "ignored": [
+    "ARDI3X",
+    "CS4B",
+    "CS4V",
+    "INAR2U",
+    "INAR3V",
+    "INAR4B",
+    "INAR4N",
+    "INAR4R",
+    "INAR7W",
+    "LED17A",
+    "LED17B",
+    "LED17C",
+    "LED52A",
+    "LED52B",
+    "LED52C",
+    "LED55A",
+    "LED55B",
+    "LEMD1B",
+    "LEMD1N",
+    "LEMD1V",
+    "LEMD1W",
+    "LER71A",
+    "LER71B",
+    "LER71C",
+    "LER86B",
+    "LETR60L",
+    "NAR3V",
+    "NAR4B"
+  ]
+}

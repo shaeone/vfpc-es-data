@@ -60,7 +60,7 @@ rem ------------------------------------------------------------- acciones
 call :need_bun || goto fail
 echo.
 echo == Generando los JSON desde los .txt
-"%BUN%" "tools\csv-to-airports.mjs"
+"%BUN%" "tools\build-airports.mjs"
 if errorlevel 1 goto fail
 echo.
 echo Hecho: airports\
@@ -70,14 +70,14 @@ goto done
 call :need_bun || goto fail
 echo.
 echo == Validando los JSON
-"%BUN%" "tools\validate-data.mjs"
+"%BUN%" "tools\validate-airports.mjs"
 if errorlevel 1 goto fail
 goto done
 
 :publish
 echo.
 echo == Publicando (version, airport\ y config)
-powershell -NoProfile -ExecutionPolicy Bypass -File "tools\Publish-DataRepo.ps1" -SkipGenerate
+powershell -NoProfile -ExecutionPolicy Bypass -File "tools\publish.ps1" -SkipGenerate
 if errorlevel 1 goto fail
 goto done
 
@@ -85,13 +85,13 @@ goto done
 call :need_bun || goto fail
 echo.
 echo == Generando y validando
-"%BUN%" "tools\csv-to-airports.mjs"
+"%BUN%" "tools\build-airports.mjs"
 if errorlevel 1 goto fail
-"%BUN%" "tools\validate-data.mjs"
+"%BUN%" "tools\validate-airports.mjs"
 if errorlevel 1 goto fail
 echo.
 echo == Publicando
-powershell -NoProfile -ExecutionPolicy Bypass -File "tools\Publish-DataRepo.ps1" -SkipGenerate
+powershell -NoProfile -ExecutionPolicy Bypass -File "tools\publish.ps1" -SkipGenerate
 if errorlevel 1 goto fail
 goto done
 

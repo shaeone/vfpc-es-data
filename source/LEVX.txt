@@ -1,20 +1,32 @@
-# LEVX - importado de Sid.json (grupo 2, 20 aeropuertos) (esquema antiguo)
-# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
-# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
-NEXEP  dir=even
+# LEVX - puntos de salida SID: SID del AIP, aerovias y directos permitidos
+# Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
+# Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
+# route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
+# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
+# Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
-RIVEM  dir=even
-
-KORAV  dir=even
-
-MEGAT  dir=even
-
-ROXER  dir=even
-
-LOMDA  dir=even
-
-BEDAL  dir=even
-
-NARBO  dir=odd
-
-DEMOS  dir=odd
+# NEXEP: sin tramos de aerovia en el AIP
+NEXEP   NEXEP1N NEXEP1U dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+# RIVEM: sin tramos de aerovia en el AIP
+RIVEM   RIVEM1N RIVEM1U dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+# KORAV: N728 <- KORUL FL95-245 | N728 -> STG FL95-245
+KORAV   KORAV1N KORAV1U dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N728->STG FL95-245"
+# MEGAT: P600 <- LOTEE FL95-245 | P600 -> STG FL95-245
+MEGAT   MEGAT1N MEGAT1U dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: P600->STG FL95-245"
+# ROXER: M190 <- MASIP FL95-245 | M190 -> STG FL95-245
+ROXER   ROXER1N ROXER1U ROXER3E ROXER3F dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->STG FL95-245"
+# LOMDA: N725 -> BISMU FL115-245 | N725 <- STG FL115-245
+LOMDA   LOMDA1N LOMDA1U LOMDA2E LOMDA3F dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->BISMU FL115-245"
+# BEDAL: T3 -> ASPOR FL105-245 | T3 <- FINAM FL105-245 | Z406 -> RALUS FL105-245
+BEDAL   BEDAL1N BEDAL1U BEDAL2A BEDAL2B dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: T3->ASPOR FL105-245, Z406->RALUS FL105-245"
+# NARBO: N726 <- STG FL95-245
+NARBO   NARBO1N NARBO1U dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+# DEMOS: N728 <- STG FL95-245
+DEMOS   DEMOS1N DEMOS1U dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+# STG: M190 <- ROXER FL95-245 | N725 -> LOMDA FL115-245 | N726 -> NARBO FL95-245 | N728 -> DEMOS FL95-245 | N728 <- KORAV FL95-245 | N733 -> ELTEP FL95-245 | P600 -> ASDEB FL95-245 | P600 <- MEGAT FL95-245
+STG     STG1N STG1U    min=115   max=245   route="N725" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N726->NARBO FL95-245, N728->DEMOS FL95-245, N733->ELTEP FL95-245, P600->ASDEB FL95-245"
+STG     STG1N STG1U    min=95    max=245   route="N726" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->LOMDA FL115-245, N728->DEMOS FL95-245, N733->ELTEP FL95-245, P600->ASDEB FL95-245"
+STG     STG1N STG1U    min=95    max=245   route="N728" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->LOMDA FL115-245, N726->NARBO FL95-245, N733->ELTEP FL95-245, P600->ASDEB FL95-245"
+STG     STG1N STG1U    min=95    max=245   route="N733" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->LOMDA FL115-245, N726->NARBO FL95-245, N728->DEMOS FL95-245, P600->ASDEB FL95-245"
+STG     STG1N STG1U    min=95    max=245   route="P600" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->LOMDA FL115-245, N726->NARBO FL95-245, N728->DEMOS FL95-245, N733->ELTEP FL95-245"

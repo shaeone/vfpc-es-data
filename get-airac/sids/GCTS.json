@@ -1,0 +1,416 @@
+{
+  "icao": "GCTS",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_GCTS_SID_1_en.pdf",
+    "LE_AD_2_GCTS_SID_2_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "BIMBO2E",
+      "exit": "BIMBO",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "TS506",
+        "FUFFU",
+        "LUCSI",
+        "KASAS",
+        "BIMBO"
+      ]
+    },
+    {
+      "designator": "BIMBO2F",
+      "exit": "BIMBO",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "TFS",
+        "TS951",
+        "TS952",
+        "TS518",
+        "FUFFU",
+        "LUCSI",
+        "KASAS",
+        "BIMBO"
+      ]
+    },
+    {
+      "designator": "DESUM1E",
+      "exit": "DESUM",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "TS506",
+        "PELIN",
+        "GDV",
+        "SARAY",
+        "DESUM"
+      ]
+    },
+    {
+      "designator": "DESUM1F",
+      "exit": "DESUM",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "TFS",
+        "TS951",
+        "TS952",
+        "TS518",
+        "PELIN",
+        "GDV",
+        "SARAY",
+        "DESUM"
+      ]
+    },
+    {
+      "designator": "FUFFU1E",
+      "exit": "FUFFU",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "TS506",
+        "FUFFU"
+      ]
+    },
+    {
+      "designator": "FUFFU1F",
+      "exit": "FUFFU",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "TFS",
+        "TS951",
+        "TS952",
+        "TS518",
+        "FUFFU"
+      ]
+    },
+    {
+      "designator": "GDV1E",
+      "exit": "GDV",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "TS506",
+        "PELIN",
+        "GDV"
+      ]
+    },
+    {
+      "designator": "GDV1F",
+      "exit": "GDV",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "TFS",
+        "TS951",
+        "TS952",
+        "TS518",
+        "PELIN",
+        "GDV"
+      ]
+    },
+    {
+      "designator": "HIE1E",
+      "exit": "HIE",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "TS506",
+        "TS971",
+        "TS972",
+        "HIE"
+      ]
+    },
+    {
+      "designator": "HIE1F",
+      "exit": "HIE",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "TFS",
+        "TS953",
+        "HIE"
+      ]
+    },
+    {
+      "designator": "KASAS2E",
+      "exit": "KASAS",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "TS506",
+        "FUFFU",
+        "LUCSI",
+        "KASAS"
+      ]
+    },
+    {
+      "designator": "KASAS2F",
+      "exit": "KASAS",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "TFS",
+        "TS951",
+        "TS952",
+        "TS518",
+        "FUFFU",
+        "LUCSI",
+        "KASAS"
+      ]
+    },
+    {
+      "designator": "KONBA2E",
+      "exit": "KONBA",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "TS506",
+        "FUFFU",
+        "LUCSI",
+        "KASAS",
+        "KONBA"
+      ]
+    },
+    {
+      "designator": "KONBA2F",
+      "exit": "KONBA",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "TFS",
+        "TS951",
+        "TS952",
+        "TS518",
+        "FUFFU",
+        "LUCSI",
+        "KASAS",
+        "KONBA"
+      ]
+    },
+    {
+      "designator": "KORAL1E",
+      "exit": "KORAL",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "TS506",
+        "PELIN",
+        "GDV",
+        "KORAL"
+      ]
+    },
+    {
+      "designator": "KORAL1F",
+      "exit": "KORAL",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "TFS",
+        "TS951",
+        "TS952",
+        "TS518",
+        "PELIN",
+        "GDV",
+        "KORAL"
+      ]
+    },
+    {
+      "designator": "MOROD1E",
+      "exit": "MOROD",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "TS506",
+        "TS971",
+        "TS972",
+        "TS901",
+        "MOROD"
+      ]
+    },
+    {
+      "designator": "MOROD1F",
+      "exit": "MOROD",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "TFS",
+        "TS901",
+        "MOROD"
+      ]
+    },
+    {
+      "designator": "ODEGI1E",
+      "exit": "ODEGI",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "TS506",
+        "QITTI",
+        "MATUD",
+        "ODEGI"
+      ]
+    },
+    {
+      "designator": "ODEGI1F",
+      "exit": "ODEGI",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "TFS",
+        "TS953",
+        "VIZON",
+        "ODEGI"
+      ]
+    },
+    {
+      "designator": "PELIN1E",
+      "exit": "PELIN",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "TS506",
+        "PELIN"
+      ]
+    },
+    {
+      "designator": "PELIN1F",
+      "exit": "PELIN",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "TFS",
+        "TS951",
+        "TS952",
+        "TS518",
+        "PELIN"
+      ]
+    },
+    {
+      "designator": "RASEP1E",
+      "exit": "RASEP",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "TS506",
+        "PELIN",
+        "GDV",
+        "RASEP"
+      ]
+    },
+    {
+      "designator": "RASEP1F",
+      "exit": "RASEP",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "TFS",
+        "TS951",
+        "TS952",
+        "TS518",
+        "PELIN",
+        "GDV",
+        "RASEP"
+      ]
+    },
+    {
+      "designator": "REMGI1E",
+      "exit": "REMGI",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "TS506",
+        "QITTI",
+        "REMGI"
+      ]
+    },
+    {
+      "designator": "REMGI1F",
+      "exit": "REMGI",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "TFS",
+        "TS953",
+        "VIZON",
+        "REMGI"
+      ]
+    },
+    {
+      "designator": "VASTO1E",
+      "exit": "VASTO",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "TS506",
+        "PELIN",
+        "GDV",
+        "SARAY",
+        "VASTO"
+      ]
+    },
+    {
+      "designator": "VASTO1F",
+      "exit": "VASTO",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "TFS",
+        "TS951",
+        "TS952",
+        "TS518",
+        "PELIN",
+        "GDV",
+        "SARAY",
+        "VASTO"
+      ]
+    }
+  ],
+  "ignored": [
+    "BA2E",
+    "BA2F",
+    "BO2E",
+    "GCD20A",
+    "GCD20B",
+    "GCD79A",
+    "GCD79C",
+    "GCD79D",
+    "GCD79N",
+    "GCD79T",
+    "GCTS1E",
+    "GCTS1F",
+    "OD1E",
+    "REGIM1F"
+  ]
+}

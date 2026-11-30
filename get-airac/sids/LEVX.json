@@ -1,0 +1,302 @@
+{
+  "icao": "LEVX",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEVX_SID_1_en.pdf",
+    "LE_AD_2_LEVX_SID_2_en.pdf",
+    "LE_AD_2_LEVX_SID_3_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "BEDAL1N",
+      "exit": "BEDAL",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "VGO",
+        "VX710",
+        "BEDAL"
+      ]
+    },
+    {
+      "designator": "BEDAL1U",
+      "exit": "BEDAL",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "VX800",
+        "VX805",
+        "VX810",
+        "BEDAL"
+      ]
+    },
+    {
+      "designator": "BEDAL2A",
+      "exit": "BEDAL",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "BEDAL2B",
+      "exit": "BEDAL",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "DEMOS1N",
+      "exit": "DEMOS",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "VGO",
+        "VX700",
+        "DEMOS"
+      ]
+    },
+    {
+      "designator": "DEMOS1U",
+      "exit": "DEMOS",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "VX800",
+        "VX815",
+        "DEMOS"
+      ]
+    },
+    {
+      "designator": "KORAV1N",
+      "exit": "KORAV",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "VGO",
+        "STG",
+        "KORAV"
+      ]
+    },
+    {
+      "designator": "KORAV1U",
+      "exit": "KORAV",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "VX800",
+        "VX805",
+        "STG",
+        "KORAV"
+      ]
+    },
+    {
+      "designator": "LOMDA1N",
+      "exit": "LOMDA",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "VGO",
+        "LOMDA"
+      ]
+    },
+    {
+      "designator": "LOMDA1U",
+      "exit": "LOMDA",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "VX800",
+        "VX805",
+        "LOMDA"
+      ]
+    },
+    {
+      "designator": "LOMDA2E",
+      "exit": "LOMDA",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "LOMDA3F",
+      "exit": "LOMDA",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "MEGAT1N",
+      "exit": "MEGAT",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "VGO",
+        "STG",
+        "MEGAT"
+      ]
+    },
+    {
+      "designator": "MEGAT1U",
+      "exit": "MEGAT",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "VX800",
+        "VX805",
+        "STG",
+        "MEGAT"
+      ]
+    },
+    {
+      "designator": "NARBO1N",
+      "exit": "NARBO",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "VGO",
+        "NARBO"
+      ]
+    },
+    {
+      "designator": "NARBO1U",
+      "exit": "NARBO",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "VX800",
+        "NARBO"
+      ]
+    },
+    {
+      "designator": "NEXEP1N",
+      "exit": "NEXEP",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "VGO",
+        "VX705",
+        "NEXEP"
+      ]
+    },
+    {
+      "designator": "NEXEP1U",
+      "exit": "NEXEP",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "VX800",
+        "VX820",
+        "VX825",
+        "NEXEP"
+      ]
+    },
+    {
+      "designator": "RIVEM1N",
+      "exit": "RIVEM",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "VGO",
+        "STG",
+        "RIVEM"
+      ]
+    },
+    {
+      "designator": "RIVEM1U",
+      "exit": "RIVEM",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "VX800",
+        "VX820",
+        "RIVEM"
+      ]
+    },
+    {
+      "designator": "ROXER1N",
+      "exit": "ROXER",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "VGO",
+        "ROXER"
+      ]
+    },
+    {
+      "designator": "ROXER1U",
+      "exit": "ROXER",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "VX800",
+        "VX805",
+        "ROXER"
+      ]
+    },
+    {
+      "designator": "ROXER3E",
+      "exit": "ROXER",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "ROXER3F",
+      "exit": "ROXER",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "STG1N",
+      "exit": "STG",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "VGO",
+        "STG"
+      ]
+    },
+    {
+      "designator": "STG1U",
+      "exit": "STG",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "VX800",
+        "VX805",
+        "STG"
+      ]
+    }
+  ],
+  "ignored": [
+    "AL1U",
+    "EP1U",
+    "LER76E",
+    "LER76W",
+    "MDA2E",
+    "MDA3F",
+    "XER3E",
+    "XER3F"
+  ]
+}

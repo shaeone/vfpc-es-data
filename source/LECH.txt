@@ -1,10 +1,16 @@
-# LECH - importado de Sid.json (grupo 1, 13 aeropuertos) (esquema antiguo)
-# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
-# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
-MATEX  dir=even  min=95  max=305  route="MATEX N608;MATEX DCT DORMI"
-MATEX  dir=even  min=95  max=660  route="MATEX M182;MATEX DCT AMPOL"
-MATEX  dir=even  min=145  max=660  route="MATEX Z475;MATEX DCT OSLAP"
+# LECH - puntos de salida SID: SID del AIP, aerovias y directos permitidos
+# Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
+# Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
+# route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
+# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
+# Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
-NAVAR  dir=even  min=95  max=660  route="NAVAR T412;NAVAR DCT LOTOS"
-
-TATOS  dir=odd  min=145  max=660  route="TATOS N860;TATOS DCT PLANA"
+# MATEX: M182 <- AMPOL FL95-660 | M182 -> SAURA FL95-285 | N608 -> DORMI FL95-660 | N608 <- CASIM FL95-660 | Z475 -> OSLAP FL145-660
+MATEX   MATEX1W MATEX3P MATEX3Q dir=even   min=95    max=305   route="N608;DORMI" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT DORMI es el tramo de N608; AIP tambien: M182->SAURA FL95-285, Z475->OSLAP FL145-660"
+MATEX   MATEX1W MATEX3P MATEX3Q dir=even   min=95    max=660   route="M182;AMPOL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N608->DORMI FL95-660, Z475->OSLAP FL145-660"
+MATEX   MATEX1W MATEX3P MATEX3Q dir=even   min=145   max=660   route="Z475;OSLAP" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT OSLAP es el tramo de Z475; AIP tambien: M182->SAURA FL95-285, N608->DORMI FL95-660"
+# NAVAR: T412 -> ASDIR FL95-660 | T412 <- LOTOS FL95-660
+NAVAR   NAVAR1V NAVAR1W NAVAR2P NAVAR2Q dir=even   min=95    max=660   route="T412;LOTOS" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+# TATOS: N860 -> PLANA FL95-660 | N860 <- SAURA FL95-660
+TATOS   TATOS1V TATOS2Q TATOS3P dir=odd    min=145   max=660   route="N860;PLANA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT PLANA es el tramo de N860"

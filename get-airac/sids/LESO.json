@@ -1,0 +1,127 @@
+{
+  "icao": "LESO",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LESO_SID_1_en.pdf",
+    "LE_AD_2_LESO_SID_2_en.pdf",
+    "LE_AD_2_LESO_SID_3_en.pdf",
+    "LE_AD_2_LESO_SID_4_en.pdf",
+    "LE_AD_2_LESO_SID_5_en.pdf",
+    "LE_AD_2_LESO_SID_6_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "BLV2A",
+      "exit": "BLV",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "BLV2Y",
+      "exit": "BLV",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "BLV2Z",
+      "exit": "BLV",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "BLV4B",
+      "exit": "BLV",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "CEGAM2E",
+      "exit": "CEGAM",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "CEGAM2Y",
+      "exit": "CEGAM",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "CEGAM2Z",
+      "exit": "CEGAM",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "CEGAM3D",
+      "exit": "CEGAM",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "PPN1B",
+      "exit": "PPN",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "PPN1C",
+      "exit": "PPN",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "PPN1Z",
+      "exit": "PPN",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "PPN2U",
+      "exit": "PPN",
+      "runways": [
+        "22"
+      ],
+      "points": [
+        "SO602",
+        "DITOP",
+        "PPN"
+      ]
+    },
+    {
+      "designator": "PPN2W",
+      "exit": "PPN",
+      "runways": [
+        "04"
+      ],
+      "points": [
+        "SO412",
+        "SO600",
+        "SO601",
+        "SO602",
+        "DITOP",
+        "PPN"
+      ]
+    }
+  ],
+  "ignored": [
+    "BTZ1B",
+    "BTZ1Y",
+    "BTZ1Z",
+    "BTZ2A",
+    "CH88Y",
+    "TZ1B",
+    "TZ1Z"
+  ]
+}

@@ -13,7 +13,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -31,7 +31,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -49,7 +49,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. P87 no consta en el AIP desde BISKA"
             }
           ]
         }
@@ -67,7 +67,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->ICASO FL75-660, N10->DITOP FL65-145, P181->URUNA FL65-660"
             }
           ]
         },
@@ -80,7 +80,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L176->LUSEM FL195-660, M190->ICASO FL75-660, N10->DITOP FL65-145"
             }
           ]
         },
@@ -93,7 +93,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L176->LUSEM FL195-660, M190->ICASO FL75-660, P181->URUNA FL65-660"
             }
           ]
         }
@@ -119,7 +119,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M299->GOMSO FL75-245, N10->NOLSA FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
             }
           ]
         },
@@ -140,7 +140,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M299->GOMSO FL75-245, N10->NOLSA FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
             }
           ]
         },
@@ -162,7 +162,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M299->GOMSO FL75-245, N10->NOLSA FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
             }
           ]
         },
@@ -193,7 +193,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M299->GOMSO FL75-245, M601->MALOB FL65-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
             }
           ]
         },
@@ -208,7 +208,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, N10->NOLSA FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
             }
           ]
         },
@@ -223,7 +223,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M299->GOMSO FL75-245, M601->MALOB FL65-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
             }
           ]
         },
@@ -236,7 +236,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T424 no consta en el AIP desde PPN; AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M299->GOMSO FL75-245, M601->MALOB FL65-660, N10->NOLSA FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
             }
           ]
         },
@@ -249,7 +249,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M601->MALOB FL65-660, N10->NOLSA FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
             }
           ]
         },
@@ -262,7 +262,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M299->GOMSO FL75-245, M601->MALOB FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
             }
           ]
         }
@@ -296,7 +296,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -309,7 +309,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -339,7 +339,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -352,7 +352,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -363,7 +363,13 @@
       "constraints": [
         {
           "dir": "EVEN",
-          "min": 100
+          "min": 100,
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: P87->BADRU FL95-660"
+            }
+          ]
         }
       ]
     }

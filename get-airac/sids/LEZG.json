@@ -1,0 +1,99 @@
+{
+  "icao": "LEZG",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEZG_SID_1_es.pdf",
+    "LE_AD_2_LEZG_SID_2_es.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "ALEPO2B",
+      "exit": "ALEPO",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "CMA2E",
+      "exit": "CMA",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "CMA3D",
+      "exit": "CMA",
+      "runways": [
+        "12"
+      ]
+    },
+    {
+      "designator": "GRAUS1M",
+      "exit": "GRAUS",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "GRAUS2H",
+      "exit": "GRAUS",
+      "runways": [
+        "12"
+      ]
+    },
+    {
+      "designator": "MARIO1D",
+      "exit": "MARIO",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "MARIO2C",
+      "exit": "MARIO",
+      "runways": [
+        "12"
+      ]
+    },
+    {
+      "designator": "PONEN1B",
+      "exit": "PONEN",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "PONEN2A",
+      "exit": "PONEN",
+      "runways": [
+        "12"
+      ]
+    },
+    {
+      "designator": "SURCO1D",
+      "exit": "SURCO",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "SURCO1E",
+      "exit": "SURCO",
+      "runways": [
+        "30"
+      ]
+    },
+    {
+      "designator": "SURCO2C",
+      "exit": "SURCO",
+      "runways": [
+        "12"
+      ]
+    }
+  ],
+  "ignored": [
+    "LED70A",
+    "LED70B",
+    "LED70C"
+  ]
+}

@@ -1,12 +1,20 @@
-# LEXJ - importado de Sid.json (grupo 2, 20 aeropuertos) (esquema antiguo)
-# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
-# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
-BLV  dir=even
+# LEXJ - puntos de salida SID: SID del AIP, aerovias y directos permitidos
+# Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
+# Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
+# route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
+# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
+# Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
-XORNA  dir=even
-
-VADOX  dir=even
-
-OBETO  dir=odd
-
-TITAN  dir=odd
+# BLV: L14 <- AMTOS FL95-660 | L14 -> POPUL FL145-660 | M190 <- ICASO FL75-660 | M190 -> CALCE FL95-660 | M601 <- CEGAM FL95-660 | N75 -> DOSUL FL95-660 | N867 <- MAPAX FL95-660 | N867 -> DGO FL145-660 | P87 -> XIZCA FL95-660 | T429 -> VRA FL95-145
+BLV     BLV6R          dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L14->POPUL FL145-660, M190->CALCE FL95-660, N75->DOSUL FL95-660, N867->DGO FL145-660, P87->XIZCA FL95-660, T429->VRA FL95-145"
+# XORNA: N75 -> DELOG FL95-660 | N75 <- DOSUL FL95-660 | Q42 -> SNR FL95-195 | Q42 <- NENEM FL95-195
+XORNA   XORNA6A XORNA6B dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N75->DELOG FL95-660, Q42->SNR FL95-195"
+# VADOX: N864 -> SNR FL75-660 | N864 <- DELOG FL75-660
+VADOX   VADOX4B VADOX6A dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N864->SNR FL75-660"
+# OBETO: M190 <- SNR FL75-660 | M190 -> RONSI FL75-660
+OBETO   OBETO3D OBETO4C dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->RONSI FL75-660"
+# TITAN: N864 -> RATAS FL95-660 | N864 <- SNR FL95-660
+TITAN   TITAN4C TITAN7A TITAN8B dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N864->RATAS FL95-660"
+# CALCE: M190 <- BLV FL95-660 | M190 -> SNR FL75-660
+CALCE   CALCE7J        min=75    max=660   route="M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

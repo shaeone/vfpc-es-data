@@ -1,0 +1,88 @@
+{
+  "icao": "LEDA",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEDA_SID_1_en.pdf",
+    "LE_AD_2_LEDA_SID_2_en.pdf",
+    "LE_AD_2_LEDA_SID_3_en.pdf",
+    "LE_AD_2_LEDA_SID_4_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "ALOSU1C",
+      "exit": "ALOSU",
+      "runways": [
+        "13"
+      ]
+    },
+    {
+      "designator": "ALOSU1D",
+      "exit": "ALOSU",
+      "runways": [
+        "31"
+      ]
+    },
+    {
+      "designator": "BARBO1C",
+      "exit": "BARBO",
+      "runways": [
+        "13"
+      ]
+    },
+    {
+      "designator": "BARBO1D",
+      "exit": "BARBO",
+      "runways": [
+        "31"
+      ]
+    },
+    {
+      "designator": "OSVAK1C",
+      "exit": "OSVAK",
+      "runways": [
+        "13"
+      ]
+    },
+    {
+      "designator": "OSVAK1D",
+      "exit": "OSVAK",
+      "runways": [
+        "31"
+      ]
+    },
+    {
+      "designator": "REBUL1C",
+      "exit": "REBUL",
+      "runways": [
+        "13"
+      ]
+    },
+    {
+      "designator": "REBUL1D",
+      "exit": "REBUL",
+      "runways": [
+        "31"
+      ]
+    },
+    {
+      "designator": "VIBOK1C",
+      "exit": "VIBOK",
+      "runways": [
+        "13"
+      ],
+      "points": [
+        "DA500",
+        "DA501",
+        "REBUL",
+        "VIBOK"
+      ]
+    },
+    {
+      "designator": "VIBOK1D",
+      "exit": "VIBOK",
+      "runways": [
+        "31"
+      ]
+    }
+  ]
+}

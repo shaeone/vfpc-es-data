@@ -1,0 +1,187 @@
+{
+  "icao": "LEGE",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEGE_SID_1_en.pdf",
+    "LE_AD_2_LEGE_SID_2_en.pdf",
+    "LE_AD_2_LEGE_SID_3_en.pdf",
+    "LE_AD_2_LEGE_SID_4_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "BGR1A",
+      "exit": "BGR",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "GE504",
+        "GE506",
+        "BGR"
+      ]
+    },
+    {
+      "designator": "BGR1B",
+      "exit": "BGR",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "GE600",
+        "GE601",
+        "BGR"
+      ]
+    },
+    {
+      "designator": "BGR1W",
+      "exit": "BGR",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "GE505",
+        "GE507",
+        "BGR"
+      ]
+    },
+    {
+      "designator": "BGR4Z",
+      "exit": "BGR",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "BGR5H",
+      "exit": "BGR",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "BGR6G",
+      "exit": "BGR",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "GEANT1A",
+      "exit": "GEANT",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "GE500",
+        "GE501",
+        "OLOTI",
+        "GEANT"
+      ]
+    },
+    {
+      "designator": "GEANT1B",
+      "exit": "GEANT",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "GE600",
+        "GE602",
+        "OLOTI",
+        "GEANT"
+      ]
+    },
+    {
+      "designator": "GEANT1H",
+      "exit": "GEANT",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "GEANT2G",
+      "exit": "GEANT",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "MAMUK1A",
+      "exit": "MAMUK",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "GE500",
+        "GE501",
+        "GE502",
+        "GE503",
+        "MAMUK"
+      ]
+    },
+    {
+      "designator": "MAMUK1B",
+      "exit": "MAMUK",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "CLE",
+        "MAMUK"
+      ]
+    },
+    {
+      "designator": "MAMUK2G",
+      "exit": "MAMUK",
+      "runways": [
+        "01"
+      ]
+    },
+    {
+      "designator": "MAMUK3H",
+      "exit": "MAMUK",
+      "runways": [
+        "19"
+      ]
+    },
+    {
+      "designator": "VIBOK1G",
+      "exit": "VIBOK",
+      "runways": [
+        "01"
+      ],
+      "points": [
+        "GE500",
+        "GE501",
+        "ICLEF",
+        "BOLQE",
+        "VIBOK"
+      ]
+    },
+    {
+      "designator": "VIBOK1H",
+      "exit": "VIBOK",
+      "runways": [
+        "19"
+      ],
+      "points": [
+        "CLE",
+        "MAMUK",
+        "ICLEF",
+        "BOLQE",
+        "VIBOK"
+      ]
+    }
+  ],
+  "ignored": [
+    "BOK1G",
+    "EANT1H",
+    "EANT2G",
+    "LEGE1U",
+    "LEGE1V",
+    "OK1H",
+    "UK1B",
+    "UK2G",
+    "UK3H"
+  ]
+}

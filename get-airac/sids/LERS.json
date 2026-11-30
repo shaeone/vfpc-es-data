@@ -1,0 +1,170 @@
+{
+  "icao": "LERS",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LERS_SID_1_en.pdf",
+    "LE_AD_2_LERS_SID_2_en.pdf",
+    "LE_AD_2_LERS_SID_3_en.pdf",
+    "LE_AD_2_LERS_SID_4_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "ARBEK1U",
+      "exit": "ARBEK",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "ARBEK1V",
+      "exit": "ARBEK",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "BCN1U",
+      "exit": "BCN",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "BCN1V",
+      "exit": "BCN",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "CRETA1U",
+      "exit": "CRETA",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "CRETA1V",
+      "exit": "CRETA",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "DIRMU1U",
+      "exit": "DIRMU",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "DIRMU1V",
+      "exit": "DIRMU",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "EBROX1U",
+      "exit": "EBROX",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "EBROX1V",
+      "exit": "EBROX",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "GARBI1U",
+      "exit": "GARBI",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "GARBI1V",
+      "exit": "GARBI",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "MLA1U",
+      "exit": "MLA",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "MLA1V",
+      "exit": "MLA",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "NATPI1U",
+      "exit": "NATPI",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "RS500",
+        "KARES",
+        "ARBEK",
+        "TECXI",
+        "NATPI"
+      ]
+    },
+    {
+      "designator": "NATPI1V",
+      "exit": "NATPI",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "RS600",
+        "RS601",
+        "ARBEK",
+        "TECXI",
+        "NATPI"
+      ]
+    },
+    {
+      "designator": "POSSY1U",
+      "exit": "POSSY",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "POSSY1V",
+      "exit": "POSSY",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "VIBOK1U",
+      "exit": "VIBOK",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "VIBOK1V",
+      "exit": "VIBOK",
+      "runways": [
+        "25"
+      ]
+    }
+  ],
+  "ignored": [
+    "BI1U",
+    "ETA1V"
+  ]
+}

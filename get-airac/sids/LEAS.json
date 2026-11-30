@@ -1,0 +1,169 @@
+{
+  "icao": "LEAS",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEAS_SID_1_en.pdf",
+    "LE_AD_2_LEAS_SID_2_en.pdf",
+    "LE_AD_2_LEAS_SID_3_en.pdf",
+    "LE_AD_2_LEAS_SID_4_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "AMAKA1M",
+      "exit": "AMAKA",
+      "runways": [
+        "11"
+      ]
+    },
+    {
+      "designator": "AMAKA1N",
+      "exit": "AMAKA",
+      "runways": [
+        "29"
+      ]
+    },
+    {
+      "designator": "AMAKA2E",
+      "exit": "AMAKA",
+      "runways": [
+        "11"
+      ]
+    },
+    {
+      "designator": "AMAKA3F",
+      "exit": "AMAKA",
+      "runways": [
+        "29"
+      ]
+    },
+    {
+      "designator": "KUVAN1M",
+      "exit": "KUVAN",
+      "runways": [
+        "11"
+      ],
+      "points": [
+        "AS400",
+        "AS410",
+        "KUVAN"
+      ]
+    },
+    {
+      "designator": "KUVAN1N",
+      "exit": "KUVAN",
+      "runways": [
+        "29"
+      ],
+      "points": [
+        "AS500",
+        "AS520",
+        "KUVAN"
+      ]
+    },
+    {
+      "designator": "LEVNO1M",
+      "exit": "LEVNO",
+      "runways": [
+        "11"
+      ],
+      "points": [
+        "AS400",
+        "XIDRA",
+        "LEVNO"
+      ]
+    },
+    {
+      "designator": "LEVNO1N",
+      "exit": "LEVNO",
+      "runways": [
+        "29"
+      ],
+      "points": [
+        "AS500",
+        "AS510",
+        "LEVNO"
+      ]
+    },
+    {
+      "designator": "MASIP1M",
+      "exit": "MASIP",
+      "runways": [
+        "11"
+      ],
+      "points": [
+        "AS400",
+        "AS410",
+        "MASIP"
+      ]
+    },
+    {
+      "designator": "MASIP1N",
+      "exit": "MASIP",
+      "runways": [
+        "29"
+      ],
+      "points": [
+        "AS500",
+        "AS520",
+        "MASIP"
+      ]
+    },
+    {
+      "designator": "MAVOS1M",
+      "exit": "MAVOS",
+      "runways": [
+        "11"
+      ]
+    },
+    {
+      "designator": "MAVOS1N",
+      "exit": "MAVOS",
+      "runways": [
+        "29"
+      ]
+    },
+    {
+      "designator": "XONDA1M",
+      "exit": "XONDA",
+      "runways": [
+        "11"
+      ],
+      "points": [
+        "AS400",
+        "AS410",
+        "XONDA"
+      ]
+    },
+    {
+      "designator": "XONDA1N",
+      "exit": "XONDA",
+      "runways": [
+        "29"
+      ],
+      "points": [
+        "AS500",
+        "AS520",
+        "XONDA"
+      ]
+    },
+    {
+      "designator": "XONDA2E",
+      "exit": "XONDA",
+      "runways": [
+        "11"
+      ]
+    },
+    {
+      "designator": "XONDA3F",
+      "exit": "XONDA",
+      "runways": [
+        "29"
+      ]
+    }
+  ],
+  "ignored": [
+    "ASIP1N",
+    "DA1N",
+    "KA1N"
+  ]
+}

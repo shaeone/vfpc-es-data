@@ -1,0 +1,98 @@
+{
+  "icao": "GCHI",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_GCHI_SID_1_es.pdf",
+    "LE_AD_2_GCHI_SID_2_es.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "ARACO1X",
+      "exit": "ARACO",
+      "runways": [
+        "16"
+      ]
+    },
+    {
+      "designator": "ARACO2X",
+      "exit": "ARACO",
+      "runways": [
+        "16"
+      ],
+      "points": [
+        "HI400",
+        "HI401",
+        "ARACO"
+      ]
+    },
+    {
+      "designator": "BOXCO1X",
+      "exit": "BOXCO",
+      "runways": [
+        "16"
+      ],
+      "points": [
+        "HI400",
+        "HI401",
+        "BOXCO"
+      ]
+    },
+    {
+      "designator": "ESIQE1X",
+      "exit": "ESIQE",
+      "runways": [
+        "16"
+      ],
+      "points": [
+        "HI400",
+        "YELBE",
+        "ESIQE"
+      ]
+    },
+    {
+      "designator": "LPC2X",
+      "exit": "LPC",
+      "runways": [
+        "16"
+      ]
+    },
+    {
+      "designator": "NASOL1X",
+      "exit": "NASOL",
+      "runways": [
+        "16"
+      ],
+      "points": [
+        "HI400",
+        "HI401",
+        "ARACO",
+        "NASOL"
+      ]
+    },
+    {
+      "designator": "TFN2X",
+      "exit": "TFN",
+      "runways": [
+        "16"
+      ]
+    },
+    {
+      "designator": "YELBE1X",
+      "exit": "YELBE",
+      "runways": [
+        "16"
+      ],
+      "points": [
+        "HI400",
+        "YELBE"
+      ]
+    }
+  ],
+  "ignored": [
+    "BE1X",
+    "CH79X",
+    "GCD79D",
+    "GCD79T",
+    "SIQE1X"
+  ]
+}

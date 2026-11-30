@@ -1,10 +1,16 @@
-# LERJ - importado de Sid.json (grupo 2, 20 aeropuertos) (esquema antiguo)
-# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
-# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
-MIRPO  dir=even
+# LERJ - puntos de salida SID: SID del AIP, aerovias y directos permitidos
+# Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
+# Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
+# route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
+# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
+# Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
-VEGEL  dir=even
-
-GARVU  dir=odd
-
-DGO
+# MIRPO: N976 <- DGO FL145-660 | N976 -> PPN FL145-660 | T430 -> MALOB FL85-145 | T430 <- LPA FL95-145
+MIRPO   MIRPO1S MIRPO1X dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N976->PPN FL145-660, T430->MALOB FL85-145"
+# VEGEL: L866 -> PPN FL65-195 | L866 <- LPA FL85-195
+VEGEL   VEGEL1S VEGEL1X dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PPN FL65-195"
+# GARVU: N10 -> BANEV FL85-660 | N10 <- VASUM FL85-660 | N857 -> BANEV FL85-660 | N857 <- VASUM FL85-660 | Q210 -> LPA FL75-145
+GARVU   GARVU1S GARVU1X GARVU4N dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N10->BANEV FL85-660, N857->BANEV FL85-660, Q210->LPA FL75-145"
+# DGO: L176 -> CEGAM FL95-660 | L866 -> LPA FL85-145 | N725 <- KOHDE FL115-660 | N725 -> VASUM FL145-660 | N858 -> ABRIX FL195-660 | N858 <- EDIGO FL105-660 | N867 <- BLV FL145-660 | N867 -> GASMO FL95-660 | N976 <- NEA FL95-660 | N976 -> MIRPO FL145-660 | T429 <- VRA FL95-145 | T429 -> LPA FL145-660
+DGO     DGO1S DGO1X DGO5K note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L176->CEGAM FL95-660, L866->LPA FL85-145, N725->VASUM FL145-660, N858->ABRIX FL195-660, N867->GASMO FL95-660, N976->MIRPO FL145-660, T429->LPA FL145-660"

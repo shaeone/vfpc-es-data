@@ -1,10 +1,26 @@
-# LECO - importado de Sid.json (grupo 2, 20 aeropuertos) (esquema antiguo)
-# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
-# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
-KORAV  dir=even
+# LECO - puntos de salida SID: SID del AIP, aerovias y directos permitidos
+# Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
+# Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
+# route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
+# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
+# Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
-MEGAT  dir=even
-
-ROXER  dir=even
-
-FORNO  dir=even
+# KORAV: N728 <- KORUL FL95-245 | N728 -> STG FL95-245
+KORAV   KORAV1H KORAV1P KORAV1R dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N728->STG FL95-245"
+# MEGAT: P600 <- LOTEE FL95-245 | P600 -> STG FL95-245
+MEGAT   MEGAT1H MEGAT1P MEGAT1R dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: P600->STG FL95-245"
+# ROXER: M190 <- MASIP FL95-245 | M190 -> STG FL95-245
+ROXER   ROXER1H ROXER1P ROXER1R dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->STG FL95-245"
+# FORNO: N733 -> FINAM FL95-245 | N733 <- ELTEP FL95-245
+FORNO   FORNO1H FORNO1P FORNO1R dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N733->FINAM FL95-245"
+# DEMOS: N728 <- STG FL95-245
+DEMOS   DEMOS1H DEMOS1P DEMOS1R note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+# LOMDA: N725 -> BISMU FL115-245 | N725 <- STG FL115-245
+LOMDA   LOMDA1H LOMDA1P LOMDA1R min=115   max=245   route="N725" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+# NARBO: N726 <- STG FL95-245
+NARBO   NARBO1H NARBO1P NARBO1R note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+# NEXEP: sin tramos de aerovia en el AIP
+NEXEP   NEXEP1H NEXEP1P NEXEP1R note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+# RIVEM: sin tramos de aerovia en el AIP
+RIVEM   RIVEM1H RIVEM1P RIVEM1R note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

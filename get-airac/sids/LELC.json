@@ -1,0 +1,41 @@
+{
+  "icao": "LELC",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LELC_SID_1_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "ALT2E",
+      "exit": "ALT",
+      "runways": [
+        "04R"
+      ]
+    },
+    {
+      "designator": "DIMER2A",
+      "exit": "DIMER",
+      "runways": [
+        "04R"
+      ]
+    },
+    {
+      "designator": "PALOS1A",
+      "exit": "PALOS",
+      "runways": [
+        "04R"
+      ]
+    },
+    {
+      "designator": "PALOS1B",
+      "exit": "PALOS",
+      "runways": [
+        "04R"
+      ]
+    }
+  ],
+  "ignored": [
+    "ER2A",
+    "LED97B"
+  ]
+}

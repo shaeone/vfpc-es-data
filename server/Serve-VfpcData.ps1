@@ -37,7 +37,7 @@ if (-not (Test-Path -LiteralPath $versionFile)) {
     throw "No se encuentra $versionFile"
 }
 if (-not (Test-Path -LiteralPath $airportDir)) {
-    throw "No se encuentra el directorio $airportDir. Ejecuta: bun tools/csv-to-airports.mjs"
+    throw "No se encuentra el directorio $airportDir. Ejecuta: bun tools/build-airports.mjs"
 }
 
 function Send-Json {

@@ -1,0 +1,151 @@
+{
+  "icao": "LEJR",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEJR_SID_1_en.pdf",
+    "LE_AD_2_LEJR_SID_2_en.pdf",
+    "LE_AD_2_LEJR_SID_3_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "HIJ2Q",
+      "exit": "HIJ",
+      "runways": [
+        "02"
+      ]
+    },
+    {
+      "designator": "HIJ2V",
+      "exit": "HIJ",
+      "runways": [
+        "20"
+      ]
+    },
+    {
+      "designator": "MAR2W",
+      "exit": "MAR",
+      "runways": [
+        "20"
+      ]
+    },
+    {
+      "designator": "MAR3Q",
+      "exit": "MAR",
+      "runways": [
+        "02"
+      ]
+    },
+    {
+      "designator": "MGA3Q",
+      "exit": "MGA",
+      "runways": [
+        "02"
+      ]
+    },
+    {
+      "designator": "MGA4K",
+      "exit": "MGA",
+      "runways": [
+        "20"
+      ]
+    },
+    {
+      "designator": "ONUBA2Q",
+      "exit": "ONUBA",
+      "runways": [
+        "02"
+      ]
+    },
+    {
+      "designator": "ONUBA2S",
+      "exit": "ONUBA",
+      "runways": []
+    },
+    {
+      "designator": "ONUBA2V",
+      "exit": "ONUBA",
+      "runways": [
+        "20"
+      ]
+    },
+    {
+      "designator": "OXACA1Q",
+      "exit": "OXACA",
+      "runways": [
+        "02"
+      ]
+    },
+    {
+      "designator": "OXACA1S",
+      "exit": "OXACA",
+      "runways": []
+    },
+    {
+      "designator": "PEPAS2W",
+      "exit": "PEPAS",
+      "runways": [
+        "20"
+      ]
+    },
+    {
+      "designator": "PEPAS3Q",
+      "exit": "PEPAS",
+      "runways": [
+        "02"
+      ]
+    },
+    {
+      "designator": "SANTA2Q",
+      "exit": "SANTA",
+      "runways": [
+        "02"
+      ]
+    },
+    {
+      "designator": "SANTA2S",
+      "exit": "SANTA",
+      "runways": []
+    },
+    {
+      "designator": "SANTA2V",
+      "exit": "SANTA",
+      "runways": [
+        "20"
+      ]
+    },
+    {
+      "designator": "VJF2V",
+      "exit": "VJF",
+      "runways": [
+        "20"
+      ]
+    },
+    {
+      "designator": "VJF3P",
+      "exit": "VJF",
+      "runways": [
+        "02"
+      ]
+    },
+    {
+      "designator": "VJF3Q",
+      "exit": "VJF",
+      "runways": [
+        "02"
+      ]
+    }
+  ],
+  "ignored": [
+    "CA1Q",
+    "IJ2Q",
+    "LED27A",
+    "LED27B",
+    "LED90A",
+    "LED90B",
+    "LED90C",
+    "LER86B",
+    "NUBA2Q",
+    "NUBA2S",
+    "XACA1S"
+  ]
+}

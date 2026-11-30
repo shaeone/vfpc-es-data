@@ -1,0 +1,43 @@
+{
+  "icao": "LEHC",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEHC_SID_1_en.pdf",
+    "LE_AD_2_LEHC_SID_2_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "HUE1A",
+      "exit": "HUE",
+      "runways": [
+        "12R"
+      ]
+    },
+    {
+      "designator": "HUE1B",
+      "exit": "HUE",
+      "runways": [
+        "12R"
+      ]
+    },
+    {
+      "designator": "HUE1C",
+      "exit": "HUE",
+      "runways": [
+        "12R"
+      ],
+      "points": [
+        "HC600",
+        "HUE"
+      ]
+    },
+    {
+      "designator": "HUE1D",
+      "exit": "HUE",
+      "runways": [
+        "12R",
+        "30L"
+      ]
+    }
+  ]
+}

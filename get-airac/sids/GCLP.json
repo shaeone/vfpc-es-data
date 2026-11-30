@@ -1,0 +1,956 @@
+{
+  "icao": "GCLP",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_GCLP_SID_1_es.pdf",
+    "LE_AD_2_GCLP_SID_2_es.pdf",
+    "LE_AD_2_GCLP_SID_3_es.pdf",
+    "LE_AD_2_GCLP_SID_4_es.pdf",
+    "LE_AD_2_GCLP_SID_5_es.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "ARACO1C",
+      "exit": "ARACO",
+      "runways": [
+        "03L"
+      ]
+    },
+    {
+      "designator": "ARACO1D",
+      "exit": "ARACO",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "GDV",
+        "ARTEM",
+        "LRO",
+        "TESEL",
+        "ARACO"
+      ]
+    },
+    {
+      "designator": "ARACO1V",
+      "exit": "ARACO",
+      "runways": [
+        "03R"
+      ]
+    },
+    {
+      "designator": "ARACO1Y",
+      "exit": "ARACO",
+      "runways": [
+        "03L"
+      ]
+    },
+    {
+      "designator": "ARACO4B",
+      "exit": "ARACO",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "GDV",
+        "ARTEM",
+        "LRO",
+        "TESEL",
+        "ARACO"
+      ]
+    },
+    {
+      "designator": "ARACO5A",
+      "exit": "ARACO",
+      "runways": [
+        "03R"
+      ]
+    },
+    {
+      "designator": "BIMBO1C",
+      "exit": "BIMBO",
+      "runways": [
+        "03L"
+      ],
+      "points": [
+        "ISLET",
+        "COLON",
+        "THAIS",
+        "NERVO",
+        "KASAS",
+        "BIMBO"
+      ]
+    },
+    {
+      "designator": "BIMBO1D",
+      "exit": "BIMBO",
+      "runways": [
+        "21R"
+      ]
+    },
+    {
+      "designator": "BIMBO5B",
+      "exit": "BIMBO",
+      "runways": [
+        "21L"
+      ]
+    },
+    {
+      "designator": "BIMBO8A",
+      "exit": "BIMBO",
+      "runways": [
+        "03R"
+      ],
+      "points": [
+        "ISLET",
+        "COLON",
+        "THAIS",
+        "NERVO",
+        "KASAS",
+        "BIMBO"
+      ]
+    },
+    {
+      "designator": "COSTI1L",
+      "exit": "COSTI",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP806",
+        "COSTI"
+      ]
+    },
+    {
+      "designator": "COSTI1X",
+      "exit": "COSTI",
+      "runways": [
+        "03L"
+      ],
+      "points": [
+        "ISLET",
+        "LP702",
+        "LP703",
+        "COSTI"
+      ]
+    },
+    {
+      "designator": "COSTI5A",
+      "exit": "COSTI",
+      "runways": [
+        "03R"
+      ],
+      "points": [
+        "ISLET",
+        "LP702",
+        "LP703",
+        "COSTI"
+      ]
+    },
+    {
+      "designator": "COSTI5B",
+      "exit": "COSTI",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP806",
+        "COSTI"
+      ]
+    },
+    {
+      "designator": "HIE1N",
+      "exit": "HIE",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "DRANO",
+        "HIE"
+      ]
+    },
+    {
+      "designator": "HIE1X",
+      "exit": "HIE",
+      "runways": [
+        "03L"
+      ]
+    },
+    {
+      "designator": "HIE4B",
+      "exit": "HIE",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "DRANO",
+        "HIE"
+      ]
+    },
+    {
+      "designator": "HIE6A",
+      "exit": "HIE",
+      "runways": [
+        "03R"
+      ]
+    },
+    {
+      "designator": "KONBA1D",
+      "exit": "KONBA",
+      "runways": [
+        "21R"
+      ]
+    },
+    {
+      "designator": "KONBA1N",
+      "exit": "KONBA",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "LP805",
+        "THAIS",
+        "NERVO",
+        "KASAS",
+        "KONBA"
+      ]
+    },
+    {
+      "designator": "KONBA1X",
+      "exit": "KONBA",
+      "runways": [
+        "03L"
+      ],
+      "points": [
+        "ISLET",
+        "COLON",
+        "THAIS",
+        "NERVO",
+        "KASAS",
+        "KONBA"
+      ]
+    },
+    {
+      "designator": "KONBA4B",
+      "exit": "KONBA",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "LP805",
+        "THAIS",
+        "NERVO",
+        "KASAS",
+        "KONBA"
+      ]
+    },
+    {
+      "designator": "KONBA7A",
+      "exit": "KONBA",
+      "runways": [
+        "03R"
+      ],
+      "points": [
+        "ISLET",
+        "COLON",
+        "THAIS",
+        "NERVO",
+        "KASAS",
+        "KONBA"
+      ]
+    },
+    {
+      "designator": "KOPUD1C",
+      "exit": "KOPUD",
+      "runways": [
+        "03L"
+      ],
+      "points": [
+        "ISLET",
+        "KOPUD"
+      ]
+    },
+    {
+      "designator": "KOPUD1D",
+      "exit": "KOPUD",
+      "runways": [
+        "21R"
+      ]
+    },
+    {
+      "designator": "KOPUD2A",
+      "exit": "KOPUD",
+      "runways": [
+        "03R"
+      ],
+      "points": [
+        "ISLET",
+        "KOPUD"
+      ]
+    },
+    {
+      "designator": "KOPUD2B",
+      "exit": "KOPUD",
+      "runways": [
+        "21L"
+      ]
+    },
+    {
+      "designator": "KORAL1A",
+      "exit": "KORAL",
+      "runways": [
+        "03R"
+      ],
+      "points": [
+        "ISLET",
+        "LZR",
+        "KORAL"
+      ]
+    },
+    {
+      "designator": "KORAL1C",
+      "exit": "KORAL",
+      "runways": [
+        "03L"
+      ],
+      "points": [
+        "ISLET",
+        "LZR",
+        "KORAL"
+      ]
+    },
+    {
+      "designator": "KORAL1D",
+      "exit": "KORAL",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "LP805",
+        "LZR",
+        "KORAL"
+      ]
+    },
+    {
+      "designator": "KORAL8B",
+      "exit": "KORAL",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "LP805",
+        "LZR",
+        "KORAL"
+      ]
+    },
+    {
+      "designator": "LOMAS1C",
+      "exit": "LOMAS",
+      "runways": [
+        "03L"
+      ]
+    },
+    {
+      "designator": "LOMAS1D",
+      "exit": "LOMAS",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "DRANO",
+        "LOMAS"
+      ]
+    },
+    {
+      "designator": "LOMAS2A",
+      "exit": "LOMAS",
+      "runways": [
+        "03R"
+      ]
+    },
+    {
+      "designator": "LOMAS2B",
+      "exit": "LOMAS",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "DRANO",
+        "LOMAS"
+      ]
+    },
+    {
+      "designator": "MOVAS1B",
+      "exit": "MOVAS",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "DRANO",
+        "MOVAS"
+      ]
+    },
+    {
+      "designator": "MOVAS2A",
+      "exit": "MOVAS",
+      "runways": [
+        "03R"
+      ],
+      "points": [
+        "ISLET",
+        "LP702",
+        "LP703",
+        "LP704",
+        "DRANO",
+        "MOVAS"
+      ]
+    },
+    {
+      "designator": "MOVAS2C",
+      "exit": "MOVAS",
+      "runways": [
+        "03L"
+      ],
+      "points": [
+        "ISLET",
+        "LP702",
+        "LP703",
+        "LP704",
+        "DRANO",
+        "MOVAS"
+      ]
+    },
+    {
+      "designator": "MOVAS2D",
+      "exit": "MOVAS",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "DRANO",
+        "MOVAS"
+      ]
+    },
+    {
+      "designator": "ODEGI1L",
+      "exit": "ODEGI",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "DRANO",
+        "ODEGI"
+      ]
+    },
+    {
+      "designator": "ODEGI1X",
+      "exit": "ODEGI",
+      "runways": [
+        "03L"
+      ],
+      "points": [
+        "ISLET",
+        "LP702",
+        "LP703",
+        "LP704",
+        "DRANO",
+        "ODEGI"
+      ]
+    },
+    {
+      "designator": "ODEGI3A",
+      "exit": "ODEGI",
+      "runways": [
+        "03R"
+      ],
+      "points": [
+        "ISLET",
+        "LP702",
+        "LP703",
+        "LP704",
+        "DRANO",
+        "ODEGI"
+      ]
+    },
+    {
+      "designator": "ODEGI3B",
+      "exit": "ODEGI",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "DRANO",
+        "ODEGI"
+      ]
+    },
+    {
+      "designator": "RASEP1C",
+      "exit": "RASEP",
+      "runways": [
+        "03L"
+      ],
+      "points": [
+        "ISLET",
+        "RASEP"
+      ]
+    },
+    {
+      "designator": "RASEP1D",
+      "exit": "RASEP",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP806",
+        "TUPIK",
+        "RASEP"
+      ]
+    },
+    {
+      "designator": "RASEP2B",
+      "exit": "RASEP",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP806",
+        "TUPIK",
+        "RASEP"
+      ]
+    },
+    {
+      "designator": "RASEP3A",
+      "exit": "RASEP",
+      "runways": [
+        "03R"
+      ],
+      "points": [
+        "ISLET",
+        "RASEP"
+      ]
+    },
+    {
+      "designator": "REMGI1L",
+      "exit": "REMGI",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "LPC",
+        "REMGI"
+      ]
+    },
+    {
+      "designator": "REMGI1X",
+      "exit": "REMGI",
+      "runways": [
+        "03L"
+      ],
+      "points": [
+        "ISLET",
+        "LP702",
+        "LP703",
+        "LP704",
+        "REMGI"
+      ]
+    },
+    {
+      "designator": "REMGI3A",
+      "exit": "REMGI",
+      "runways": [
+        "03R"
+      ]
+    },
+    {
+      "designator": "REMGI3B",
+      "exit": "REMGI",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "LPC",
+        "REMGI"
+      ]
+    },
+    {
+      "designator": "SAMAR1H",
+      "exit": "SAMAR",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "LP805",
+        "LARYS",
+        "PEPES",
+        "SAMAR"
+      ]
+    },
+    {
+      "designator": "SAMAR1X",
+      "exit": "SAMAR",
+      "runways": [
+        "03L"
+      ],
+      "points": [
+        "ISLET",
+        "LARYS",
+        "PEPES",
+        "SAMAR"
+      ]
+    },
+    {
+      "designator": "SAMAR6B",
+      "exit": "SAMAR",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "LP805",
+        "LARYS",
+        "PEPES",
+        "SAMAR"
+      ]
+    },
+    {
+      "designator": "SAMAR9A",
+      "exit": "SAMAR",
+      "runways": [
+        "03R"
+      ],
+      "points": [
+        "ISLET",
+        "LARYS",
+        "PEPES",
+        "SAMAR"
+      ]
+    },
+    {
+      "designator": "SARAY1C",
+      "exit": "SARAY",
+      "runways": [
+        "03L"
+      ],
+      "points": [
+        "ISLET",
+        "LARYS",
+        "SARAY"
+      ]
+    },
+    {
+      "designator": "SARAY1D",
+      "exit": "SARAY",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "LP805",
+        "LARYS",
+        "SARAY"
+      ]
+    },
+    {
+      "designator": "SARAY1F",
+      "exit": "SARAY",
+      "runways": [
+        "21R"
+      ]
+    },
+    {
+      "designator": "SARAY2B",
+      "exit": "SARAY",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "LP805",
+        "LARYS",
+        "SARAY"
+      ]
+    },
+    {
+      "designator": "SARAY3A",
+      "exit": "SARAY",
+      "runways": [
+        "03R"
+      ],
+      "points": [
+        "ISLET",
+        "LARYS",
+        "SARAY"
+      ]
+    },
+    {
+      "designator": "SARAY9A",
+      "exit": "SARAY",
+      "runways": [
+        "03R"
+      ]
+    },
+    {
+      "designator": "TFN1C",
+      "exit": "TFN",
+      "runways": [
+        "03L"
+      ]
+    },
+    {
+      "designator": "TFN1D",
+      "exit": "TFN",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "GDV",
+        "ARTEM",
+        "TFN"
+      ]
+    },
+    {
+      "designator": "TFN1V",
+      "exit": "TFN",
+      "runways": [
+        "03R"
+      ]
+    },
+    {
+      "designator": "TFN1Y",
+      "exit": "TFN",
+      "runways": [
+        "03L"
+      ]
+    },
+    {
+      "designator": "TFN4B",
+      "exit": "TFN",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "GDV",
+        "ARTEM",
+        "TFN"
+      ]
+    },
+    {
+      "designator": "TFN5A",
+      "exit": "TFN",
+      "runways": [
+        "03R"
+      ]
+    },
+    {
+      "designator": "VASTO1C",
+      "exit": "VASTO",
+      "runways": [
+        "03L"
+      ],
+      "points": [
+        "ISLET",
+        "LARYS",
+        "SARAY",
+        "VASTO"
+      ]
+    },
+    {
+      "designator": "VASTO1D",
+      "exit": "VASTO",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "LP805",
+        "LARYS",
+        "SARAY",
+        "VASTO"
+      ]
+    },
+    {
+      "designator": "VASTO6B",
+      "exit": "VASTO",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "LP805",
+        "LARYS",
+        "SARAY",
+        "VASTO"
+      ]
+    },
+    {
+      "designator": "VASTO9A",
+      "exit": "VASTO",
+      "runways": [
+        "03R"
+      ],
+      "points": [
+        "ISLET",
+        "LARYS",
+        "SARAY",
+        "VASTO"
+      ]
+    },
+    {
+      "designator": "XORBO1A",
+      "exit": "XORBO",
+      "runways": [
+        "03R"
+      ]
+    },
+    {
+      "designator": "XORBO1B",
+      "exit": "XORBO",
+      "runways": [
+        "21L"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "GDV",
+        "LP700",
+        "XORBO"
+      ]
+    },
+    {
+      "designator": "XORBO1C",
+      "exit": "XORBO",
+      "runways": [
+        "03L"
+      ]
+    },
+    {
+      "designator": "XORBO1D",
+      "exit": "XORBO",
+      "runways": [
+        "21R"
+      ],
+      "points": [
+        "LP801",
+        "LP802",
+        "LP803",
+        "LP804",
+        "GDV",
+        "LP700",
+        "XORBO"
+      ]
+    },
+    {
+      "designator": "XORBO1V",
+      "exit": "XORBO",
+      "runways": [
+        "03R"
+      ]
+    },
+    {
+      "designator": "XORBO1Y",
+      "exit": "XORBO",
+      "runways": [
+        "03L"
+      ]
+    }
+  ],
+  "ignored": [
+    "AL1D",
+    "AL8B",
+    "AR1H",
+    "AR6B",
+    "AS1B",
+    "AS1C",
+    "AS2A",
+    "AS2D",
+    "AY1D",
+    "AY2B",
+    "BA1X",
+    "BA4B",
+    "BO1B",
+    "BO1C",
+    "BO1D",
+    "BTI1L",
+    "EGI1L",
+    "EGI3B",
+    "GCD20A",
+    "GCD20B",
+    "GCD79A",
+    "GCD79C",
+    "GCD79D",
+    "GCD79N",
+    "GCD79T",
+    "GCLP1A",
+    "GCLP1B",
+    "GCLP1C",
+    "GCLP1D",
+    "GCR17A",
+    "IE1X",
+    "IE6A",
+    "TI1L",
+    "TI5B",
+    "TO1D",
+    "TO6B",
+    "UD1D"
+  ]
+}

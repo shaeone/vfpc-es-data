@@ -1,0 +1,98 @@
+{
+  "icao": "LEBG",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEBG_SID_1_en.pdf",
+    "LE_AD_2_LEBG_SID_2_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "AMGAR2C",
+      "exit": "AMGAR",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "AMGAR3E",
+      "exit": "AMGAR",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "ARLUN4C",
+      "exit": "ARLUN",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "ARLUN5E",
+      "exit": "ARLUN",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "DGO1C",
+      "exit": "DGO",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "DGO1E",
+      "exit": "DGO",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "NEA3G",
+      "exit": "NEA",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "NEA4C",
+      "exit": "NEA",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "RATAS3C",
+      "exit": "RATAS",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "RATAS3K",
+      "exit": "RATAS",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "UNGAS2C",
+      "exit": "UNGAS",
+      "runways": [
+        "04"
+      ]
+    },
+    {
+      "designator": "UNGAS3E",
+      "exit": "UNGAS",
+      "runways": [
+        "22"
+      ]
+    }
+  ],
+  "ignored": [
+    "AR3E",
+    "AS3E"
+  ]
+}

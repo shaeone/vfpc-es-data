@@ -8,7 +8,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
             }
           ]
         }
@@ -21,7 +21,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. AIP tambien: M143->TOSGA FL95-660, M985->XEBAR FL95-660, N747->TOSTO FL145-660"
             }
           ]
         }

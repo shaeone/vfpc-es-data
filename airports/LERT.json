@@ -9,7 +9,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. AIP tambien: M30->OXACA FL145-660, N10->SVL FL95-660, N857->SVL FL95-660, Z230->RUSEM FL95-660"
             }
           ]
         }
@@ -23,7 +23,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. AIP tambien: N747->KUKAL FL95-660, N871->PIPHU FL95-660"
             }
           ]
         }
@@ -37,7 +37,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. AIP tambien: M445->RIXUR FL145-660, M985->MGA FL85-660, N869->GALTO FL85-660"
             }
           ]
         }
@@ -50,7 +50,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. AIP tambien: L112->NESDA FL105-660, L195->INKAL FL95-660, M744->MAR FL95-660, M985->VIBAS FL95-660, M999->PODES FL155-660, N493->BERUM FL155-660, N851->RIXUR FL145-660, N869->PIMOS FL85-660, Z901->EPATA FL95-145"
             }
           ]
         }
@@ -63,7 +63,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. AIP tambien: N747->PIMUR FL95-660"
             }
           ]
         }

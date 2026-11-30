@@ -1,0 +1,70 @@
+{
+  "icao": "LEGT",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEGT_SID_1_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "CJN4H",
+      "exit": "CJN",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "NVS3H",
+      "exit": "NVS",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "PINAR3J",
+      "exit": "PINAR",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "RBO2J",
+      "exit": "RBO",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "SIE3J",
+      "exit": "SIE",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "TLD2H",
+      "exit": "TLD",
+      "runways": [
+        "22"
+      ]
+    },
+    {
+      "designator": "VTB2H",
+      "exit": "VTB",
+      "runways": [
+        "22"
+      ]
+    }
+  ],
+  "ignored": [
+    "INAR3J",
+    "LED17A",
+    "LED17B",
+    "LED17C",
+    "LED52A",
+    "LED52B",
+    "LED52C",
+    "LED55A",
+    "LED55B",
+    "LETR60L"
+  ]
+}

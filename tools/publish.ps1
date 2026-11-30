@@ -6,8 +6,8 @@
 .DESCRIPTION
     Se ejecuta dentro de este mismo repositorio (el de datos):
 
-      1. bun tools/csv-to-airports.mjs   (source -> airports)
-      2. bun tools/validate-data.mjs     (aborta si algun aerodromo no valida)
+      1. bun tools/build-airports.mjs   (source -> airports)
+      2. bun tools/validate-airports.mjs     (aborta si algun aerodromo no valida)
       3. Deja vfpc_config.json apuntando al worker y limpia los restos del
          montaje estatico anterior (airport/, version, .nojekyll)
       4. git add + commit + push (salvo -DryRun o -NoPush)
@@ -32,10 +32,10 @@
     Mensaje de commit. Por defecto: "Datos vFPC ES: N aerodromos (fecha)".
 
 .EXAMPLE
-    powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Publish-DataRepo.ps1
+    powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\publish.ps1
 
 .EXAMPLE
-    powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Publish-DataRepo.ps1 -DryRun -SkipGenerate
+    powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\publish.ps1 -DryRun -SkipGenerate
 #>
 [CmdletBinding()]
 param(
@@ -144,11 +144,11 @@ if (-not $SkipGenerate) {
 
     Push-Location $repoRoot
     try {
-        & $bun (Join-Path 'tools' 'csv-to-airports.mjs')
-        if ($LASTEXITCODE -ne 0) { Fail "csv-to-airports.mjs fallo (codigo $LASTEXITCODE)" }
+        & $bun (Join-Path 'tools' 'build-airports.mjs')
+        if ($LASTEXITCODE -ne 0) { Fail "build-airports.mjs fallo (codigo $LASTEXITCODE)" }
 
-        & $bun (Join-Path 'tools' 'validate-data.mjs')
-        if ($LASTEXITCODE -ne 0) { Fail "validate-data.mjs fallo (codigo $LASTEXITCODE). No se publica nada." }
+        & $bun (Join-Path 'tools' 'validate-airports.mjs')
+        if ($LASTEXITCODE -ne 0) { Fail "validate-airports.mjs fallo (codigo $LASTEXITCODE). No se publica nada." }
     }
     finally {
         Pop-Location

@@ -1,0 +1,303 @@
+{
+  "icao": "LEAM",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LEAM_SID_1_es.pdf",
+    "LE_AD_2_LEAM_SID_2_es.pdf",
+    "LE_AD_2_LEAM_SID_3_es.pdf",
+    "LE_AD_2_LEAM_SID_4_es.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "AGIDO1A",
+      "exit": "AGIDO",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "AGIDO1B",
+      "exit": "AGIDO",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "AGIDO1X",
+      "exit": "AGIDO",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "AGIDO2S",
+      "exit": "AGIDO",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "AM501",
+        "AM530",
+        "AM531",
+        "AM532",
+        "AGIDO"
+      ]
+    },
+    {
+      "designator": "AGIDO2T",
+      "exit": "AGIDO",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "AM401",
+        "AM402",
+        "AGIDO"
+      ]
+    },
+    {
+      "designator": "DOSEK2A",
+      "exit": "DOSEK",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "DOSEK2B",
+      "exit": "DOSEK",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "DOSEK2S",
+      "exit": "DOSEK",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "AM501",
+        "AM530",
+        "AM531",
+        "DOSEK"
+      ]
+    },
+    {
+      "designator": "DOSEK2T",
+      "exit": "DOSEK",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "AM401",
+        "AM402",
+        "DOSEK"
+      ]
+    },
+    {
+      "designator": "DOSEK2Y",
+      "exit": "DOSEK",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "ESILA2A",
+      "exit": "ESILA",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "ESILA2B",
+      "exit": "ESILA",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "ESILA2E",
+      "exit": "ESILA",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "ESILA2X",
+      "exit": "ESILA",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "ESILA3S",
+      "exit": "ESILA",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "ESILA3T",
+      "exit": "ESILA",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "ESILA3V",
+      "exit": "ESILA",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "KUNEN1A",
+      "exit": "KUNEN",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "KUNEN1E",
+      "exit": "KUNEN",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "KUNEN2B",
+      "exit": "KUNEN",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "KUNEN2S",
+      "exit": "KUNEN",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "AM501",
+        "AM502",
+        "AM503",
+        "KUNEN"
+      ]
+    },
+    {
+      "designator": "KUNEN2T",
+      "exit": "KUNEN",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "AM401",
+        "AM410",
+        "AM411",
+        "KUNEN"
+      ]
+    },
+    {
+      "designator": "RISPO1A",
+      "exit": "RISPO",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "RISPO1B",
+      "exit": "RISPO",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "RISPO1X",
+      "exit": "RISPO",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "RISPO1Y",
+      "exit": "RISPO",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "RISPO2S",
+      "exit": "RISPO",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "AM501",
+        "AM530",
+        "AM531",
+        "AM532",
+        "RISPO"
+      ]
+    },
+    {
+      "designator": "RISPO2T",
+      "exit": "RISPO",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "AM401",
+        "AM402",
+        "RISPO"
+      ]
+    },
+    {
+      "designator": "VADAT1T",
+      "exit": "VADAT",
+      "runways": [
+        "07"
+      ],
+      "points": [
+        "AM401",
+        "AM410",
+        "AM411",
+        "VADAT"
+      ]
+    },
+    {
+      "designator": "VADAT2A",
+      "exit": "VADAT",
+      "runways": [
+        "25"
+      ]
+    },
+    {
+      "designator": "VADAT2B",
+      "exit": "VADAT",
+      "runways": [
+        "07"
+      ]
+    },
+    {
+      "designator": "VADAT2S",
+      "exit": "VADAT",
+      "runways": [
+        "25"
+      ],
+      "points": [
+        "AM501",
+        "VADAT"
+      ]
+    }
+  ],
+  "ignored": [
+    "DO1B",
+    "DO1X",
+    "EN2S",
+    "IDO2S",
+    "ILA2A",
+    "ILA3S",
+    "ILA3T",
+    "LETR66L"
+  ]
+}

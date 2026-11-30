@@ -1,0 +1,130 @@
+{
+  "icao": "LERJ",
+  "source": "ENAIRE AIP AD 2, cartas SID (https://aip.enaire.es/AIP/)",
+  "charts": [
+    "LE_AD_2_LERJ_SID_1_en.pdf",
+    "LE_AD_2_LERJ_SID_2_en.pdf",
+    "LE_AD_2_LERJ_SID_3_en.pdf"
+  ],
+  "sids": [
+    {
+      "designator": "DGO1S",
+      "exit": "DGO",
+      "runways": [
+        "11"
+      ],
+      "points": [
+        "RJ601",
+        "LPA",
+        "INDEL",
+        "DGO"
+      ]
+    },
+    {
+      "designator": "DGO1X",
+      "exit": "DGO",
+      "runways": [
+        "29"
+      ],
+      "points": [
+        "RJ701",
+        "INDEL",
+        "DGO"
+      ]
+    },
+    {
+      "designator": "DGO5K",
+      "exit": "DGO",
+      "runways": [
+        "29"
+      ]
+    },
+    {
+      "designator": "GARVU1S",
+      "exit": "GARVU",
+      "runways": [
+        "11"
+      ],
+      "points": [
+        "RJ602",
+        "RJ603",
+        "GARVU"
+      ]
+    },
+    {
+      "designator": "GARVU1X",
+      "exit": "GARVU",
+      "runways": [
+        "29"
+      ],
+      "points": [
+        "RJ701",
+        "LPA",
+        "GARVU"
+      ]
+    },
+    {
+      "designator": "GARVU4N",
+      "exit": "GARVU",
+      "runways": [
+        "11",
+        "29"
+      ]
+    },
+    {
+      "designator": "MIRPO1S",
+      "exit": "MIRPO",
+      "runways": [
+        "11"
+      ],
+      "points": [
+        "RJ601",
+        "LPA",
+        "MIRPO"
+      ]
+    },
+    {
+      "designator": "MIRPO1X",
+      "exit": "MIRPO",
+      "runways": [
+        "29"
+      ],
+      "points": [
+        "RJ701",
+        "LPA",
+        "MIRPO"
+      ]
+    },
+    {
+      "designator": "VEGEL1S",
+      "exit": "VEGEL",
+      "runways": [
+        "11"
+      ],
+      "points": [
+        "RJ601",
+        "LPA",
+        "VEGEL"
+      ]
+    },
+    {
+      "designator": "VEGEL1X",
+      "exit": "VEGEL",
+      "runways": [
+        "29"
+      ],
+      "points": [
+        "RJ701",
+        "LPA",
+        "VEGEL"
+      ]
+    }
+  ],
+  "ignored": [
+    "GO1S",
+    "LER99A",
+    "LER99B",
+    "LER99C",
+    "PO1S"
+  ]
+}

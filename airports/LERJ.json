@@ -9,7 +9,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N976->PPN FL145-660, T430->MALOB FL85-145"
             }
           ]
         }
@@ -23,7 +23,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PPN FL65-195"
             }
           ]
         }
@@ -37,7 +37,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N10->BANEV FL85-660, N857->BANEV FL85-660, Q210->LPA FL75-145"
             }
           ]
         }
@@ -50,7 +50,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L176->CEGAM FL95-660, L866->LPA FL85-145, N725->VASUM FL145-660, N858->ABRIX FL195-660, N867->GASMO FL95-660, N976->MIRPO FL145-660, T429->LPA FL145-660"
             }
           ]
         }

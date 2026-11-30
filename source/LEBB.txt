@@ -1,30 +1,36 @@
-# LEBB - importado de Sid.json (grupo 2, 20 aeropuertos) (esquema antiguo)
-# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
-# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
-DOSUL  dir=even  min=95  route="N75"
+# LEBB - puntos de salida SID: SID del AIP, aerovias y directos permitidos
+# Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
+# Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
+# route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
+# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
+# Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
-MAPAX  dir=even  min=95  route="N867"
-
-BISKA  dir=even  min=95  route="P87"
-
-SSN  dir=even  min=195  route="L176"
-SSN  dir=even  min=65  route="P181"
-SSN  dir=odd  min=65  route="N10"
-
-PPN  dir=even  min=65  max=305  dests=LEBL,LEDA,LEGE,LERS,LELL  route="M601"
-PPN  dir=even  min=145  max=335  dests=LEAL,LELC,LEVC,LEMI  route="M601;M176"
-PPN  dir=even  min=145  max=345  dests=LEIB,LEMH,LEPA,LESB,LESJ,LESL  route="M601"
-PPN  dir=odd  min=145  max=335  dests=LEAM,LEGR,LEMG,GEML,LEJR,LEMO,LERT,LEZL,LECU,LEGT,LEMD,LETO,LEVS  route="N10;N857;N976"
-PPN  dir=even  min=145  route="M601;M176;M299"
-PPN  dir=odd  min=145  route="N10;N857;N976"
-PPN  dir=even  min=195  route="T424"
-PPN  dir=even  min=75  route="M299"
-PPN  dir=odd  min=65  route="N10"
-
-AMTOS  dir=odd  min=95  max=335  dests=LEAM,LEGR,LEMG,GEML,LEJR,LEMO,LERT,LEZL,LECU,LEGT,LEMD,LETO,LEVS  route="L14"
-AMTOS  dir=odd  min=95  route="L14"
-
-CALCE  dir=odd  min=75  max=335  dests=LECU,LEGT,LEMD,LETO,LEVS,LECO,LEST,LEVX,LEAS  route="M190"
-CALCE  dir=odd  min=75  route="M190"
-
-XIZCA	dir=even min=100 note=- 
+# DOSUL: N75 <- BLV FL95-660 | N75 -> XORNA FL95-660
+DOSUL   DOSUL4R DOSUL4S DOSUL5A DOSUL5B dir=even   min=95    route="N75" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+# MAPAX: N867 -> BLV FL95-660 | N867 <- NENEM FL95-660
+MAPAX   MAPAX4R MAPAX4S MAPAX5A MAPAX5B dir=even   min=95    route="N867" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+# BISKA: sin tramos de aerovia en el AIP
+BISKA   dir=even   min=95    route="P87" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. P87 no consta en el AIP desde BISKA"
+# SSN: L176 -> LUSEM FL195-660 | L176 <- BAGAS FL65-660 | M190 -> ICASO FL75-660 | N10 -> DITOP FL65-145 | P181 <- VRA FL145-660 | P181 -> URUNA FL65-660
+SSN     SSN3R SSN3S SSN4A SSN4B dir=even   min=195   route="L176" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->ICASO FL75-660, N10->DITOP FL65-145, P181->URUNA FL65-660"
+SSN     SSN3R SSN3S SSN4A SSN4B dir=even   min=65    route="P181" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L176->LUSEM FL195-660, M190->ICASO FL75-660, N10->DITOP FL65-145"
+SSN     SSN3R SSN3S SSN4A SSN4B dir=odd    min=65    route="N10" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L176->LUSEM FL195-660, M190->ICASO FL75-660, P181->URUNA FL65-660"
+# PPN: L866 -> PIPOR FL195-660 | L866 <- VEGEL FL65-195 | M176 -> EXEMU FL145-660 | M299 -> GOMSO FL75-245 | M299 <- KUDEX FL65-195 | M601 -> MALOB FL65-660 | M601 <- TURPU FL65-660 | N10 -> NOLSA FL65-660 | N10 <- DITOP FL65-145 | N857 -> NOLSA FL65-660 | N857 <- NETUK FL195-660 | N976 -> ERAKI FL195-660 | N976 <- MIRPO FL145-660 | N995 -> LATEK FL195-660 | P152 -> PODUX FL85-660 | P152 <- TURPU FL65-660 | T424 <- ARVID FL195-660
+PPN     PPN3H PPN3R PPN3S PPN4E dir=even   min=65    max=305   dests=LEBL,LEDA,LEGE,LERS,LELL  route="M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M299->GOMSO FL75-245, N10->NOLSA FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
+PPN     PPN3H PPN3R PPN3S PPN4E dir=even   min=145   max=335   dests=LEAL,LELC,LEVC,LEMI  route="M601;M176" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M299->GOMSO FL75-245, N10->NOLSA FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
+PPN     PPN3H PPN3R PPN3S PPN4E dir=even   min=145   max=345   dests=LEIB,LEMH,LEPA,LESB,LESJ,LESL  route="M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M299->GOMSO FL75-245, N10->NOLSA FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
+PPN     PPN3H PPN3R PPN3S PPN4E dir=odd    min=145   max=335   dests=LEAM,LEGR,LEMG,GEML,LEJR,LEMO,LERT,LEZL,LECU,LEGT,LEMD,LETO,LEVS  route="N10;N857;N976" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M299->GOMSO FL75-245, M601->MALOB FL65-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
+PPN     PPN3H PPN3R PPN3S PPN4E dir=even   min=145   route="M601;M176;M299" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, N10->NOLSA FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
+PPN     PPN3H PPN3R PPN3S PPN4E dir=odd    min=145   route="N10;N857;N976" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M299->GOMSO FL75-245, M601->MALOB FL65-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
+PPN     PPN3H PPN3R PPN3S PPN4E dir=even   min=195   route="T424" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T424 no consta en el AIP desde PPN; AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M299->GOMSO FL75-245, M601->MALOB FL65-660, N10->NOLSA FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
+PPN     PPN3H PPN3R PPN3S PPN4E dir=even   min=75    route="M299" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M601->MALOB FL65-660, N10->NOLSA FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
+PPN     PPN3H PPN3R PPN3S PPN4E dir=odd    min=65    route="N10" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M299->GOMSO FL75-245, M601->MALOB FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
+# AMTOS: L14 <- NEA FL95-660 | L14 -> BLV FL95-660
+AMTOS   AMTOS4R AMTOS4S AMTOS5A AMTOS6B dir=odd    min=95    max=335   dests=LEAM,LEGR,LEMG,GEML,LEJR,LEMO,LERT,LEZL,LECU,LEGT,LEMD,LETO,LEVS  route="L14" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+AMTOS   AMTOS4R AMTOS4S AMTOS5A AMTOS6B dir=odd    min=95    route="L14" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+# CALCE: M190 <- BLV FL95-660 | M190 -> SNR FL75-660
+CALCE   CALCE5R CALCE5S CALCE6B CALCE7A dir=odd    min=75    max=335   dests=LECU,LEGT,LEMD,LETO,LEVS,LECO,LEST,LEVX,LEAS  route="M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+CALCE   CALCE5R CALCE5S CALCE6B CALCE7A dir=odd    min=75    route="M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+# XIZCA: P87 -> BADRU FL95-660 | P87 <- BLV FL95-660
+XIZCA   XIZCA1A XIZCA1B XIZCA1R XIZCA1S dir=even   min=100   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: P87->BADRU FL95-660"
