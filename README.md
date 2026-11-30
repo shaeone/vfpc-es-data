@@ -131,21 +131,21 @@ Copia `VFPC.dll` y `vfpc_config.json` **en la misma carpeta**. El plugin busca
 %APPDATA%\EuroScope\ES\Data\Plugin\VFPC\
 ```
 
-### 3. Arrancar el servidor de datos
+### 3. Datos: cloud por defecto, servidor local opcional
+
+`vfpc_config.json` ya apunta al worker desplegado, así que **no hay que arrancar
+nada**: el plugin descarga `version` y `airport?icao=...` por HTTPS.
+
+Para probar sin red (o antes de publicar) hay un servidor local equivalente:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\server\Serve-VfpcData.ps1
 ```
 
-Debe mostrar `vFPC-ES: escuchando en http://127.0.0.1:8765/`. Comprueba en el
-navegador que `http://127.0.0.1:8765/version` devuelve JSON y que
-`http://127.0.0.1:8765/` lista los 40 aeródromos.
-
-> **Arranca el servidor antes de EuroScope.** Si el plugin no puede leer
-> `/version` al conectar, se desactiva y hay que reiniciar EuroScope.
-
-Si el puerto 8765 está ocupado, usa otro (`-Port 8766`) y cambia `curl.base_url`
-en `vfpc_config.json`.
+Debe mostrar `vFPC-ES: escuchando en http://127.0.0.1:8765/`. En ese caso pon
+`curl.base_url` a `http://127.0.0.1:8765/` y arranca el servidor **antes** de
+EuroScope: si el plugin no puede leer `/version` al conectar, se desactiva y hay
+que reiniciar EuroScope. Si el puerto 8765 está ocupado, usa otro (`-Port 8766`).
 
 ### Compatibilidad con vFPC 3 y vFPC 4
 
@@ -156,7 +156,9 @@ El servidor sirve el mismo formato a las dos generaciones del plugin:
 - **vFPC 4.x** pide un aeródromo por llamada y acepta array u objeto.
 
 Por eso `/airport` devuelve siempre un array, también cuando sólo se pide un
-aeródromo.
+aeródromo. El worker de la nube atiende **un** ICAO por llamada; el servidor
+local además acepta varios separados por `+` (`?icao=LEMD+LEBL`), que es como
+los pide vFPC 3 cuando hay varios aeródromos activos.
 
 `version.json` anuncia `vfpc_version`/`min_version` **3.7.1.0** a propósito: son
 los datos locales de España, no hay actualizaciones que ofrecer y así el plugin
