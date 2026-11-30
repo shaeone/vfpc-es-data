@@ -91,9 +91,10 @@ function Resolve-GitPath {
     }
     if ($env:LOCALAPPDATA) {
         $candidates.Add((Join-Path $env:LOCALAPPDATA 'Programs\Git\cmd\git.exe'))
-        $candidates.Add((Join-Path $env:LOCALAPPDATA 'Programs\@codebufffreebuff-desktop\resources\git\ucrt64\bin\git.exe'))
 
-        # GitHub Desktop instala git en app-<version>\resources\app\git
+        # GitHub Desktop instala git en app-<version>\resources\app\git. Es el que
+        # funciona al lanzar el .bat desde el Explorador: el git que trae Freebuff
+        # revienta Git Credential Manager en ese entorno (sin PATH de Git).
         $ghd = Join-Path $env:LOCALAPPDATA 'GitHubDesktop'
         if (Test-Path -LiteralPath $ghd) {
             $found = @(Get-ChildItem -LiteralPath $ghd -Directory -Filter 'app-*' -ErrorAction SilentlyContinue |
@@ -102,6 +103,9 @@ function Resolve-GitPath {
                 Where-Object { Test-Path -LiteralPath $_ })
             if ($found.Count -gt 0) { $candidates.AddRange([string[]]$found) }
         }
+
+        # Ultimo recurso: el git empaquetado de Freebuff.
+        $candidates.Add((Join-Path $env:LOCALAPPDATA 'Programs\@codebufffreebuff-desktop\resources\git\ucrt64\bin\git.exe'))
     }
 
     foreach ($c in $candidates) {
