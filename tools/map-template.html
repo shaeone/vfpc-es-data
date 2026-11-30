@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>vFPC ES · restricciones de salida</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<style>
+  :root {
+    --bg: #04120e; --panel: #071b15; --panel2: #0a241c; --ink: #d7f3e7; --muted: #7fa99a;
+    --line: #113a2e; --odd: #38bdf8; --even: #fb923c; --none: #94a3b8;
+    --awy: #2dd4bf; --dct: #ffd400;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); }
+  body { display: flex; background: var(--bg); }
+  aside { width: 340px; flex: 0 0 340px; background: var(--panel); border-right: 1px solid var(--line); display: flex; flex-direction: column; }
+  header { padding: 14px 16px 10px; background: linear-gradient(180deg, #07251c, #061a14); border-bottom: 1px solid var(--line); }
+  header h1 { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .4px; color: #9df5d8; }
+  header p { margin: 3px 0 0; font-size: 11.5px; color: var(--muted); }
+  .controls { padding: 12px 16px; border-bottom: 1px solid var(--line); display: grid; gap: 9px; }
+  label { display: grid; gap: 3px; font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--muted); }
+  select, input[type="text"], input[type="number"] { width: 100%; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; font: inherit; font-size: 13px; color: var(--ink); background: var(--panel2); }
+  select:focus, input:focus { outline: 1px solid #1f7a61; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .checks { display: grid; gap: 6px; font-size: 12.5px; }
+  .checks label { display: flex; align-items: center; gap: 7px; text-transform: none; letter-spacing: 0; font-size: 12.5px; color: var(--ink); }
+  .checks input { accent-color: #2dd4bf; }
+  .counts { padding: 10px 16px; border-bottom: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+  .counts b { color: #9df5d8; font-weight: 600; }
+  .note { padding: 10px 16px; font-size: 11.5px; color: var(--muted); overflow-y: auto; }
+  .note code { background: #0b2b22; padding: 1px 4px; border-radius: 4px; color: #8fe0c6; }
+  .note details { margin: 0 0 6px; }
+  .note summary { cursor: pointer; color: #b6d9cc; }
+  .note details code { display: block; margin-top: 3px; line-height: 1.5; }
+  #map { flex: 1; min-width: 0; background: #020a08; }
+  .leaflet-container { background: #020a08; font: inherit; }
+  .legend { background: rgba(6, 26, 20, .92); padding: 8px 10px; border: 1px solid #175443; border-radius: 8px;
+    box-shadow: 0 0 18px rgba(45, 212, 191, .12); font-size: 12px; line-height: 1.7; color: var(--ink); }
+  .legend i { display: inline-block; width: 11px; height: 11px; margin-right: 6px; vertical-align: -1px;
+    clip-path: polygon(50% 3%, 100% 100%, 0 100%); }
+  .fix { background: none; border: 0; }
+  .fix svg { display: block; filter: drop-shadow(0 0 3px rgba(0,0,0,.8)); }
+  .leaflet-tooltip.fix-label { background: rgba(3, 18, 13, .82); border: 1px solid #175443; color: #b9f3de;
+    box-shadow: none; font-size: 10.5px; padding: 0 4px; border-radius: 3px; letter-spacing: .3px; }
+  .leaflet-tooltip.fix-label::before { display: none; }
+  .leaflet-tooltip.awy-label { background: rgba(3, 20, 15, .88); border: 1px solid #2dd4bf; color: #d7fff4;
+    box-shadow: 0 0 6px rgba(45, 212, 191, .22); padding: 1px 4px; border-radius: 4px;
+    font-size: 9px; line-height: 1.15; white-space: nowrap; }
+  .leaflet-tooltip.awy-label::before { display: none; }
+  .leaflet-tooltip.awy-label b { color: #7ff0d6; font-size: 9px; letter-spacing: .2px; margin-right: 3px; }
+  .leaflet-tooltip.awy-label span { color: #9fc9bb; font-size: 8.5px; }
+  .legend .dash { display: inline-block; width: 16px; height: 0; border-top: 3px dashed var(--dct); margin-right: 4px; vertical-align: 3px; }
+  .legend .solid { display: inline-block; width: 16px; height: 0; border-top: 2px solid var(--awy); margin-right: 3px; vertical-align: 3px; }
+  .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #082019; color: var(--ink); box-shadow: 0 3px 18px rgba(0,0,0,.6); }
+  .leaflet-popup-content { margin: 10px 12px; }
+  .leaflet-container a.leaflet-popup-close-button { color: #6ea891; }
+  .pop h3 { margin: 0 0 2px; font-size: 14px; color: #9df5d8; }
+  .pop .ad { color: var(--muted); font-size: 11.5px; margin-bottom: 6px; }
+  .pop table { border-collapse: collapse; font-size: 12px; }
+  .pop td { padding: 3px 8px 3px 0; vertical-align: top; }
+  .pop tr + tr td { border-top: 1px solid #103329; }
+  .pop .segs { max-height: 210px; overflow-y: auto; }
+  .pill { display: inline-block; padding: 0 6px; border-radius: 999px; font-size: 10.5px; font-weight: 600; color: #04120e; }
+  .pill.odd { background: var(--odd); } .pill.even { background: var(--even); } .pill.none { background: var(--none); }
+  .pop .rt { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11.5px; color: #bdf3e2; }
+  .pop .ds { color: var(--muted); }
+  .pop .nt { color: var(--muted); font-size: 11px; margin-top: 4px; max-width: 320px; }
+  .pop .dct { color: var(--dct); font-weight: 600; }
+</style>
+</head>
+<body>
+<aside>
+  <header>
+    <h1>vFPC ES · restricciones de salida</h1>
+    <p id="sub">cargando…</p>
+  </header>
+
+  <div class="controls">
+    <label>Aeródromo
+      <select id="ad"></select>
+    </label>
+    <div class="row2">
+      <label>Paridad
+        <select id="dir">
+          <option value="">todas</option>
+          <option value="ODD">impar</option>
+          <option value="EVEN">par</option>
+          <option value="NONE">sin paridad</option>
+        </select>
+      </label>
+      <label>Destino (prefijo)
+        <input id="dest" type="text" placeholder="LE, GC, EG…" />
+      </label>
+    </div>
+    <div class="row2">
+      <label>FL mínimo
+        <input id="flmin" type="number" min="0" max="660" step="5" value="0" />
+      </label>
+      <label>FL máximo
+        <input id="flmax" type="number" min="0" max="660" step="5" value="660" />
+      </label>
+    </div>
+    <label>Punto de salida
+      <input id="q" type="text" placeholder="GALAT…" />
+    </label>
+    <div class="checks">
+      <label><input id="awy" type="checkbox" checked /> aerovías de continuación</label>
+      <label><input id="dct" type="checkbox" checked /> directos (DCT)</label>
+      <label><input id="labels" type="checkbox" /> nombre del punto siempre visible</label>
+    </div>
+  </div>
+
+  <div class="counts" id="counts"></div>
+  <div class="note" id="note"></div>
+</aside>
+
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+  const DATA = /*__DATA__*/null;
+  const BASE = /*__BASEMAP__*/null;
+
+  const COLORS = { ODD: "#38bdf8", EVEN: "#fb923c", NONE: "#94a3b8" };
+  const AIRCRAFT = "#7fb3a0";
+  const LABEL_ZOOM = 8;
+  const state = { ad: "", dir: "", flmin: 0, flmax: 660, dest: "", q: "", awy: true, dct: true, labels: false };
+
+  const map = L.map("map", { zoomControl: true, worldCopyJump: false, attributionControl: false }).setView([40.2, -3.6], 6);
+  map.createPane("base");
+  map.getPane("base").style.zIndex = 200;
+  map.createPane("grid");
+  map.getPane("grid").style.zIndex = 250;
+  map.createPane("airways");
+  map.getPane("airways").style.zIndex = 400;
+  map.createPane("fixes");
+  map.getPane("fixes").style.zIndex = 600;
+
+  const layer = L.layerGroup().addTo(map);
+  const labelLayer = L.layerGroup();
+
+  function updateLabels() {
+    if (map.getZoom() >= LABEL_ZOOM) {
+      if (!map.hasLayer(labelLayer)) labelLayer.addTo(map);
+    } else if (map.hasLayer(labelLayer)) {
+      map.removeLayer(labelLayer);
+    }
+  }
+  map.on("zoomend", updateLabels);
+
+  // ------------------------------------------------------------- base vectorial
+  function drawBasemap() {
+    if (!BASE) return;
+    const base = { pane: "base", interactive: false };
+    for (const line of BASE.borders) {
+      L.polyline(line, { ...base, color: "#174235", weight: 0.8, opacity: 0.85, dashArray: "3 4" }).addTo(map);
+    }
+    for (const line of BASE.coast) {
+      L.polyline(line, { ...base, color: "#2f7c66", weight: 1, opacity: 0.9 }).addTo(map);
+    }
+    const g = { pane: "grid", interactive: false, color: "#0e332a", weight: 0.7, opacity: 0.9 };
+    for (let lat = Math.ceil(BASE.box.s / 2) * 2; lat <= BASE.box.n; lat += 2) {
+      L.polyline([[lat, BASE.box.w], [lat, BASE.box.e]], g).addTo(map);
+    }
+    for (let lon = Math.ceil(BASE.box.w / 2) * 2; lon <= BASE.box.e; lon += 2) {
+      L.polyline([[BASE.box.s, lon], [BASE.box.n, lon]], g).addTo(map);
+    }
+  }
+  drawBasemap();
+
+  // ---------------------------------------------------------------- controles
+  const $ = (id) => document.getElementById(id);
+  const selAd = $("ad");
+  selAd.innerHTML =
+    '<option value="">todos los aeródromos</option>' +
+    DATA.airports.map((a) => `<option value="${a.icao}">${a.icao}</option>`).join("");
+
+  const on = (el, ev, fn) => el.addEventListener(ev, fn);
+  on(selAd, "change", () => { state.ad = selAd.value; render(true); });
+  on($("dir"), "change", (e) => { state.dir = e.target.value; render(false); });
+  on($("flmin"), "input", (e) => { state.flmin = +e.target.value || 0; render(false); });
+  on($("flmax"), "input", (e) => { state.flmax = e.target.value === "" ? 660 : +e.target.value; render(false); });
+  on($("dest"), "input", (e) => { state.dest = e.target.value.trim().toUpperCase(); render(false); });
+  on($("q"), "input", (e) => { state.q = e.target.value.trim().toUpperCase(); render(false); });
+  on($("awy"), "change", (e) => { state.awy = e.target.checked; render(false); });
+  on($("dct"), "change", (e) => { state.dct = e.target.checked; render(false); });
+  on($("labels"), "change", (e) => { state.labels = e.target.checked; render(false); });
+
+  // ------------------------------------------------------------------ filtros
+  function constraintOk(c) {
+    if (state.dir === "NONE" && c.dir) return false;
+    if ((state.dir === "ODD" || state.dir === "EVEN") && c.dir !== state.dir) return false;
+    if (c.max != null && c.max < state.flmin) return false;
+    if (c.min != null && c.min > state.flmax) return false;
+    if (state.dest) {
+      if (!c.dests || !c.dests.length) return true; // sin filtro de destino publicado
+      if (!c.dests.some((d) => d.toUpperCase().startsWith(state.dest))) return false;
+    }
+    return true;
+  }
+
+  const bandFL = (min, max) => {
+    if (min == null && max == null) return "sin límite";
+    if (min != null && max != null) return `FL${min}–${max}`;
+    return min != null ? `≥ FL${min}` : `≤ FL${max}`;
+  };
+
+  function popup(ad, p, cs) {
+    const rows = cs
+      .map((c) => {
+        const cls = c.dir === "ODD" ? "odd" : c.dir === "EVEN" ? "even" : "none";
+        const dir = c.dir === "ODD" ? "impar" : c.dir === "EVEN" ? "par" : "—";
+        const dests = c.dests?.length ? `→ ${c.dests.join(", ")}` : "";
+        const nodests = c.nodests?.length ? `≠ ${c.nodests.join(", ")}` : "";
+        const route = c.route?.length ? `<span class="rt">${c.route.join(" ; ")}</span>` : "";
+        return `<tr>
+          <td><span class="pill ${cls}">${dir}</span></td>
+          <td>${bandFL(c.min, c.max)}</td>
+          <td class="ds">${dests} ${nodests}</td>
+          <td>${route}</td>
+        </tr>`;
+      })
+      .join("");
+    const note = cs.find((c) => c.note)?.note;
+    return `<div class="pop">
+      <h3>${p.point}</h3>
+      <div class="ad">${ad}${p.sids.length ? " · " + p.sids.length + " SID" : ""}</div>
+      <table>${rows}</table>
+      ${note ? `<div class="nt">${note}</div>` : ""}
+    </div>`;
+  }
+
+  function legPopup(p, o) {
+    const rows = o.segments
+      .map((s) => `<tr><td class="rt">${s.from} → ${s.to}</td><td>${bandFL(s.minFL, s.maxFL)}</td></tr>`)
+      .join("");
+    const kind = o.type === "dct"
+      ? '<span class="dct">directo</span>'
+      : `aerovía <b>${o.label}</b>`;
+    return `<div class="pop">
+      <h3>${o.type === "dct" ? o.to : o.label}</h3>
+      <div class="ad">${kind} · ${p.point} → ${o.to}</div>
+      <div class="segs"><table>${rows}</table></div>
+    </div>`;
+  }
+
+  function fixPopup(f) {
+    const rows = f.legs
+      .map(
+        (l) => `<tr><td class="rt">${l.from} → ${l.to}</td><td>${l.label}</td>` +
+          `<td class="ds">${l.ad}</td><td>${bandFL(l.min, l.max)}</td></tr>`
+      )
+      .join("");
+    return `<div class="pop"><h3>${f.point}</h3>
+      <div class="ad">fijo de ${f.legs.length} tramo(s)</div>
+      <div class="segs"><table>${rows}</table></div></div>`;
+  }
+
+  // ------------------------------------------------------------------ dibujo
+  let lastAd = "__init__";
+
+  const triIcon = (color, size, filled) =>
+    L.divIcon({
+      className: "fix",
+      html: `<svg width="${size}" height="${size}" viewBox="0 0 12 12">
+        <path d="M6 1.2 L11 10.8 L1 10.8 Z" fill="${filled ? color : "#04120e"}" stroke="${color}"
+          stroke-width="1.8" stroke-linejoin="round" />
+      </svg>`,
+      iconSize: [size, size],
+      iconAnchor: [size / 2, size * 0.82],
+    });
+
+  function render(refit) {
+    layer.clearLayers();
+    labelLayer.clearLayers();
+    let shownPoints = 0;
+    let shownConstraints = 0;
+    let segments = 0;
+    let noPosition = 0;
+    const exitPoints = new Set();
+    const fixes = new Map(); // fijo -> { point, lat, lon, legs }
+    const drawn = new Set();
+    const awyLabels = new Map(); // centro -> { labels, count } para apilar etiquetas
+
+    const addFix = (name, lat, lon) => {
+      if (!fixes.has(name)) fixes.set(name, { point: name, lat, lon, legs: [] });
+    };
+    const addLeg = (name, leg) => {
+      const f = fixes.get(name);
+      if (!f) return;
+      const key = `${leg.label}|${leg.from}|${leg.to}`;
+      if (!f.legs.some((l) => `${l.label}|${l.from}|${l.to}` === key)) f.legs.push(leg);
+    };
+
+    for (const ad of DATA.airports) {
+      if (state.ad && ad.icao !== state.ad) continue;
+      for (const p of ad.points) {
+        if (state.q && !p.point.includes(state.q)) continue;
+        const cs = p.constraints.filter(constraintOk);
+        if (!cs.length) continue;
+        if (p.lat == null) { noPosition++; continue; }
+
+        shownPoints++;
+        shownConstraints += cs.length;
+        const dir = cs.some((c) => c.dir === "ODD") && !cs.some((c) => c.dir === "EVEN") ? "ODD"
+                  : cs.some((c) => c.dir === "EVEN") && !cs.some((c) => c.dir === "ODD") ? "EVEN"
+                  : cs.some((c) => c.dir) ? "ODD" : "NONE";
+
+        L.marker([p.lat, p.lon], { icon: triIcon(COLORS[dir], 15, true), pane: "fixes" })
+          .bindPopup(popup(ad.icao, p, cs), { maxWidth: 380 })
+          .bindTooltip(p.point, { permanent: state.labels, direction: "right", offset: [9, -4], className: "fix-label" })
+          .addTo(layer);
+        exitPoints.add(p.point);
+
+        // continuaciones: aerovias y directos que salen del punto
+        const wanted = new Set();
+        for (const c of cs) for (const alt of c.route ?? []) wanted.add(alt.trim());
+        for (const o of p.outgoing) {
+          if (!wanted.has(o.label)) continue;
+          if (o.type === "awy" && !state.awy) continue;
+          if (o.type === "dct" && !state.dct) continue;
+          if (!o.path || o.path.length < 2) continue;
+
+          const key = `${o.type}|${o.label}|${o.path.map((q) => q.join(",")).join(";")}`;
+          if (drawn.has(key)) continue;
+          drawn.add(key);
+          segments += o.segments.length;
+
+          const style = o.type === "awy"
+            ? { pane: "airways", color: AIRCRAFT, weight: 1.6, opacity: 0.62 }
+            : { pane: "airways", color: "#ffd400", weight: 2.8, opacity: 0.95, dashArray: "7 5" };
+          if (o.type === "dct") {
+            L.polyline(o.path, { ...style, weight: 7, opacity: 0.16, dashArray: null }).addTo(layer);
+          }
+          L.polyline(o.path, style).bindPopup(legPopup(p, o), { maxWidth: 380 }).addTo(layer);
+
+          // etiqueta en el centro de la aerovia: nombre y banda de FL del
+          // tramo. Los directos se dejan sin etiqueta. Si dos aerovias
+          // comparten el mismo tramo, sus etiquetas se apilan; una etiqueta
+          // repetida (mismo nombre y centro) no se duplica.
+          if (o.type === "awy") {
+            const seg = o.segments?.[0];
+            const mid = o.path.reduce(
+              (acc, q) => [acc[0] + q[0] / o.path.length, acc[1] + q[1] / o.path.length],
+              [0, 0]
+            );
+            const center = `${mid[0].toFixed(3)},${mid[1].toFixed(3)}`;
+            const slot = awyLabels.get(center) ?? { labels: new Set(), count: 0 };
+            if (!slot.labels.has(o.label)) {
+              slot.labels.add(o.label);
+              L.tooltip({
+                permanent: true,
+                direction: "center",
+                className: "awy-label",
+                interactive: false,
+                opacity: 1,
+                offset: [0, -11 * slot.count],
+              })
+                .setLatLng(mid)
+                .setContent(
+                  `<b>${o.label}</b><span>${bandFL(seg?.minFL ?? null, seg?.maxFL ?? null)}</span>`
+                )
+                .addTo(labelLayer);
+              slot.count++;
+              awyLabels.set(center, slot);
+            }
+          }
+
+          for (let i = 0; i < o.fixes.length; i++) addFix(o.fixes[i], o.path[i][0], o.path[i][1]);
+          for (const s of o.segments) {
+            const leg = { label: o.label, type: o.type, from: s.from, to: s.to, min: s.minFL, max: s.maxFL, ad: ad.icao };
+            if (s.from !== p.point) addLeg(s.from, leg);
+            if (s.to !== p.point) addLeg(s.to, leg);
+          }
+        }
+      }
+    }
+
+    // fijos: triangulo hueco, con los tramos que pasan por el
+    let hollow = 0;
+    for (const f of fixes.values()) {
+      if (exitPoints.has(f.point)) continue;
+      hollow++;
+      L.marker([f.lat, f.lon], { icon: triIcon(AIRCRAFT, 10, false), pane: "fixes" })
+        .bindPopup(fixPopup(f), { maxWidth: 400 })
+        .bindTooltip(f.point, { permanent: state.labels, direction: "right", offset: [7, -3], className: "fix-label" })
+        .addTo(layer);
+    }
+
+    $("counts").innerHTML =
+      `<b>${shownPoints}</b> puntos · <b>${hollow}</b> fijos · ` +
+      `<b>${shownConstraints}</b> restricciones · <b>${segments}</b> tramos`;
+    $("sub").textContent = `${DATA.airports.length} aeródromos · datos ${DATA.generated}`;
+    const missingTargets = DATA.missing?.targets?.length ?? 0;
+    const missingAirways = DATA.missing?.airways?.length ?? 0;
+    $("note").innerHTML =
+      (noPosition ? `<p><b>${noPosition}</b> punto(s) sin posición en el AIP, no dibujados.</p>` : "") +
+      (missingTargets
+        ? `<details><summary><b>${missingTargets}</b> fijo(s) sin posición en el AIP</summary>` +
+          `<code>${DATA.missing.targets.join(", ")}</code></details>`
+        : "") +
+      (missingAirways
+        ? `<details><summary><b>${missingAirways}</b> aerovía(s) sin tramo en el En-route del AIP</summary>` +
+          `<code>${DATA.missing.airways.join(", ")}</code></details>`
+        : "") +
+      `<p>Triángulo relleno: punto de salida (paridad <span style="color:#38bdf8">impar</span> / ` +
+      `<span style="color:#fb923c">par</span> / <span style="color:#94a3b8">ninguna</span>). ` +
+      `Triángulo hueco: fijo de la aerovía. ` +
+      `<span style="color:#2dd4bf">Línea verde-azul</span>: aerovía; ` +
+      `<span style="color:#ffd400">discontinua amarilla</span>: directo. ` +
+      `Cada aerovía se dibuja solo desde el último punto de la SID hasta el siguiente punto, en el sentido que se aleja del aeródromo (un único tramo por aerovía y punto; los tramos anteriores y el sentido contrario no se muestran), con su nombre y banda de FL en el centro. ` +
+      `Las etiquetas de aerovía aparecen a partir de zoom ${LABEL_ZOOM}. ` +
+      `Clic en un punto para ver sus restricciones. Base vectorial: <code>${BASE ? BASE.source : "sin base"}</code>; ` +
+      `posiciones: <code>${DATA.source}</code>.</p>`;
+
+    if (refit || lastAd === "__init__") {
+      const pts = [];
+      for (const ad of DATA.airports) {
+        if (state.ad && ad.icao !== state.ad) continue;
+        for (const p of ad.points) if (p.lat != null) pts.push([p.lat, p.lon]);
+      }
+      if (pts.length) map.fitBounds(pts, { padding: [30, 30] });
+      lastAd = state.ad;
+    }
+    updateLabels();
+  }
+
+  const legend = L.control({ position: "bottomleft" });
+  legend.onAdd = () => {
+    const div = L.DomUtil.create("div", "legend");
+    div.innerHTML =
+      `<i style="background:#38bdf8"></i>salida FL impar<br>` +
+      `<i style="background:#fb923c"></i>salida FL par<br>` +
+      `<i style="background:#94a3b8"></i>salida sin paridad<br>` +
+      `<svg width="11" height="11" viewBox="0 0 12 12" style="vertical-align:-1px;margin-right:6px">` +
+        `<path d="M6 1.2 L11 10.8 L1 10.8 Z" fill="#04120e" stroke="${AIRCRAFT}" stroke-width="1.8" stroke-linejoin="round" />` +
+      `</svg>fijo de aerovía<br>` +
+      `<span class="solid"></span>aerovía<br><span class="dash"></span>directo`;
+    return div;
+  };
+  legend.addTo(map);
+
+  render(true);
+</script>
+</body>
+</html>

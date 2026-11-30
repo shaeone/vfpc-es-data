@@ -29,6 +29,7 @@ aeródromos españoles. No hay que tocar una línea de C++.
 | `tools/` | Conversor TXT→JSON, validador, publicador y el menú `vfpc-es.bat` |
 | `worker/` | Worker desplegado: convierte `airport?icao=AAA+BBB` en `airports/AAA.json` + `airports/BBB.json` |
 | `server/` | Servidor HTTP local de pruebas (PowerShell) |
+| `map/` | Visor de mapa de las restricciones, un HTML que se abre sin servidor |
 | `editor/sublime/` | Sintaxis, completados y esquema de Sublime Text para editar `source/*.txt` |
 
 ## Cobertura
@@ -63,8 +64,14 @@ get-airac/                AIP de ENAIRE y RAD (ver get-airac/README.md)
 tools/
   build-airports.mjs      source/*.txt -> airports/*.json
   validate-airports.mjs   valida los JSON contra el esquema del plugin
+  build-map.mjs           airports/*.json + AIXM -> map/vfpc-es-map.html
+  build-basemap.mjs       costa y fronteras de Natural Earth -> tools/basemap.json
+  map-template.html       plantilla del visor (el generador le inyecta los datos)
+  basemap.json            base vectorial recortada que se incrusta en el HTML
   publish.ps1             regenera, valida y publica (commit + push)
   vfpc-es.bat             menú para todo lo anterior
+map/
+  vfpc-es-map.html        visor ya generado: doble clic y listo
 editor/sublime/           sintaxis, completados y esquema de Sublime Text
 server/                   servidor local de pruebas (opcional)
 worker/                   worker desplegado
@@ -74,6 +81,50 @@ vfpc_config.json          el que se copia junto al DLL
 El plugin pide `{base_url}airport?icao=XXXX` y `{base_url}version`, rutas que no
 existen como ficheros. El worker de `worker/` las traduce: lee
 `airports/<ICAO>.json` y `version.json` y devuelve el aeródromo como array.
+
+## Visor de mapa
+
+`map/vfpc-es-map.html` es un visor de solo lectura: se abre con doble clic (no
+necesita servidor ni build) y dibuja los puntos de salida SID de los 46
+aeródromos con las aerovías y los directos que salen de cada uno. Los JSON del
+plugin no llevan coordenadas, así que el generador las toma del *data set*
+En-route del AIP en AIXM. La base es vectorial (costa y fronteras de Natural
+Earth), con fondo oscuro tipo radar y sin carreteras ni imágenes de satélite.
+
+- Triángulo **relleno** = punto de salida: **azul** FL impar, **naranja** FL par,
+**gris** sin paridad.
+- Triángulo **hueco** = fijo de la aerovía, con un popup que lista los tramos que
+pasan por él.
+- Línea **verde-azul**: aerovía de continuación; discontinua **amarilla**:
+directo permitido.
+- Clic en cualquier punto o en una línea: restricciones del punto de salida o
+tramos y niveles de la aerovía/directo.
+- Cada aerovía se dibuja **solo desde el último punto de la SID hasta el
+siguiente punto**, en el sentido que se aleja del aeródromo: un único tramo por
+aerovía y punto de salida; no se dibujan los tramos anteriores ni el sentido
+contrario. `L2` en `ESPOR` va a `NEPAL`, no a `ADX`.
+- En el centro de cada tramo de aerovía hay una etiqueta compacta con recuadro,
+el nombre de la aerovía y su banda de FL (`min`–`max` del tramo del AIP). Solo
+aparecen a partir de **zoom 8**. Los directos no llevan etiqueta.
+- Si el siguiente punto de la aerovía está fuera del espacio aéreo español, se
+añade igualmente. El AIP cita `LAY` (Laayoune) y `DKH` (Dakhla) en sus tramos
+sin bloque de punto; el generador recupera su posición del `posList` del
+`RouteSegment` y los dibuja como fijos exteriores.
+- Lo que no se puede dibujar se avisa en el panel: puntos sin posición, fijos
+sin posición y aerovías que no están en el En-route de España.
+- Filtros: aeródromo, paridad, rango de FL, prefijo de destino y punto.
+
+En GitHub Pages el visor está en `/map/`: `map/index.html` redirige a
+`map/vfpc-es-map.html`.
+
+Se regenera (hace falta el AIXM en `get-airac/cache/`, o conexión para
+descargarlo). La base vectorial ya está en `tools/basemap.json`; solo se
+regenera con `bun tools/build-basemap.mjs` si se quiere cambiar el recorte o el
+detalle:
+
+```
+bun tools/build-map.mjs [--offline]
+```
 
 ## Generar los datos
 
