@@ -1,0 +1,14 @@
+# LEAM - importado de Sid.json (grupo 2, 20 aeropuertos) (esquema antiguo)
+# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
+# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
+AGIDO  dir=even  min=105  max=660  route="M192;DCT ROLAS"
+
+DOSEK  dir=even  min=95  max=660  route="N860;DCT RESTU"
+
+ESILA  dir=even  min=135  max=660  route="N865;DCT UNTOS"
+
+KUNEN  min=105  max=660  route="L112;DCT NESDA"
+
+RISPO  dir=even  min=95  max=660  route="M143;DCT TOSGA"
+
+VADAT  dir=odd  min=95  max=660  route="N860"

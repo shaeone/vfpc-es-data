@@ -1,0 +1,16 @@
+# GCHI - importado de Sid.json (grupo 3, 7 aeropuertos) (esquema antiguo)
+# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
+# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
+ARACO  dir=even  min=60  dests=GCLA
+
+KOPUD  dir=odd  min=60  dests=GCFV
+
+LARYS  dir=odd  min=60  dests=GCRR
+
+YELBE  dir=odd  min=90  dests=GCLP,GCTS
+
+LPC  dir=odd  min=60
+
+TFN  dir=odd  min=100  dests=GCXO
+
+TFS  dir=odd  min=60  dests=GCGM

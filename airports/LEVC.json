@@ -1,0 +1,457 @@
+{
+  "icao": "LEVC",
+  "sids": [
+    {
+      "point": "ALT",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 100,
+          "max": 235,
+          "dests": [
+            "LELC",
+            "LEMI",
+            "LEAL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "ALT N851"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "ALT L150"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 285,
+          "route": [
+            "ALT L112"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 285,
+          "route": [
+            "ALT Y810"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ASTRO",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 145,
+          "max": 660,
+          "route": [
+            "ASTRO L150"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 145,
+          "max": 660,
+          "route": [
+            "ASTRO M985"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "CENTA",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 305,
+          "dests": [
+            "LECU",
+            "LEGT",
+            "LEMD",
+            "LETO",
+            "LEVS"
+          ],
+          "route": [
+            "CENTA N733"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 345,
+          "dests": [
+            "LEBB",
+            "LEBG",
+            "LEPP",
+            "LERJ",
+            "LESO",
+            "LEVT",
+            "LEXJ"
+          ],
+          "route": [
+            "CENTA N733"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "CENTA N733"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "MANDY",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "MANDY M176"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "NARGO",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "NARGO N860"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ODSEN",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 165,
+          "dests": [
+            "LEIB"
+          ],
+          "route": [
+            "ODSEN Z224"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "ODSEN Z224"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ORVUS",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 245,
+          "dests": [
+            "LEPA",
+            "LEMH"
+          ],
+          "route": [
+            "ORVUS M871"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "ORVUS M871"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "SOPET",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 285,
+          "dests": [
+            "LEBL",
+            "LEDA",
+            "LERS",
+            "LEGE",
+            "LELL"
+          ],
+          "route": [
+            "SOPET N608"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 345,
+          "dests": [
+            "LEBB",
+            "LEBG",
+            "LEPP",
+            "LERJ",
+            "LESO",
+            "LEVT",
+            "LEXJ"
+          ],
+          "route": [
+            "SOPET N608"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 145,
+          "max": 285,
+          "dests": [
+            "LEBL",
+            "LEDA",
+            "LERS",
+            "LEGE",
+            "LELL"
+          ],
+          "route": [
+            "SOPET M445",
+            "SOPET M985"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 305,
+          "dests": [
+            "LFMP"
+          ],
+          "route": [
+            "SOPET M985"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 365,
+          "dests": [
+            "LS",
+            "LFSB",
+            "EDNY"
+          ],
+          "route": [
+            "SOPET M985"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "SOPET N608"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 145,
+          "max": 660,
+          "route": [
+            "SOPET M445"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "SOPET M985"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "TATOS",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 145,
+          "max": 660,
+          "route": [
+            "TATOS N860"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "icao": "LEVX",
+  "sids": [
+    {
+      "point": "NEXEP",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "RIVEM",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "KORAV",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "MEGAT",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ROXER",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "LOMDA",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "BEDAL",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "NARBO",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "DEMOS",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

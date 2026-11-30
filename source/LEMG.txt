@@ -1,0 +1,27 @@
+# LEMG - importado de Sid.json (grupo 2, 20 aeropuertos) (esquema antiguo)
+# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
+# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
+BLN  dir=even  min=95  max=325  dests=LEMD,LECU,LEGT,LEMD,LETO,LEVS  route="N865;N869;L27;N747"
+BLN  dir=even  min=95  route="N865;N869;L27;N747"
+
+VIBAS  dir=even  min=85  route="M985"
+VIBAS  dir=even  min=145  route="T249"
+VIBAS  dir=odd  min=135  route="N865"
+
+EPATA  dir=odd  min=95  max=145  route="Z901"
+EPATA  dir=odd  min=95  max=145  route="DCT PEKOP"
+
+RIXUR  dir=even  min=145  route="N851"
+RIXUR  dir=even  min=135  route="M445"
+
+UMUKA  dir=odd  min=95  route="M744"
+
+INKAL  dir=odd  min=95  route="L195"
+
+PIMOS  dir=odd  min=85  route="M985;N869"
+
+JRZ  dests=LEJR
+
+SVL  dir=even  min=145  route="Z180;UM744"
+SVL  dir=even  min=95  route="M744"
+SVL  dir=odd  min=95  route="N747;N857;N10"

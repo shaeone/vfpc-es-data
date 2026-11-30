@@ -1,0 +1,26 @@
+# GCRR - importado de Sid.json (grupo 3, 7 aeropuertos) (esquema antiguo)
+# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
+# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
+BAMKU  dir=odd
+
+DESUM  dir=even  min=195  max=460  route="DESUM DCT AKUDA"
+
+KEMEV  dir=odd
+
+KORAL  dir=even  min=65  max=195  route="KORAL G5"
+KORAL  dir=even  min=195  max=460  route="KORAL UG5;KORAL UN871"
+KORAL  dir=even  min=95  max=460  dests=GMAD  route="KORAL DCT AMLOK"
+KORAL  dir=odd  min=95  max=460  dests=GMAG  route="KORAL DCT GLM"
+
+LARYS  dir=even  min=90  dests=GCXO,GCLA,GCHI,GCGM
+
+LORPO  dir=even  min=90  dests=GCLB,GCLP,GCTS
+
+SAMAR  dir=even  min=195  max=305  route="SAMAR DCT LIMAL"
+SAMAR  dir=even  min=195  max=460  route="SAMAR DCT BEXAL;SAMAR DCT NEVTU"
+
+SOTAD  dir=odd  min=50
+
+TENDA  min=50  dests=GCFV  route="TENDA"
+
+VASTO  dir=even  min=195  max=460  route="VASTO UN858;VASTO DCT BAROK;VASTO DCT NIDEB"

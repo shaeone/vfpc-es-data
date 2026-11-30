@@ -1,0 +1,95 @@
+{
+  "icao": "LECH",
+  "sids": [
+    {
+      "point": "MATEX",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 305,
+          "route": [
+            "MATEX N608",
+            "MATEX DCT DORMI"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "MATEX M182",
+            "MATEX DCT AMPOL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 145,
+          "max": 660,
+          "route": [
+            "MATEX Z475",
+            "MATEX DCT OSLAP"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "NAVAR",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "NAVAR T412",
+            "NAVAR DCT LOTOS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "TATOS",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 145,
+          "max": 660,
+          "route": [
+            "TATOS N860",
+            "TATOS DCT PLANA"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

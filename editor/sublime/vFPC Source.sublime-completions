@@ -1,0 +1,15 @@
+{
+	"scope": "source.vfpc",
+	"completions": [
+		{ "trigger": "linea", "contents": "${1:PUNTO}  dir=${2:odd}  min=${3:95}  dests=\"${4:LE}\"  note=-" },
+		{ "trigger": "dir=odd", "contents": "dir=odd " },
+		{ "trigger": "dir=even", "contents": "dir=even " },
+		{ "trigger": "min=", "contents": "min=${1:95} " },
+		{ "trigger": "max=", "contents": "max=${1:245} " },
+		{ "trigger": "dests=", "contents": "dests=\"${1:LE GC EG}\" " },
+		{ "trigger": "nodests=", "contents": "nodests=\"${1:LF LP}\" " },
+		{ "trigger": "route=", "contents": "route=\"${1:NANDO2U SIE2U;SIE3B}\" " },
+		{ "trigger": "note=-", "contents": "note=- " },
+		{ "trigger": "note=", "contents": "note=\"${1:Texto del aviso}\" " }
+	]
+}

@@ -1,0 +1,28 @@
+# LEBB - importado de Sid.json (grupo 2, 20 aeropuertos) (esquema antiguo)
+# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
+# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
+DOSUL  dir=even  min=95  route="N75"
+
+MAPAX  dir=even  min=95  route="N867"
+
+BISKA  dir=even  min=95  route="P87"
+
+SSN  dir=even  min=195  route="L176"
+SSN  dir=even  min=65  route="P181"
+SSN  dir=odd  min=65  route="N10"
+
+PPN  dir=even  min=65  max=305  dests=LEBL,LEDA,LEGE,LERS,LELL  route="M601"
+PPN  dir=even  min=145  max=335  dests=LEAL,LELC,LEVC,LEMI  route="M601;M176"
+PPN  dir=even  min=145  max=345  dests=LEIB,LEMH,LEPA,LESB,LESJ,LESL  route="M601"
+PPN  dir=odd  min=145  max=335  dests=LEAM,LEGR,LEMG,GEML,LEJR,LEMO,LERT,LEZL,LECU,LEGT,LEMD,LETO,LEVS  route="N10;N857;N976"
+PPN  dir=even  min=145  route="M601;M176;M299"
+PPN  dir=odd  min=145  route="N10;N857;N976"
+PPN  dir=even  min=195  route="T424"
+PPN  dir=even  min=75  route="M299"
+PPN  dir=odd  min=65  route="N10"
+
+AMTOS  dir=odd  min=95  max=335  dests=LEAM,LEGR,LEMG,GEML,LEJR,LEMO,LERT,LEZL,LECU,LEGT,LEMD,LETO,LEVS  route="L14"
+AMTOS  dir=odd  min=95  route="L14"
+
+CALCE  dir=odd  min=75  max=335  dests=LECU,LEGT,LEMD,LETO,LEVS,LECO,LEST,LEVX,LEAS  route="M190"
+CALCE  dir=odd  min=75  route="M190"

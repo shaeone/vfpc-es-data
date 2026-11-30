@@ -1,0 +1,39 @@
+# GCXO - importado de Sid.json (grupo 3, 7 aeropuertos) (esquema antiguo)
+# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
+# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
+ARACO  dir=even  min=70  dests=GCLA
+
+BIMBO  dir=even  min=95  max=195  route="BIMBO B18;BIMBO Q142"
+BIMBO  dir=even  min=95  max=660  route="BIMBO DCT"
+BIMBO  dir=even  min=195  max=245  route="BIMBO UN981;BIMBO UN745;BIMBO UZ9;BIMBO UN729"
+BIMBO  dir=even  min=195  route="BIMBO Q206;BIMBO UQ142"
+
+GDV  dir=odd  min=60  dests=GCFV
+GDV  dir=odd  min=105  max=660  route="GDV N873"
+GDV  dir=odd  min=95  max=660  route="GDV Q279"
+GDV  dir=odd  min=145  max=660  route="GDV N729"
+
+LPC  dir=odd  min=70  dests=GCLB,GCLP
+
+HIE  dir=even  min=195  max=305  route="HIE DCT ORVEK"
+HIE  dir=even  min=195  max=660  route="HIE Y611 ROSTA"
+HIE  dir=even  min=70  dests=GCHI
+
+KONBA  dir=even  min=195  max=460  route="KONBA UN866"
+
+KORAL  dir=even  min=65  max=195  route="KORAL G5"
+KORAL  dir=even  min=195  max=460  route="KORAL UG5;KORAL UN871"
+KORAL  dir=even  min=95  max=460  dests=GMAD  route="KORAL DCT AMLOK"
+KORAL  dir=odd  min=95  max=460  dests=GMAG  route="KORAL DCT GLM"
+
+LARYS  dir=odd  min=130  dests=GCRR
+
+SAMAR  dir=even  min=195  max=305  route="SAMAR DCT LIMAL"
+SAMAR  dir=even  min=195  max=460  route="SAMAR DCT BEXAL;SAMAR DCT NEVTU"
+
+SARAY  dir=even  min=130
+
+YEQAY  min=110  dests=GCTS,GCGM
+
+VASTO  dir=even  min=195  max=460  route="VASTO DCT NIDEB;VASTO DCT BAROK"
+VASTO  dir=even  min=195  max=460  route="VASTO UN858"

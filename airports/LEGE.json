@@ -1,0 +1,224 @@
+{
+  "icao": "LEGE",
+  "sids": [
+    {
+      "point": "BGR",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 660,
+          "dests": [
+            "LF",
+            "EB",
+            "EG",
+            "EH",
+            "ED",
+            "EF",
+            "EK",
+            "EN"
+          ],
+          "route": [
+            "BGR N855 KANIG"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 305,
+          "dests": [
+            "LEPA",
+            "LEIB",
+            "LESB",
+            "LESJ"
+          ],
+          "route": [
+            "BGR N855"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 245,
+          "dests": [
+            "LEMH",
+            "LESL"
+          ],
+          "route": [
+            "BGR L16"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "BGR L16"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "BGR N855"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "GEANT",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "route": [
+            "GEANT DCT"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "MAMUK",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 195,
+          "dests": [
+            "LELL",
+            "LEBL",
+            "LEDA",
+            "LESU"
+          ],
+          "route": [
+            "MAMUK L110"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 295,
+          "dests": [
+            "LEBB",
+            "LEBG",
+            "LEPP",
+            "LERJ",
+            "LESO",
+            "LEVT",
+            "LEXJ"
+          ],
+          "route": [
+            "MAMUK L110"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 305,
+          "dests": [
+            "LEAS",
+            "LEVD",
+            "LELN",
+            "LPPR",
+            "LECO",
+            "LEST",
+            "LEVX"
+          ],
+          "route": [
+            "MAMUK L110"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "MAMUK L110"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "VIBOK",
+      "constraints": [
+        {
+          "min": 95,
+          "max": 195,
+          "dests": [
+            "LERS"
+          ],
+          "route": [
+            "VIBOK"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

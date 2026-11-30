@@ -1,0 +1,124 @@
+# ============================================================================
+#  ARCHIVO MADRE - Fuente de datos vFPC España en texto plano (.txt)
+#  Todas las opciones y todos los requisitos, en un solo sitio.
+#
+#  Este fichero NO se convierte en JSON: el generador ignora los nombres que
+#  empiezan por "_". Sirve para copiar líneas a spain/data/source/<ICAO>.txt.
+# ============================================================================
+
+# ---------------------------------------------------------------------------
+# 1. ANATOMÍA DE UNA LÍNEA
+# ---------------------------------------------------------------------------
+#
+#   XIZCA   XIZCA1S            dir=odd min=240 max=340 dests=LE,GC,EG note=-
+#   └─┬──┘  └──┬───┘           └────────────────┬───────────────────────┘
+#    punto    SIDs (solo        opciones: da igual el orden
+#             documentación)
+#
+#   PUNTO  [SID1 SID2 ...]  clave=valor clave=valor ...
+#
+#   - El PUNTO es lo único que el plugin compara. Debe ser el punto de salida
+#     que EuroScope ve al final de la SID (no el nombre completo de la SID).
+#   - Los SIDs son texto informativo: el plugin no los lee. Sirven para que tú
+#     sepas a qué salidas afecta la línea.
+#   - Una línea = una restricción. Si repites el mismo PUNTO en varias líneas,
+#     son ALTERNATIVAS: se evalúan en orden y decide la primera que encaje.
+#   - "#" empieza un comentario (toda la línea o desde ahí hasta el final).
+#   - Lo que lleve espacios (note, route, dests con espacios) va entre
+#     comillas dobles. Dentro de comillas, "" es una comilla.
+#
+# ---------------------------------------------------------------------------
+# 2. LAS 7 OPCIONES (todas)
+# ---------------------------------------------------------------------------
+#
+# dir=odd | dir=even
+#     Paridad del nivel: odd = impar (FL250, FL270...), even = par.
+#     Si no se pone, no se filtra por paridad.
+#
+# min=NNN   max=NNN
+#     Nivel mínimo y máximo en CENTENAS DE PIE: 240 = FL240, 340 = FL340.
+#     Entero de 0 a 660. min no puede ser mayor que max.
+#     Si se omiten, no hay límite por ese lado.
+#     MAL: min=FL240        BIEN: min=240
+#
+# dests=LE,GC,EG
+#     Prefijos de destino PERMITIDOS. "LE" vale para LEMD, LEBL, LEAL...
+#     Separa con comas o espacios; con espacios, entre comillas:
+#     dests="LE GC EG". Si se omite, no se filtra por destino.
+#
+# nodests=LF,LP
+#     Prefijos de destino EXCLUIDOS. Se puede combinar con dests.
+#
+# route="NANDO2U SIE2U;SIE3B"
+#     Rutas de continuación válidas. ";" separa alternativas; dentro de cada
+#     alternativa, los puntos van en orden y separados por espacios.
+#     Hace falta comillas porque lleva espacios.
+#
+# note=- | note="texto" | (sin note)
+#     Es el interruptor del aviso WRN. Ver el apartado 3.
+#
+#   El .txt no expone points/nopoints/restrictions: son campos avanzados que
+#   solo existen si editas el JSON a mano.
+#
+# ---------------------------------------------------------------------------
+# 3. QUÉ SON WRN Y NOTE (la parte que no te quedó clara)
+# ---------------------------------------------------------------------------
+#
+# El plugin enseña WRN cuando la restricción lleva un aviso (alerts con
+# warn=true). NOTE es el texto de ese aviso Y el interruptor que lo enciende
+# o lo apaga:
+#
+#   SIN note (o note=)   -> WRN genérico:
+#                           "restricciones ... pendientes de configurar"
+#   note="tu texto"      -> WRN con tu texto:
+#                           la regla está puesta, pero sigue avisando
+#   note=-               -> SIN aviso: la regla está completa y el vuelo
+#                           puede llegar a OK!
+#
+# Resumen: mientras haya note (o no pongas note=-), saldrá WRN aunque el
+# nivel y el destino coincidan. No es un campo decorativo. Pon note=- solo
+# cuando la línea esté terminada y comprobada contra el AIP/documentación.
+# WRN no significa "error": significa "el plugin avisa de que esto no está
+# confirmado". OK! significa que la restricción se cumple y está marcada como
+# completa.
+#
+# ---------------------------------------------------------------------------
+# 4. REQUISITOS (lo que necesita cada fichero)
+# ---------------------------------------------------------------------------
+#
+#   [ ] Nombre: <ICAO>.txt, exactamente 4 letras (LEBB.txt, LEVT.txt...).
+#   [ ] Ubicación: spain/data/source/.
+#   [ ] Un solo fichero por aeródromo: o .csv o .txt, nunca los dos.
+#   [ ] Al menos un punto; cada línea empieza por el punto en MAYÚSCULAS
+#       (2-12 letras/números).
+#   [ ] El punto existe y es el punto de salida real de la SID (AIP).
+#   [ ] Niveles en centenas de pie, enteros, 0-660, min <= max.
+#   [ ] dir solo odd o even.
+#   [ ] dests/nodests son prefijos (normalmente 2 letras: LE, GC, EG).
+#   [ ] Opciones desconocidas = error con fichero:línea (no se ignora).
+#   [ ] Codificación UTF-8; BOM y saltos CRLF están soportados.
+#   [ ] Tras editar: generar, validar y reconectar EuroScope.
+#
+# ---------------------------------------------------------------------------
+# 5. EJEMPLO COMPLETO (inventado: no uses estos datos tal cual)
+# ---------------------------------------------------------------------------
+#
+# Un punto con todas las opciones y aviso propio:
+# EJEMP  EJEMP1A EJEMP2B  dir=even min=240 max=340 dests="LE GC EG" nodests=LF route="NANDO2U SIE2U;SIE3B" note="Ejemplo: aviso personalizado"
+#
+# El mismo punto, alternativa para otra salida y ya completo (sin WRN):
+# EJEMP  EJEMP3C  dir=odd min=260 max=340 dests=LE note=-
+#
+# Un punto sin restricciones, solo documentado (saldrá WRN genérico):
+# OTRO   OTRO2D
+#
+# ---------------------------------------------------------------------------
+# 6. FLUJO DE TRABAJO
+# ---------------------------------------------------------------------------
+#
+#   1. Copia este fichero a spain/data/source/LEXX.txt y rellena tus líneas.
+#   2. bun spain/tools/csv-to-airports.mjs
+#   3. bun spain/tools/validate-data.mjs
+#   4. Reconecta o reinicia EuroScope (el plugin cachea los datos).
+#
+# ============================================================================

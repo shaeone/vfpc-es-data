@@ -1,0 +1,42 @@
+# LEPA - importado de Sid.json (grupo 1, 13 aeropuertos) (esquema antiguo)
+# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
+# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
+BAVER  dir=odd  min=145  max=245  dests=LEAL,LELC,LEVC,LEMI  route="BAVER M603;BAVER DCT GERVU"
+BAVER  dir=odd  min=145  max=660  route="BAVER M603;BAVER DCT GERVU"
+
+CDP  dir=even  min=40  max=145  dests=LEMH
+
+DRAGO  dir=even  min=95  max=185  dests=LERS,LESU  route="DRAGO N863;DRAGO DCT PAPOS"
+DRAGO  dir=even  min=95  max=245  dests=LEZG,LEDA  route="DRAGO N863;DRAGO DCT PAPOS"
+DRAGO  dir=even  min=95  max=335  dests=LEBB,LEBG,LEPP,LERJ,LESO,LEVT,LEXJ  route="DRAGO N863;DRAGO DCT PAPOS"
+DRAGO  dir=even  min=95  max=345  dests=LFBD,LFBA,LFBP,LFBT,LFBF,LFBO,LFBR,LFCI,LFCK,LFCL,LFCQ,LFCX,LFDB,LFDG,LFDJ,LFIR,LFIT,LFMG,LFMK,LFMW  route="DRAGO N863;DRAGO DCT PAPOS"
+DRAGO  dir=even  min=95  max=660  route="DRAGO N863;DRAGO DCT PAPOS"
+
+EPAMA  dir=odd  min=95  max=245  dests=LEAL,LELC,LEVC,LEMI  route="EPAMA N733;EPAMA DCT IXUPA;EPAMA DCT GODOX;EPAMA DCT MARTA"
+EPAMA  dir=odd  min=95  max=315  dests=LECU,LEGT,LEMD,LETO,LEVS  route="EPAMA N733;EPAMA DCT IXUPA;EPAMA DCT GODOX;EPAMA DCT MARTA"
+EPAMA  dir=odd  min=95  max=660  route="EPAMA N733;EPAMA DCT IXUPA;EPAMA DCT GODOX;EPAMA DCT MARTA"
+
+ESPOR  dir=even  min=95  max=185  dests=LEBL,LEGE,LELL  route="ESPOR L2;ESPOR DCT NEPAL"
+
+GALAT  dir=even  min=150  max=185  dests=LESU  route="GALAT N861;GALAT DCT RODRA"
+GALAT  dir=even  min=145  max=660  route="GALAT N861;GALAT DCT RODRA"
+
+ISTER  dir=even  min=195  max=500  route="ISTER UN851;ISTER DCT LUNOR"
+
+MEBUT  dir=odd  min=95  max=660  route="MEBUT L129;MEBUT DCT NINES"
+MEBUT  dir=odd  min=95  max=660  route="MEBUT DCT NINES"
+
+MEROS  dir=even  min=95  max=660  route="MEROS N853;MEROS DCT VERSO;MEROS DCT LAPIT"
+MEROS  dir=even  min=95  max=345  dests=LFBD,LFBA,LFBP,LFBT,LFCN,LFDH,LFBF,LFBO,LFBR,LFCI,LFCK,LFCL,LFCQ,LFCX,LFDB,LFDG,LFDJ,LFIR,LFIT,LFMG,LFMK,LFMW  route="MEROS N853;MEROS DCT VERSO;MEROS DCT LAPIT"
+
+MORSS  dir=even  min=115  max=500  route="MORSS M603;MORSS DCT RIPAL"
+MORSS  dir=even  min=115  max=500  route="MORSS DCT RIPAL"
+
+NELUX  dir=odd  min=40  max=115  dests=LEIB
+
+OSGAL  dir=odd  min=95  max=660  route="OSGAL N859;OSGAL DCT GENIO"
+OSGAL  dir=odd  min=95  max=660  route="OSGAL DCT GENIO"
+
+PTC  dir=even  min=40  max=145  dests=LEMH
+
+TONIS  min=40  max=145  dests=LEMH

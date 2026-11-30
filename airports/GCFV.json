@@ -1,0 +1,214 @@
+{
+  "icao": "GCFV",
+  "sids": [
+    {
+      "point": "KORAL",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 100,
+          "max": 195,
+          "route": [
+            "KORAL G5"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
+            "KORAL UG5",
+            "KORAL UN871"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 100,
+          "max": 460,
+          "dests": [
+            "GMAD"
+          ],
+          "route": [
+            "KORAL DCT AMLOK"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 100,
+          "max": 460,
+          "dests": [
+            "GMAG"
+          ],
+          "route": [
+            "KORAL DCT GLM"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "LARYS",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 140,
+          "dests": [
+            "GCXO",
+            "GCLA"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "LORPO",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 70,
+          "dests": [
+            "GCLB",
+            "GCLP",
+            "GCTS",
+            "GCGM"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "LUNOB",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 60,
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "MAPED",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 50,
+          "dests": [
+            "GCRR"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "SAMAR",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 305,
+          "route": [
+            "SAMAR DCT LIMAL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
+            "SAMAR DCT BEXAL",
+            "SAMAR DCT NEVTU"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "VASTO",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
+            "VASTO DCT NIDEB",
+            "VASTO DCT BAROK"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
+            "VASTO UN858"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# LECH - importado de Sid.json (grupo 1, 13 aeropuertos) (esquema antiguo)
+# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
+# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
+MATEX  dir=even  min=95  max=305  route="MATEX N608;MATEX DCT DORMI"
+MATEX  dir=even  min=95  max=660  route="MATEX M182;MATEX DCT AMPOL"
+MATEX  dir=even  min=145  max=660  route="MATEX Z475;MATEX DCT OSLAP"
+
+NAVAR  dir=even  min=95  max=660  route="NAVAR T412;NAVAR DCT LOTOS"
+
+TATOS  dir=odd  min=145  max=660  route="TATOS N860;TATOS DCT PLANA"

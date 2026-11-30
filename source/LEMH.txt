@@ -1,0 +1,35 @@
+# LEMH - importado de Sid.json (grupo 1, 13 aeropuertos) (esquema antiguo)
+# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
+# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
+LUNIK  dir=even  min=95  max=195  dests=LEBL,LELL  route="LUNIK Q255"
+
+SARGO  dir=even  min=95  max=345  dests=LFBD,LIMA,LIMB,LIMC,LIMF,LIMG,LIMJ,LIML,LIMN,LIMS,LIMW,LIMZ,LSZA,LSZL,LSZS,LFBA,LFBP,LFBT,LFCN,LFDH,LFBF,LFBO,LFBR,LFCI,LFCK,LFCL,LFCQ,LFCX,LFDB,LFDG,LFDJ,LFIR,LFIT,LFMG,LFMK,LFMW,LIRP,LFSB,LFST,LSZ,LSM,EDDS,EDNY  route="SARGO L16"
+SARGO  dir=even  min=95  max=660  route="SARGO L16"
+
+MEROS  dir=even  min=95  max=345  dests=LFBD,LIMA,LIMB,LIMC,LIMF,LIMG,LIMJ,LIML,LIMN,LIMS,LIMW,LIMZ,LSZA,LSZL,LSZS,LFBA,LFBP,LFBT,LFCN,LFDH,LFBF,LFBO,LFBR,LFCI,LFCK,LFCL,LFCQ,LFCX,LFDB,LFDG,LFDJ,LFIR,LFIT,LFMG,LFMK,LFMW,LIRP,LFSB,LFST,LSZ,LSM,EDDS,EDNY  route="MEROS N853"
+MEROS  dir=even  min=95  max=245  dests=LEGE,LEAP,EG,EI  route="MEROS Z82"
+MEROS  dir=even  min=95  max=660  route="MEROS N853"
+
+ISTER  dir=even  min=195  max=500  route="ISTER UN851"
+
+MORSS  dir=even  min=195  max=500  route="MORSS M603"
+
+MAMEB  dir=odd  min=50  max=135  dests=LEPA,LESB,LESJ
+
+NEVIC  dir=odd  min=60  max=245  dests=LEIB
+
+MJV  dir=even  min=95  max=245  dests=LEDA,LEZG  route="MJV N861"
+MJV  dir=even  min=95  max=345  dests=LFBD,LIMA,LIMB,LIMC,LIMF,LIMG,LIMJ,LIML,LIMN,LIMS,LIMW,LIMZ,LSZA,LSZL,LSZS,LFBA,LFBP,LFBT,LFCN,LFDH,LFBF,LFBO,LFBR,LFCI,LFCK,LFCL,LFCQ,LFCX,LFDB,LFDG,LFDJ,LFIR,LFIT,LFMG,LFMK,LFMW,LIRP,LFSB,LFST,LSZ,LSM,EDDS,EDNY  route="MJV N861"
+MJV  dir=odd  min=145  max=660  route="MJV N861 SADAF"
+MJV  dir=even  min=145  max=660  route="MJV N861"
+MJV  dir=odd  min=95  max=660  route="MJV N859"
+MJV  dir=odd  min=95  max=660  route="MJV L129"
+
+EDULI  dir=odd  min=245  max=660  route="EDULI M603"
+
+EPAMA  dir=odd  min=95  max=245  dests=LEVC  route="EPAMA N733"
+EPAMA  dir=odd  min=95  max=315  dests=LECU,LEGT,LEMD,LETO,LEVS  route="EPAMA N733"
+EPAMA  dir=odd  min=95  max=660  route="EPAMA N733"
+
+BAVER  dir=odd  min=95  max=245  dests=LEAL,LELC,LEMI  route="BAVER M603"
+BAVER  dir=odd  min=95  max=660  route="BAVER M603"

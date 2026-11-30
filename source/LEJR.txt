@@ -1,0 +1,18 @@
+# LEJR - importado de Sid.json (grupo 2, 20 aeropuertos) (esquema antiguo)
+# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
+# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
+HIJ  dir=even
+
+MAR  dir=even
+
+MGA
+
+PEPAS  dir=even
+
+VJF  dir=odd
+
+ONUBA  dir=odd
+
+SANTA  dir=even
+
+OXACA  dir=even

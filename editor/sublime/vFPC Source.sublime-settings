@@ -1,0 +1,6 @@
+// Ajustes que sólo afectan a la sintaxis vFPC Source.
+// Con esto el esquema de colores propio se aplica aunque el resto del editor
+// use otro (Monokai, Marinetti, el que sea).
+{
+	"color_scheme": "Packages/User/vFPC.sublime-color-scheme"
+}

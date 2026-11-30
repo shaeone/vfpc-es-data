@@ -1,0 +1,20 @@
+# LEZL - importado de Sid.json (grupo 2, 20 aeropuertos) (esquema antiguo)
+# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
+# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
+HIJ  dir=even
+
+BUDIT  dir=even
+
+VIBAS
+
+MAR
+
+VJF  dir=odd
+
+JRZ  dir=odd
+
+CLANA  dir=odd
+
+ONUBA  dir=odd
+
+SANTA  dir=even

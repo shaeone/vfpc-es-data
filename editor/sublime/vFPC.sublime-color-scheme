@@ -1,0 +1,108 @@
+// Esquema de colores propio de las fuentes de datos de vFPC España.
+//
+// Es un esquema completo (no un parche de otro) porque se aplica sólo a esta
+// sintaxis mediante `vFPC Source.sublime-settings`, así da igual qué esquema
+// tengas puesto en el resto del editor. La base es la paleta Monokai.
+{
+	"name": "vFPC (España)",
+
+	"globals": {
+		"background": "#272822",
+		"foreground": "#F8F8F2",
+		"caret": "#F8F8F0",
+		"line_highlight": "#3E3D32",
+		"selection": "#49483E",
+		"selection_border": "#34352C",
+		"inactive_selection": "#3E3D32",
+		"inactive_selection_foreground": "#F8F8F2",
+		"gutter": "#272822",
+		"gutter_foreground": "#75715E",
+		"invisibles": "#3B3A32",
+		"find_highlight": "#FFE79233",
+		"misspelling": "#F92672",
+		"accent": "#F92672"
+	},
+
+	"rules": [
+		{ "name": "vFPC punto de salida", "scope": "entity.name.tag.point.vfpc",
+		  "foreground": "#FFD866", "font_style": "bold" },
+
+		{ "name": "vFPC SID documental", "scope": "entity.name.function.sid.vfpc",
+		  "foreground": "#8B99A8", "font_style": "italic" },
+
+		{ "name": "vFPC opciones", "scope": "variable.parameter.option.dir.vfpc, variable.parameter.option.list.vfpc, variable.parameter.option.route.vfpc, variable.parameter.option.note.vfpc",
+		  "foreground": "#7A8899" },
+
+		{ "name": "vFPC min", "scope": "variable.parameter.option.min.vfpc, constant.numeric.level.min.vfpc",
+		  "foreground": "#FF9E64", "font_style": "bold" },
+
+		{ "name": "vFPC max", "scope": "variable.parameter.option.max.vfpc, constant.numeric.level.max.vfpc",
+		  "foreground": "#FFCB6B", "font_style": "bold" },
+
+		{ "name": "vFPC dir par (even)", "scope": "constant.language.direction.even.vfpc",
+		  "foreground": "#C792EA", "font_style": "bold" },
+
+		{ "name": "vFPC dir impar (odd)", "scope": "constant.language.direction.odd.vfpc",
+		  "foreground": "#82AAFF", "font_style": "bold" },
+
+		{ "name": "vFPC prefijo España (LE/GE)", "scope": "constant.other.icao-prefix.es.vfpc",
+		  "foreground": "#9ECE6A", "font_style": "bold" },
+
+		{ "name": "vFPC prefijo Canarias (GC)", "scope": "constant.other.icao-prefix.canarias.vfpc",
+		  "foreground": "#7DCFFF", "font_style": "bold" },
+
+		{ "name": "vFPC prefijo Portugal (LP)", "scope": "constant.other.icao-prefix.pt.vfpc",
+		  "foreground": "#F07178", "font_style": "bold" },
+
+		{ "name": "vFPC prefijo Francia (LF)", "scope": "constant.other.icao-prefix.fr.vfpc",
+		  "foreground": "#FF7EB6", "font_style": "bold" },
+
+		{ "name": "vFPC prefijo Reino Unido (EG)", "scope": "constant.other.icao-prefix.uk.vfpc",
+		  "foreground": "#BB9AF7", "font_style": "bold" },
+
+		{ "name": "vFPC prefijo Suiza (LS)", "scope": "constant.other.icao-prefix.ch.vfpc",
+		  "foreground": "#2AC3DE", "font_style": "bold" },
+
+		{ "name": "vFPC prefijo Países Bajos (EH)", "scope": "constant.other.icao-prefix.nl.vfpc",
+		  "foreground": "#E0AF68", "font_style": "bold" },
+
+		{ "name": "vFPC prefijo Alemania (ED/ET)", "scope": "constant.other.icao-prefix.de.vfpc",
+		  "foreground": "#C0CAF5", "font_style": "bold" },
+
+		{ "name": "vFPC prefijo Italia (LI)", "scope": "constant.other.icao-prefix.it.vfpc",
+		  "foreground": "#73DACA", "font_style": "bold" },
+
+		{ "name": "vFPC prefijo África (GM/DA)", "scope": "constant.other.icao-prefix.africa.vfpc",
+		  "foreground": "#D8A657", "font_style": "bold" },
+
+		{ "name": "vFPC prefijo resto", "scope": "constant.other.icao-prefix.other.vfpc",
+		  "foreground": "#9AA5B1", "font_style": "bold" },
+
+		{ "name": "vFPC resto del código ICAO", "scope": "constant.other.icao-prefix-tail.vfpc",
+		  "foreground": "#A0A8B8" },
+
+		{ "name": "vFPC aerovía", "scope": "constant.other.airway.vfpc",
+		  "foreground": "#89DDFF" },
+
+		{ "name": "vFPC DCT", "scope": "keyword.other.direct.vfpc",
+		  "foreground": "#6E7B8B", "font_style": "italic" },
+
+		{ "name": "vFPC note=- (sin aviso)", "scope": "constant.language.no-warning.vfpc",
+		  "foreground": "#9ECE6A", "font_style": "bold" },
+
+		{ "name": "vFPC note (aviso WRN)", "scope": "string.quoted.double.note.vfpc",
+		  "foreground": "#F8BD96" },
+
+		{ "name": "vFPC ruta", "scope": "string.quoted.double.vfpc",
+		  "foreground": "#E6DB74" },
+
+		{ "name": "vFPC separadores", "scope": "punctuation.separator.route.vfpc, punctuation.separator.list.vfpc, punctuation.definition.string.vfpc, punctuation.definition.string.begin.vfpc, punctuation.definition.string.end.vfpc, punctuation.definition.comment.vfpc",
+		  "foreground": "#75715E" },
+
+		{ "name": "vFPC comentario", "scope": "comment.line.number-sign.vfpc",
+		  "foreground": "#75715E", "font_style": "italic" },
+
+		{ "name": "vFPC error", "scope": "invalid.illegal.point.vfpc, invalid.illegal.option.vfpc, invalid.illegal.level.vfpc, invalid.illegal.direction.vfpc, invalid.illegal.icao-prefix.vfpc, invalid.illegal.route-unquoted.vfpc",
+		  "foreground": "#FF5370", "font_style": "squiggly_underline" }
+	]
+}

@@ -1,0 +1,37 @@
+# LEMD - importado de Sid.json (grupo 2, 20 aeropuertos) (esquema antiguo)
+# Sin note=-: vFPC mostrará WRN hasta que se revise contra el AIP.
+# punto  [dir=odd|even] [min=NNN] [max=NNN] [dests=...] [nodests=...] [route="...;..."]
+SIE  dir=even  min=115  route="N858;T430"
+SIE  dir=even  min=95  route="N865"
+SIE  dir=even  min=115  max=345  dests=LEBB,LEBG,LEPP,LERJ,LESO,LEVT,LEXJ  route="N858;T430"
+SIE  dir=even  min=95  max=345  dests=LEBB,LEBG,LEPP,LERJ,LESO,LEVT,LEXJ  route="N865"
+
+RBO  dir=even  min=115  route="N867"
+RBO  dir=even  min=145  route="L184"
+RBO  dir=even  min=115  max=345  dests=LEBB,LEBG,LEPP,LERJ,LESO,LEVT,LEXJ  route="N867;L184"
+
+PINAR  dir=even  min=95  route="N870"
+PINAR  dir=even  min=95  max=305  dests=LEBL,LEDA,LEGE,LERS,LELL  route="N870"
+
+NANDO  dir=even  min=155  route="M871;T257"
+NANDO  dir=odd  min=95  route="L150"
+NANDO  dir=even  min=155  max=305  dests=LEAL,LELC,LEVC,LEMI  route="M871;T257"
+NANDO  dir=odd  min=95  max=305  dests=LEAL,LELC,LEVC,LEMI  route="L150"
+NANDO  dir=even  min=155  max=325  dests=LEIB,LEMH,LEPA,LESB,LESJ,LESL  route="M871;T257"
+NANDO  dir=odd  min=95  max=325  dests=LEIB,LEMH,LEPA,LESB,LESJ,LESL  route="L150"
+
+VTB  dir=odd  min=105  route="N10;N865;N867"
+VTB  dir=odd  min=105  max=315  dests=LEAM,LEGR,LEMG,GEML,LEJR,LEMO,LERT,LEZL  route="N10;N865;N867"
+
+CCS  dir=odd  min=145
+CCS  dir=odd  min=95  max=245  route="N975"
+
+BARDI  dir=odd  min=115
+BARDI  dir=odd  min=115  max=325  dests=LPPR
+BARDI  dir=odd  min=115  max=245  route="M191"
+
+ZMR  dir=even  min=125  route="M30"
+ZMR  dir=odd  min=115  route="N733"
+ZMR  dir=odd  min=105  route="L155"
+ZMR  dir=odd  min=115  max=315  dests=LECO,LEST,LEVX,LEAS  route="N733"
+ZMR  dir=even  min=125  max=315  dests=LEAS  route="M30"
