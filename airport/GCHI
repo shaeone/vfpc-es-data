@@ -99,12 +99,14 @@
             "GCXO"
           ],
           "route": [
-            "N728"
+            "N728",
+            "N602",
+            "T274"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N602 solo en sentido de entrada al punto; T274 solo en sentido de entrada al punto"
             }
           ]
         }

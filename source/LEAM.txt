@@ -17,4 +17,4 @@ KUNEN   KUNEN1A KUNEN1E KUNEN2B KUNEN2S KUNEN2T min=105   max=660   route="L112;
 # RISPO: M143 -> AMR FL95-660 | M143 <- TOSGA FL95-660
 RISPO   RISPO1A RISPO1B RISPO1X RISPO1Y RISPO2S RISPO2T dir=even   min=95    max=660   route="M143;TOSGA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT TOSGA (FRA: permitido por RAD 2B (LE3065, LE3198))"
 # VADAT: N860 -> GONZA FL95-660 | N860 <- AMR FL95-660
-VADAT   VADAT1T VADAT2A VADAT2B VADAT2S dir=odd    min=95    max=660   route="N860;GONZA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT GONZA es el tramo de N860"
+VADAT   VADAT1T VADAT2A VADAT2B VADAT2S dir=odd    min=95    max=660   route="N860;GONZA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT GONZA publicado en RAD 3B (LE5282)"

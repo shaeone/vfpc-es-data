@@ -168,10 +168,13 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "N726"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N726 solo en sentido de entrada al punto"
             }
           ]
         }
@@ -230,6 +233,7 @@
             "N728",
             "N733",
             "P600",
+            "M190",
             "MUDOS",
             "PETEK",
             "RETEN",
@@ -238,7 +242,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
             }
           ]
         },
@@ -251,6 +255,7 @@
             "N728",
             "N733",
             "P600",
+            "M190",
             "MUDOS",
             "PETEK",
             "RETEN",
@@ -259,7 +264,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
             }
           ]
         },
@@ -272,6 +277,7 @@
             "N726",
             "N733",
             "P600",
+            "M190",
             "MUDOS",
             "PETEK",
             "RETEN",
@@ -280,7 +286,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
             }
           ]
         },
@@ -293,6 +299,7 @@
             "N726",
             "N728",
             "P600",
+            "M190",
             "MUDOS",
             "PETEK",
             "RETEN",
@@ -301,7 +308,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
             }
           ]
         },
@@ -314,6 +321,7 @@
             "N726",
             "N728",
             "N733",
+            "M190",
             "MUDOS",
             "PETEK",
             "RETEN",
@@ -322,7 +330,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
             }
           ]
         }

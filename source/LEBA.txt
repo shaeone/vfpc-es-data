@@ -10,6 +10,6 @@
 ALCOL   ALCOL1E ALCOL1F min=95    max=660   route="N747;N871" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 ALCOL   ALCOL1E ALCOL1F min=95    max=660   route="N871;N747" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # AMOTA: N747 <- SVL FL95-660 | N747 -> VULPE FL95-660 | T312 <- BAZAS FL145-660
-AMOTA   AMOTA1E AMOTA1F min=95    max=660   route="N747" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+AMOTA   AMOTA1E AMOTA1F min=95    max=660   route="N747;T312" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T312 solo en sentido de entrada al punto"
 # PIPHU: N871 -> AMIBU FL95-660 | N871 <- ALCOL FL95-660
 PIPHU   PIPHU1E PIPHU1F min=95    max=660   route="N871" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

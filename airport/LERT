@@ -47,12 +47,13 @@
           "route": [
             "M445",
             "M985",
-            "N869"
+            "N869",
+            "N864"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. N864 solo en sentido de entrada al punto"
             }
           ]
         }

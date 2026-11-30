@@ -811,7 +811,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL publicado en RAD 3B (LE5275)"
             }
           ]
         }
@@ -1008,10 +1008,13 @@
             "LFLI",
             "LFHN"
           ],
+          "route": [
+            "N861"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N861 solo en sentido de entrada al punto"
             }
           ]
         },
@@ -1049,10 +1052,13 @@
             "ETSB",
             "LFJL"
           ],
+          "route": [
+            "N861"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N861 solo en sentido de entrada al punto"
             }
           ]
         },
@@ -1092,10 +1098,13 @@
             "EHVK",
             "EHWO"
           ],
+          "route": [
+            "N861"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N861 solo en sentido de entrada al punto"
             }
           ]
         },
@@ -1103,10 +1112,13 @@
           "dir": "EVEN",
           "min": 195,
           "max": 660,
+          "route": [
+            "N861"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N861 solo en sentido de entrada al punto"
             }
           ]
         }

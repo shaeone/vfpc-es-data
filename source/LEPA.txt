@@ -27,7 +27,7 @@ ESPOR   ESPOR3Z ESPOR4L ESPOR5A ESPOR5B ESPOR5N ESPOR5R dir=even   min=95    max
 GALAT   GALAT3Z GALAT4L GALAT5A GALAT5B GALAT5N GALAT5R dir=even   min=150   max=185   dests=LESU  route="N861" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 GALAT   GALAT3Z GALAT4L GALAT5A GALAT5B GALAT5N GALAT5R dir=even   min=145   max=660   route="N861;RODRA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT RODRA es el tramo de N861"
 # ISTER: N851 <- MHN FL195-660
-ISTER   ISTER3G ISTER3L ISTER5A ISTER6B dir=even   min=195   max=500   route="LUNOR" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT LUNOR solo con aviso (RAD 2B (LE2672): desde ISTER solo se admite DCT en cruce de frontera)"
+ISTER   ISTER3G ISTER3L ISTER5A ISTER6B dir=even   min=195   max=500   route="UN851;LUNOR" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UN851 solo en sentido de entrada al punto; DCT LUNOR solo con aviso (RAD 2B (LE2672): desde ISTER solo se admite DCT en cruce de frontera)"
 # MEBUT: L129 <- TUKRO FL95-660 | L129 -> NINES FL95-660
 MEBUT   MEBUT4G MEBUT6A MEBUT6B MEBUT6L dir=odd    min=95    max=660   route="L129;NINES" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT NINES es el tramo de L129"
 # MEROS: N853 <- LAPIT FL95-660 | N853 -> MHN FL95-660 | Z82 -> VERSO FL145-245

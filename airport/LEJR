@@ -94,12 +94,13 @@
             "N10",
             "N851",
             "N871",
-            "Z19"
+            "Z19",
+            "Z53"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. Z53 solo en sentido de entrada al punto"
             }
           ]
         }
@@ -134,7 +135,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SVL (FRA: permitido por RAD 2B (LE3117, LE3170))"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SVL publicado en RAD 3B (LE5000)"
             }
           ]
         }

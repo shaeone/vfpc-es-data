@@ -9,13 +9,13 @@
 # HIJ: M30 <- PARKA FL145-660 | M30 -> OXACA FL145-660 | N10 <- CRISA FL95-660 | N10 -> SVL FL95-660 | N857 <- MOLIN FL145-660 | N857 -> SVL FL95-660 | Z230 -> RUSEM FL95-660
 HIJ     HIJ2P HIJ3R HIJ5G dir=even   route="M30;N10;N857;Z230" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # BUDIT: M445 <- KOSEL FL145-660 | M445 -> ETURA FL145-660 | T245 <- MAMIS FL145-660
-BUDIT   BUDIT3R BUDIT4G dir=even   route="M445" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BUDIT   BUDIT3R BUDIT4G dir=even   route="M445;T245" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T245 solo en sentido de entrada al punto"
 # VIBAS: L58 -> PEPAS FL145-660 | M985 -> BAZAS FL85-660 | M985 <- MGA FL95-660 | N865 -> TINEK FL85-660 | N865 <- KENCA FL85-660 | T249 -> ARPEX FL145-660
-VIBAS   VIBAS3R VIBAS4G route="L58;M985;N865;T249;ROLAS" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+VIBAS   VIBAS3R VIBAS4G route="L58;M985;N865;T249;ROLAS" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ROLAS publicado en RAD 3B (LE5078)"
 # MAR: L27 -> BLN FL95-660 | L27 <- VJF FL95-660 | M744 <- MGA FL95-660 | M744 -> SVL FL95-660 | N864 <- VULPE FL95-660 | N864 -> OGROH FL100-660 | N871 -> ALCOL FL95-660 | N871 <- VJF FL95-660
 MAR     MAR4G MAR4R    route="L27;M744;N864;N871" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # VJF: L27 -> MAR FL95-660 | L27 <- XULIM FL95-660 | L82 -> TAVSI FL195-660 | N10 -> LINTO FL65-660 | N10 <- SVL FL95-660 | N851 -> BRIKE FL145-660 | N871 -> MAR FL95-660 | N871 <- ADUBI FL145-660 | Z19 -> SOVIS FL95-660 | Z53 <- ADKIM FL75-195
-VJF     VJF3G VJF4R    dir=odd    route="L27;L82;N10;N851;N871;Z19" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+VJF     VJF3G VJF4R    dir=odd    route="L27;L82;N10;N851;N871;Z19;Z53" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. Z53 solo en sentido de entrada al punto"
 # JRZ: sin tramos de aerovia en el AIP
 JRZ     JRZ3G JRZ3R    dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # CLANA: N857 <- SVL FL95-660 | N857 -> KORNO FL125-660
@@ -23,4 +23,4 @@ CLANA   CLANA4G CLANA4R dir=odd    route="N857" note="ES: SID del AIP de ENAIRE,
 # ONUBA: N747 <- NAPES FL95-660 | N747 -> PIMUR FL95-660
 ONUBA   ONUBA3G ONUBA5R dir=odd    route="N747" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # SANTA: M744 -> ROSAL FL95-660 | M744 <- SVL FL95-660
-SANTA   SANTA3P SANTA4R SANTA5G dir=even   route="M744;SVL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SVL (FRA: permitido por RAD 2B (LE3117, LE3170))"
+SANTA   SANTA3P SANTA4R SANTA5G dir=even   route="M744;SVL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SVL publicado en RAD 3B (LE5000)"

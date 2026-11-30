@@ -114,7 +114,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT GONZA es el tramo de N860"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT GONZA publicado en RAD 3B (LE5282)"
             }
           ]
         }

@@ -7,10 +7,10 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # KORAL: N871 <- LZR FL95-660
-KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=even   min=100   max=195   route="G5;GLM;AMLOK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. G5 no consta en el AIP desde KORAL"
-KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=even   min=195   max=460   route="UG5;GLM;AMLOK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UG5 no consta en el AIP desde KORAL"
-KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=even   min=100   max=460   dests=GMAD  route="AMLOK;GLM" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=odd    min=100   max=460   dests=GMAG  route="GLM;AMLOK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=even   min=100   max=195   route="G5;N871;GLM;AMLOK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. G5 no consta en el AIP desde KORAL; N871 solo en sentido de entrada al punto; DCT GLM publicado en RAD 3B (GM5017); DCT AMLOK publicado en RAD 3B (GM5066)"
+KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=even   min=195   max=460   route="UG5;UN871;GLM;AMLOK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UG5 no consta en el AIP desde KORAL; UN871 solo en sentido de entrada al punto; DCT GLM publicado en RAD 3B (GM5017); DCT AMLOK publicado en RAD 3B (GM5066)"
+KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=even   min=100   max=460   dests=GMAD  route="N871;AMLOK;GLM" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N871 solo en sentido de entrada al punto; DCT GLM publicado en RAD 3B (GM5017)"
+KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=odd    min=100   max=460   dests=GMAG  route="N871;GLM;AMLOK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N871 solo en sentido de entrada al punto; DCT AMLOK publicado en RAD 3B (GM5066)"
 # LARYS: sin tramos de aerovia en el AIP
 LARYS   LARYS1G LARYS4R LARYS5Q dir=even   min=140   dests=GCXO,GCLA  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # LORPO: sin tramos de aerovia en el AIP
@@ -20,8 +20,8 @@ LUNOB   LUNOB3R LUNOB4Q LUNOB5Q dir=odd    min=60    note="ES: SID del AIP de EN
 # MAPED: sin tramos de aerovia en el AIP
 MAPED   MAPED3R MAPED4Q MAPED5Q dir=odd    min=50    dests=GCRR  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # SAMAR: N873 <- GDV FL195-660
-SAMAR   SAMAR1Q SAMAR1S SAMAR7R dir=even   min=195   max=305   route="LIMAL;BEXAL;NEVTU" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-SAMAR   SAMAR1Q SAMAR1S SAMAR7R dir=even   min=195   max=460   route="BEXAL;NEVTU;LIMAL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SAMAR   SAMAR1Q SAMAR1S SAMAR7R dir=even   min=195   max=305   route="N873;LIMAL;BEXAL;NEVTU" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N873 solo en sentido de entrada al punto; DCT BEXAL publicado en RAD 3B (GM5019); DCT NEVTU publicado en RAD 3B (GM5040)"
+SAMAR   SAMAR1Q SAMAR1S SAMAR7R dir=even   min=195   max=460   route="N873;BEXAL;NEVTU;LIMAL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N873 solo en sentido de entrada al punto; DCT LIMAL publicado en RAD 3B (GC5040)"
 # VASTO: N858 <- GDV FL195-660
-VASTO   VASTO1Q VASTO1S VASTO8R dir=even   min=195   max=460   route="NIDEB;BAROK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-VASTO   VASTO1Q VASTO1S VASTO8R dir=even   min=195   max=460   route="BAROK;NIDEB" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+VASTO   VASTO1Q VASTO1S VASTO8R dir=even   min=195   max=460   route="N858;NIDEB;BAROK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N858 solo en sentido de entrada al punto"
+VASTO   VASTO1Q VASTO1S VASTO8R dir=even   min=195   max=460   route="UN858;BAROK;NIDEB" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UN858 solo en sentido de entrada al punto; DCT BAROK publicado en RAD 3B (GM5021); DCT NIDEB publicado en RAD 3B (GM5042)"

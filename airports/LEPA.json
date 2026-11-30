@@ -324,12 +324,13 @@
           "min": 195,
           "max": 500,
           "route": [
+            "UN851",
             "LUNOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT LUNOR solo con aviso (RAD 2B (LE2672): desde ISTER solo se admite DCT en cruce de frontera)"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UN851 solo en sentido de entrada al punto; DCT LUNOR solo con aviso (RAD 2B (LE2672): desde ISTER solo se admite DCT en cruce de frontera)"
             }
           ]
         }

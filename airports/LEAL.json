@@ -18,7 +18,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV (FRA: permitido por RAD 2B (LE2122, LE3146))"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV (FRA: permitido por RAD 2B (LE2122, LE3146)); DCT CATON publicado en RAD 3B (LE5002)"
             }
           ]
         },
@@ -36,7 +36,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT POBOS (FRA: permitido por RAD 2B (LE2122, LE3012))"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT POBOS (FRA: permitido por RAD 2B (LE2122, LE3012)); DCT CATON publicado en RAD 3B (LE5002)"
             }
           ]
         },
@@ -61,7 +61,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV (FRA: permitido por RAD 2B (LE2122, LE3146))"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV (FRA: permitido por RAD 2B (LE2122, LE3146)); DCT CATON publicado en RAD 3B (LE5002)"
             }
           ]
         },
@@ -88,7 +88,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV (FRA: permitido por RAD 2B (LE2122, LE3146))"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV (FRA: permitido por RAD 2B (LE2122, LE3146)); DCT CATON publicado en RAD 3B (LE5002)"
             }
           ]
         },
@@ -113,7 +113,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV (FRA: permitido por RAD 2B (LE2122, LE3146))"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV (FRA: permitido por RAD 2B (LE2122, LE3146)); DCT CATON publicado en RAD 3B (LE5002)"
             }
           ]
         },
@@ -136,7 +136,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV (FRA: permitido por RAD 2B (LE2122, LE3146))"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV (FRA: permitido por RAD 2B (LE2122, LE3146)); DCT CATON publicado en RAD 3B (LE5002)"
             }
           ]
         }
@@ -287,12 +287,15 @@
             "L150",
             "L34",
             "N851",
-            "Y810"
+            "Y810",
+            "L112",
+            "M176",
+            "M603"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. L112 solo en sentido de entrada al punto; M176 solo en sentido de entrada al punto; M603 solo en sentido de entrada al punto"
             }
           ]
         }
@@ -384,7 +387,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ARGOR publicado en RAD 3B (LE5043)"
             }
           ]
         },
@@ -408,7 +411,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BRUNO es el tramo de N851"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BRUNO es el tramo de N851; DCT ARGOR publicado en RAD 3B (LE5043)"
             }
           ]
         },
@@ -441,7 +444,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BRUNO es el tramo de N851; DCT COMPI es el tramo de N608"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BRUNO es el tramo de N851; DCT COMPI es el tramo de N608; DCT ARGOR publicado en RAD 3B (LE5043)"
             }
           ]
         },
@@ -459,7 +462,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BRUNO es el tramo de N851; DCT COMPI es el tramo de N608"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BRUNO es el tramo de N851; DCT COMPI es el tramo de N608; DCT ARGOR publicado en RAD 3B (LE5043)"
             }
           ]
         }

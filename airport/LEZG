@@ -75,12 +75,13 @@
           "dir": "ODD",
           "route": [
             "M176",
-            "Z596"
+            "Z596",
+            "T520"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T520 solo en sentido de entrada al punto"
             }
           ]
         }
@@ -98,7 +99,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT DGO publicado en RAD 3B (LE5270)"
             }
           ]
         }

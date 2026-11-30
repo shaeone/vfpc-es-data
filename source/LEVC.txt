@@ -7,14 +7,14 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # ALT: L112 <- OSVAN FL95-285 | L150 <- NARGO FL145-660 | L150 -> MAGAL FL75-660 | L34 -> VLC FL95-660 | M176 <- SERRA FL135-660 | M603 <- GERVU FL95-660 | N851 <- RESTU FL105-660 | N851 -> SUMMO FL95-660 | Y810 -> VSJ FL95-285
-ALT     ALT5B ALT6A    dir=odd    min=100   max=235   dests=LELC,LEMI,LEAL  route="L150;L34;N851;Y810" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-ALT     ALT5B ALT6A    dir=odd    min=95    max=660   route="N851;L150;L34;Y810" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-ALT     ALT5B ALT6A    dir=even   min=95    max=660   route="L150;L34;N851;Y810" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-ALT     ALT5B ALT6A    dir=even   min=95    max=285   route="L150;L34;N851;Y810" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-ALT     ALT5B ALT6A    dir=odd    min=95    max=285   route="Y810;L150;L34;N851" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ALT     ALT5B ALT6A    dir=odd    min=100   max=235   dests=LELC,LEMI,LEAL  route="L150;L34;N851;Y810;L112;M176;M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. L112 solo en sentido de entrada al punto; M176 solo en sentido de entrada al punto; M603 solo en sentido de entrada al punto"
+ALT     ALT5B ALT6A    dir=odd    min=95    max=660   route="N851;L150;L34;Y810;L112;M176;M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. L112 solo en sentido de entrada al punto; M176 solo en sentido de entrada al punto; M603 solo en sentido de entrada al punto"
+ALT     ALT5B ALT6A    dir=even   min=95    max=660   route="L150;L34;N851;Y810;L112;M176;M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. L112 solo en sentido de entrada al punto; M176 solo en sentido de entrada al punto; M603 solo en sentido de entrada al punto"
+ALT     ALT5B ALT6A    dir=even   min=95    max=285   route="L112;L150;L34;N851;Y810;M176;M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. L112 solo en sentido de entrada al punto; M176 solo en sentido de entrada al punto; M603 solo en sentido de entrada al punto"
+ALT     ALT5B ALT6A    dir=odd    min=95    max=285   route="Y810;L150;L34;N851;L112;M176;M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. L112 solo en sentido de entrada al punto; M176 solo en sentido de entrada al punto; M603 solo en sentido de entrada al punto"
 # ASTRO: L150 <- SOSAV FL145-660 | L150 -> NARGO FL145-660 | M985 <- POBOS FL95-660 | M985 -> SERRA FL95-660 | Z224 -> LASPO FL95-660
-ASTRO   ASTRO6F ASTRO6G dir=even   min=145   max=660   route="L150;M985;Z224;CATON" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-ASTRO   ASTRO6F ASTRO6G dir=odd    min=145   max=660   route="M985;L150;Z224;CATON" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ASTRO   ASTRO6F ASTRO6G dir=even   min=145   max=660   route="L150;M985;Z224;CATON" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT CATON publicado en RAD 3B (LE5002)"
+ASTRO   ASTRO6F ASTRO6G dir=odd    min=145   max=660   route="M985;L150;Z224;CATON" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT CATON publicado en RAD 3B (LE5002)"
 # CENTA: N733 -> CATON FL95-660 | N733 <- PRADO FL95-660
 CENTA   CENTA8A CENTA8G dir=odd    min=95    max=305   dests=LECU,LEGT,LEMD,LETO,LEVS  route="N733" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 CENTA   CENTA8A CENTA8G dir=odd    min=95    max=345   dests=LEBB,LEBG,LEPP,LERJ,LESO,LEVT,LEXJ  route="N733" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

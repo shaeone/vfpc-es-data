@@ -24,7 +24,7 @@ DEMOS   DEMOS1S DEMOS1V dir=odd    min=245   max=660   route="GUNTI;KOMUT;LUTAK;
 # LOMDA: N725 -> BISMU FL115-245 | N725 <- STG FL115-245
 LOMDA   LOMDA1S LOMDA1V min=115   max=245   route="N725" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # NARBO: N726 <- STG FL95-245
-NARBO   NARBO1S NARBO1V note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+NARBO   NARBO1S NARBO1V route="N726" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N726 solo en sentido de entrada al punto"
 # NEXEP: sin tramos de aerovia en el AIP
 NEXEP   NEXEP1S NEXEP1V min=165   max=195   route="BERUX" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 NEXEP   NEXEP1S NEXEP1V min=195   max=245   route="BERUX;PETEK;RIPEL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

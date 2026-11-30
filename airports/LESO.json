@@ -13,7 +13,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT VAVIX solo con aviso (FRA sin restriccion publicada en 2B para BTZ/VAVIX); quitado DCT URUNA (RAD 2B (LE3233): hacia URUNA solo se admite DCT desde SSN); DCT URUNA publicado en RAD 3B (LF50182)"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT VAVIX publicado en RAD 3B (LF50121); DCT URUNA publicado en RAD 3B (LF50182)"
             }
           ]
         }
@@ -32,12 +32,13 @@
             "N857",
             "N976",
             "N995",
-            "P152"
+            "P152",
+            "T424"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T424 solo en sentido de entrada al punto"
             }
           ]
         }
@@ -72,12 +73,13 @@
             "N75",
             "N867",
             "P87",
-            "T429"
+            "T429",
+            "M601"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M601 solo en sentido de entrada al punto"
             }
           ]
         }

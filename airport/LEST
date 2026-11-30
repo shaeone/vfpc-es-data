@@ -201,10 +201,13 @@
       "point": "NARBO",
       "constraints": [
         {
+          "route": [
+            "N726"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N726 solo en sentido de entrada al punto"
             }
           ]
         }

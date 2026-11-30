@@ -12,12 +12,13 @@
             "N75",
             "N867",
             "P87",
-            "T429"
+            "T429",
+            "M601"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M601 solo en sentido de entrada al punto"
             }
           ]
         }

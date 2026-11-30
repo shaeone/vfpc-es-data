@@ -337,19 +337,16 @@ function buildRow(row, ctx, sidsFor) {
     kept.push(alt.trim());
   }
 
-  // 1) aerovias declaradas: se conservan; se avisa si el AIP no las confirma.
-  //    Si el AIP solo las publica de entrada al punto, no sirven para una
-  //    salida SID: se anotan pero no se ponen en route (p. ej. N728 en DEMOS).
+  // 1) aerovias declaradas: se conservan siempre (pueden ser rutas de carta
+  //    SID o designadores que el XML En-route no publica). Si el AIP solo las
+  //    da de entrada al punto, se conservan pero se avisa; el caso de DEMOS
+  //    se corrige en su propia fila, quitando N728 y poniendo los directos.
   for (const a of declaredAirways) {
+    add(a);
     const matching = adjacentSegs.filter((s) => normAirway(a) === normAirway(s.airway));
-    if (!matching.length) {
-      add(a);
-      notes.push(`${a} no consta en el AIP desde ${row.point}`);
-    } else if (!matching.some((s) => s.direction === "out")) {
-      notes.push(`${a} solo en sentido de entrada al punto; no se usa en la salida`);
-    } else {
-      add(a);
-    }
+    if (!matching.length) notes.push(`${a} no consta en el AIP desde ${row.point}`);
+    else if (!matching.some((s) => s.direction === "out"))
+      notes.push(`${a} solo en sentido de entrada al punto`);
   }
   for (const k of kept) add(k);
 

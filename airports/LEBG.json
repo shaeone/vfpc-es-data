@@ -56,7 +56,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ALEPO publicado en RAD 3B (LE5271)"
             }
           ]
         },
@@ -95,7 +95,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ALEPO publicado en RAD 3B (LE5271)"
             }
           ]
         },
@@ -115,7 +115,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ALEPO publicado en RAD 3B (LE5271)"
             }
           ]
         },
@@ -135,7 +135,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ALEPO publicado en RAD 3B (LE5271)"
             }
           ]
         },
@@ -155,7 +155,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ALEPO publicado en RAD 3B (LE5271)"
             }
           ]
         },
@@ -175,7 +175,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ALEPO publicado en RAD 3B (LE5271)"
             }
           ]
         }
@@ -192,12 +192,13 @@
             "M299",
             "N864",
             "N976",
-            "P181"
+            "P181",
+            "P75"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. P75 solo en sentido de entrada al punto"
             }
           ]
         },
@@ -209,12 +210,13 @@
             "L14",
             "N864",
             "N976",
-            "P181"
+            "P181",
+            "P75"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. P75 solo en sentido de entrada al punto"
             }
           ]
         },
@@ -226,12 +228,13 @@
             "L14",
             "M299",
             "N976",
-            "P181"
+            "P181",
+            "P75"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. P75 solo en sentido de entrada al punto"
             }
           ]
         },
@@ -243,12 +246,13 @@
             "L14",
             "M299",
             "N864",
-            "P181"
+            "P181",
+            "P75"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. P75 solo en sentido de entrada al punto"
             }
           ]
         },
@@ -260,12 +264,13 @@
             "L14",
             "M299",
             "N864",
-            "N976"
+            "N976",
+            "P75"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. P75 solo en sentido de entrada al punto"
             }
           ]
         }

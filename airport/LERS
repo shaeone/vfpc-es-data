@@ -15,12 +15,13 @@
           "route": [
             "N863",
             "N725",
-            "T410"
+            "T410",
+            "T113"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T113 solo en sentido de entrada al punto"
             }
           ]
         },
@@ -46,12 +47,13 @@
           "route": [
             "N863",
             "N725",
-            "T410"
+            "T410",
+            "T113"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T113 solo en sentido de entrada al punto"
             }
           ]
         },
@@ -89,12 +91,13 @@
           "route": [
             "N863",
             "N725",
-            "T410"
+            "T410",
+            "T113"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T113 solo en sentido de entrada al punto"
             }
           ]
         },
@@ -135,12 +138,13 @@
           "route": [
             "N863",
             "N725",
-            "T410"
+            "T410",
+            "T113"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T113 solo en sentido de entrada al punto"
             }
           ]
         },
@@ -183,12 +187,13 @@
           "route": [
             "N863",
             "N725",
-            "T410"
+            "T410",
+            "T113"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T113 solo en sentido de entrada al punto"
             }
           ]
         },
@@ -199,12 +204,13 @@
           "route": [
             "N863",
             "N725",
-            "T410"
+            "T410",
+            "T113"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T113 solo en sentido de entrada al punto"
             }
           ]
         },
@@ -215,12 +221,13 @@
           "route": [
             "N725",
             "N863",
-            "T410"
+            "T410",
+            "T113"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T113 solo en sentido de entrada al punto"
             }
           ]
         }
@@ -258,14 +265,15 @@
             "Q700",
             "Z167",
             "Z174",
-            "EXMOR",
+            "N31",
             "MOSUN",
-            "FIFAH"
+            "FIFAH",
+            "EXMOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. quitado DCT MOSUN (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); quitado DCT FIFAH (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031)"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N31 solo en sentido de entrada al punto; DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031); DCT EXMOR publicado en RAD 3B (EG51043)"
             }
           ]
         },
@@ -299,12 +307,13 @@
             "Q700",
             "Z167",
             "Z174",
+            "N31",
             "EXMOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N985 no consta en el AIP desde BCN"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N985 no consta en el AIP desde BCN; N31 solo en sentido de entrada al punto; DCT EXMOR publicado en RAD 3B (EG51043)"
             }
           ]
         },
@@ -349,14 +358,15 @@
             "Q700",
             "Z167",
             "Z174",
-            "EXMOR",
+            "N31",
             "MOSUN",
-            "FIFAH"
+            "FIFAH",
+            "EXMOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. quitado DCT MOSUN (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); quitado DCT FIFAH (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031)"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N31 solo en sentido de entrada al punto; DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031); DCT EXMOR publicado en RAD 3B (EG51043)"
             }
           ]
         },
@@ -402,12 +412,13 @@
             "Q700",
             "Z167",
             "Z174",
+            "N31",
             "EXMOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N985 no consta en el AIP desde BCN"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N985 no consta en el AIP desde BCN; N31 solo en sentido de entrada al punto; DCT EXMOR publicado en RAD 3B (EG51043)"
             }
           ]
         },
@@ -455,14 +466,15 @@
             "Q700",
             "Z167",
             "Z174",
-            "EXMOR",
+            "N31",
             "MOSUN",
-            "FIFAH"
+            "FIFAH",
+            "EXMOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. quitado DCT MOSUN (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); quitado DCT FIFAH (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031)"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N31 solo en sentido de entrada al punto; DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031); DCT EXMOR publicado en RAD 3B (EG51043)"
             }
           ]
         },
@@ -511,12 +523,13 @@
             "Q700",
             "Z167",
             "Z174",
+            "N31",
             "EXMOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N985 no consta en el AIP desde BCN"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N985 no consta en el AIP desde BCN; N31 solo en sentido de entrada al punto; DCT EXMOR publicado en RAD 3B (EG51043)"
             }
           ]
         },
@@ -566,14 +579,15 @@
             "Q700",
             "Z167",
             "Z174",
-            "EXMOR",
+            "N31",
             "MOSUN",
-            "FIFAH"
+            "FIFAH",
+            "EXMOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. quitado DCT MOSUN (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); quitado DCT FIFAH (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031)"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N31 solo en sentido de entrada al punto; DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031); DCT EXMOR publicado en RAD 3B (EG51043)"
             }
           ]
         },
@@ -624,12 +638,13 @@
             "Q700",
             "Z167",
             "Z174",
+            "N31",
             "EXMOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N985 no consta en el AIP desde BCN"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N985 no consta en el AIP desde BCN; N31 solo en sentido de entrada al punto; DCT EXMOR publicado en RAD 3B (EG51043)"
             }
           ]
         },
@@ -647,14 +662,15 @@
             "Q700",
             "Z167",
             "Z174",
-            "EXMOR",
+            "N31",
             "MOSUN",
-            "FIFAH"
+            "FIFAH",
+            "EXMOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. quitado DCT MOSUN (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); quitado DCT FIFAH (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031)"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N31 solo en sentido de entrada al punto; DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031); DCT EXMOR publicado en RAD 3B (EG51043)"
             }
           ]
         },
@@ -673,12 +689,13 @@
             "Q700",
             "Z167",
             "Z174",
+            "N31",
             "EXMOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N985 no consta en el AIP desde BCN"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N985 no consta en el AIP desde BCN; N31 solo en sentido de entrada al punto; DCT EXMOR publicado en RAD 3B (EG51043)"
             }
           ]
         },
@@ -704,14 +721,15 @@
             "N975",
             "Z167",
             "Z174",
-            "EXMOR",
+            "N31",
             "MOSUN",
-            "FIFAH"
+            "FIFAH",
+            "EXMOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. quitado DCT MOSUN (LECBACC por debajo de FL245 tiene limite de DCT 0 NM: no se admite directo); quitado DCT FIFAH (LECBACC por debajo de FL245 tiene limite de DCT 0 NM: no se admite directo); DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031)"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N31 solo en sentido de entrada al punto; DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031); DCT EXMOR publicado en RAD 3B (EG51043)"
             }
           ]
         },
@@ -729,14 +747,15 @@
             "Q700",
             "Z167",
             "Z174",
-            "EXMOR",
+            "N31",
             "MOSUN",
-            "FIFAH"
+            "FIFAH",
+            "EXMOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. quitado DCT MOSUN (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); quitado DCT FIFAH (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031)"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N31 solo en sentido de entrada al punto; DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031); DCT EXMOR publicado en RAD 3B (EG51043)"
             }
           ]
         }
@@ -1056,12 +1075,14 @@
             "LEZG"
           ],
           "route": [
-            "N860"
+            "N860",
+            "N862",
+            "Y80"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N862 solo en sentido de entrada al punto; Y80 solo en sentido de entrada al punto"
             }
           ]
         }

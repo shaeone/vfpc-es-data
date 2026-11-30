@@ -18,7 +18,7 @@ EPAMA   EPAMA4E EPAMA4F dir=even   min=95    max=660   route="N856;N733" note="E
 # INSUB: N856 <- SURIB FL95-660 | N856 -> RONDU FL95-660
 INSUB   INSUB4E INSUB4F dir=odd    min=95    max=660   route="N856" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # KABRE: sin tramos de aerovia en el AIP
-KABRE   KABRE4E KABRE4R dir=even   min=60    max=245   dests=LEMH,LESL  route="ELTAN" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+KABRE   KABRE4E KABRE4R dir=even   min=60    max=245   dests=LEMH,LESL  route="ELTAN" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ELTAN publicado en RAD 3B (LE5180)"
 KABRE   KABRE4E KABRE4R dir=even   min=195   route="ELTAN;SOTAX" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOTAX (FRA: permitido por RAD 2B (LE2677, LE3150))"
 # LAMPA: sin tramos de aerovia en el AIP
 LAMPA   LAMPA4E LAMPA4F min=60    max=115   dests=LEPA,LESB  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

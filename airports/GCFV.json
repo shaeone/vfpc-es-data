@@ -10,13 +10,14 @@
           "max": 195,
           "route": [
             "G5",
+            "N871",
             "GLM",
             "AMLOK"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. G5 no consta en el AIP desde KORAL"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. G5 no consta en el AIP desde KORAL; N871 solo en sentido de entrada al punto; DCT GLM publicado en RAD 3B (GM5017); DCT AMLOK publicado en RAD 3B (GM5066)"
             }
           ]
         },
@@ -26,13 +27,14 @@
           "max": 460,
           "route": [
             "UG5",
+            "UN871",
             "GLM",
             "AMLOK"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UG5 no consta en el AIP desde KORAL"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UG5 no consta en el AIP desde KORAL; UN871 solo en sentido de entrada al punto; DCT GLM publicado en RAD 3B (GM5017); DCT AMLOK publicado en RAD 3B (GM5066)"
             }
           ]
         },
@@ -44,13 +46,14 @@
             "GMAD"
           ],
           "route": [
+            "N871",
             "AMLOK",
             "GLM"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N871 solo en sentido de entrada al punto; DCT GLM publicado en RAD 3B (GM5017)"
             }
           ]
         },
@@ -62,13 +65,14 @@
             "GMAG"
           ],
           "route": [
+            "N871",
             "GLM",
             "AMLOK"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N871 solo en sentido de entrada al punto; DCT AMLOK publicado en RAD 3B (GM5066)"
             }
           ]
         }
@@ -155,6 +159,7 @@
           "min": 195,
           "max": 305,
           "route": [
+            "N873",
             "LIMAL",
             "BEXAL",
             "NEVTU"
@@ -162,7 +167,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N873 solo en sentido de entrada al punto; DCT BEXAL publicado en RAD 3B (GM5019); DCT NEVTU publicado en RAD 3B (GM5040)"
             }
           ]
         },
@@ -171,6 +176,7 @@
           "min": 195,
           "max": 460,
           "route": [
+            "N873",
             "BEXAL",
             "NEVTU",
             "LIMAL"
@@ -178,7 +184,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N873 solo en sentido de entrada al punto; DCT LIMAL publicado en RAD 3B (GC5040)"
             }
           ]
         }
@@ -192,13 +198,14 @@
           "min": 195,
           "max": 460,
           "route": [
+            "N858",
             "NIDEB",
             "BAROK"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N858 solo en sentido de entrada al punto"
             }
           ]
         },
@@ -207,13 +214,14 @@
           "min": 195,
           "max": 460,
           "route": [
+            "UN858",
             "BAROK",
             "NIDEB"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UN858 solo en sentido de entrada al punto; DCT BAROK publicado en RAD 3B (GM5021); DCT NIDEB publicado en RAD 3B (GM5042)"
             }
           ]
         }

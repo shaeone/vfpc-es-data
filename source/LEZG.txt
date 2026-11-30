@@ -15,6 +15,6 @@ GRAUS   GRAUS1M GRAUS2H dir=even   route="M601;N860" note="ES: SID del AIP de EN
 # PONEN: N870 <- PISUS FL135-660 | N870 -> SEROX FL135-660 | T600 -> CASPE FL145-660
 PONEN   PONEN1B PONEN2A route="N870;T600" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # CMA: M176 <- EXEMU FL145-660 | M176 -> DISVU FL95-660 | T520 <- RUBEO FL145-660 | Z596 <- NEXAS FL95-660 | Z596 -> EDIMU FL95-660
-CMA     CMA2E CMA3D    dir=odd    route="M176;Z596" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+CMA     CMA2E CMA3D    dir=odd    route="M176;Z596;T520" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T520 solo en sentido de entrada al punto"
 # ALEPO: N10 <- NOLSA FL85-660 | N10 -> VASUM FL85-660 | N857 <- NOLSA FL85-660 | N857 -> VASUM FL85-660
-ALEPO   ALEPO2B        route="N10;N857;DGO" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ALEPO   ALEPO2B        route="N10;N857;DGO" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT DGO publicado en RAD 3B (LE5270)"

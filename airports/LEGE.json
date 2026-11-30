@@ -24,13 +24,14 @@
             "L16",
             "M984",
             "N975",
+            "T410",
             "KANIG",
             "MAK"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT KANIG es el tramo de N855"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T410 solo en sentido de entrada al punto; DCT KANIG es el tramo de N855; DCT MAK publicado en RAD 3B (GM5023)"
             }
           ]
         },
@@ -50,12 +51,13 @@
             "L16",
             "M984",
             "N975",
+            "T410",
             "MAK"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T410 solo en sentido de entrada al punto; DCT MAK publicado en RAD 3B (GM5023)"
             }
           ]
         },
@@ -73,12 +75,13 @@
             "M984",
             "N855",
             "N975",
+            "T410",
             "MAK"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T410 solo en sentido de entrada al punto; DCT MAK publicado en RAD 3B (GM5023)"
             }
           ]
         },
@@ -92,12 +95,13 @@
             "M984",
             "N855",
             "N975",
+            "T410",
             "MAK"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T410 solo en sentido de entrada al punto; DCT MAK publicado en RAD 3B (GM5023)"
             }
           ]
         },
@@ -111,12 +115,13 @@
             "L16",
             "M984",
             "N975",
+            "T410",
             "MAK"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T410 solo en sentido de entrada al punto; DCT MAK publicado en RAD 3B (GM5023)"
             }
           ]
         }
@@ -161,7 +166,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL publicado en RAD 3B (LE5275)"
             }
           ]
         },
@@ -186,7 +191,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL publicado en RAD 3B (LE5275)"
             }
           ]
         },
@@ -211,7 +216,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL publicado en RAD 3B (LE5275)"
             }
           ]
         },
@@ -227,7 +232,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL publicado en RAD 3B (LE5275)"
             }
           ]
         }
