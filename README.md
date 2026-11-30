@@ -9,7 +9,8 @@ servidor que se configura en `vfpc_config.json`:
 
 ```
 GET <base_url>version
-GET <base_url>airport?icao=LEMD
+GET <base_url>airport?icao=LEMD          (un aerodromo)
+GET <base_url>airport?icao=LEMD+LEBB    (varios, como los pide vFPC 3)
 ```
 
 El servidor oficial (`https://vfpcplugin.org/`) sólo publica aeródromos del
@@ -28,7 +29,7 @@ Reino Unido; `airport?icao=LEMD` devuelve HTTP 400. Por eso aquí se monta un
 | `airports/*.json` | JSON generado que consume el plugin |
 | `tools/vfpc-es.bat` | Lanzador con menu: generar, validar y publicar |
 | `tools/Publish-DataRepo.ps1` | Regenera, valida, vuelca el repo de datos aparte y hace commit + push allí |
-| `worker/worker.js` | Adaptador en Freebuff Sites: convierte `airport?icao=XXX` en `airport/XXX` |
+| `worker/worker.js` | Adaptador en Freebuff Sites: convierte `airport?icao=AAA+BBB` en `airports/AAA.json` + `airports/BBB.json` |
 | `tools/csv-to-airports.mjs` | Genera los JSON a partir de los CSV/TXT |
 | `tools/validate-data.mjs` | Valida los JSON contra el esquema que espera el plugin |
 | `tools/Fetch-AipSids.ps1` | Descarga las cartas SID del AIP de ENAIRE de un aeródromo |
@@ -162,9 +163,10 @@ El servidor sirve el mismo formato a las dos generaciones del plugin:
 - **vFPC 4.x** pide un aeródromo por llamada y acepta array u objeto.
 
 Por eso `/airport` devuelve siempre un array, también cuando sólo se pide un
-aeródromo. El worker de la nube atiende **un** ICAO por llamada; el servidor
-local además acepta varios separados por `+` (`?icao=LEMD+LEBL`), que es como
-los pide vFPC 3 cuando hay varios aeródromos activos.
+aeródromo. Tanto el worker de la nube como el servidor local aceptan varios
+ICAO separados por `+` (`?icao=LEMD+LEBB`), que es como los pide vFPC 3 cuando
+hay varios aeródromos activos; los que no existan se omiten y, si no queda
+ninguno, se devuelve 404.
 
 `version.json` anuncia `vfpc_version`/`min_version` **3.7.1.0** a propósito: son
 los datos locales de España, no hay actualizaciones que ofrecer y así el plugin

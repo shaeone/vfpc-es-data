@@ -1,10 +1,12 @@
 // Adaptador para el DLL vFPC 3.7.2.0 (UK), que pide siempre:
-//   GET {base_url}airport?icao=LEMD   y   GET {base_url}version
+//   GET {base_url}airport?icao=LEMD        (uno)
+//   GET {base_url}airport?icao=LEMD+LEBB   (varios, unidos por '+')
+//   GET {base_url}version
 // y NO lee airport_endpoint / version_endpoint del vfpc_config.json.
 //
-// Traduce esa query al fichero estatico del repo de datos (raw de GitHub):
-//   airport?icao=LEMD -> airports/LEMD.json
-//   version           -> version.json
+// Traduce esa query a los ficheros estaticos del repo de datos (raw de GitHub):
+//   airport?icao=LEMD+LEBB -> airports/LEMD.json + airports/LEBB.json
+//   version                -> version.json
 
 const UPSTREAM = 'https://raw.githubusercontent.com/shaeone/vfpc-es-data/main/';
 const CACHE_SECONDS = 60;
@@ -16,25 +18,7 @@ function jsonError(message, status) {
   });
 }
 
-async function proxyJson(path, wrapInArray) {
-  const upstream = await fetch(UPSTREAM + path, { cf: { cacheTtl: CACHE_SECONDS } });
-  if (!upstream.ok) return jsonError('not found', 404);
-
-  // El origen sirve application/octet-stream; el plugin no lo mira, pero asi
-  // curl y el navegador lo muestran como JSON.
-  const body = await upstream.text();
-  let parsed;
-  try {
-    parsed = JSON.parse(body);
-  } catch {
-    return jsonError('upstream returned unreadable data', 502);
-  }
-
-  // El DLL 3.7.2.0 espera un array raiz de aerodromos (formato de la API
-  // original). Los ficheros del repo son un objeto suelto, asi que se envuelve.
-  // /version NO se envuelve: el plugin busca vfpc_version en la raiz.
-  const payload = wrapInArray && !Array.isArray(parsed) ? [parsed] : parsed;
-
+function jsonBody(payload) {
   return new Response(JSON.stringify(payload), {
     status: 200,
     headers: {
@@ -42,6 +26,44 @@ async function proxyJson(path, wrapInArray) {
       'cache-control': `public, max-age=${CACHE_SECONDS}`,
     },
   });
+}
+
+// "LEMD+LEBB", "LEMD LEBB" o "LEMD,LEBB" -> ["LEMD", "LEBB"]
+function parseIcaos(raw) {
+  const codes = (raw || '')
+    .toUpperCase()
+    .split(/[^A-Z0-9]+/)
+    .filter((code) => /^[A-Z]{4}$/.test(code));
+  return [...new Set(codes)];
+}
+
+async function loadAirport(icao) {
+  const upstream = await fetch(UPSTREAM + 'airports/' + icao + '.json', {
+    cf: { cacheTtl: CACHE_SECONDS },
+  });
+  if (!upstream.ok) return null;
+  try {
+    const parsed = JSON.parse(await upstream.text());
+    // El DLL 3.7.2.0 espera un array raiz; los ficheros son un objeto suelto.
+    return Array.isArray(parsed) ? parsed[0] : parsed;
+  } catch {
+    return null;
+  }
+}
+
+async function proxyVersion() {
+  const upstream = await fetch(UPSTREAM + 'version.json', { cf: { cacheTtl: CACHE_SECONDS } });
+  if (!upstream.ok) return jsonError('not found', 404);
+
+  let parsed;
+  try {
+    parsed = JSON.parse(await upstream.text());
+  } catch {
+    return jsonError('upstream returned unreadable data', 502);
+  }
+
+  // /version NO se envuelve: el plugin busca vfpc_version en la raiz.
+  return jsonBody(parsed);
 }
 
 export default {
@@ -53,13 +75,17 @@ export default {
     }
 
     if (url.pathname === '/version') {
-      return proxyJson('version.json');
+      return proxyVersion();
     }
 
     if (url.pathname === '/airport' || url.pathname === '/airport/') {
-      const icao = (url.searchParams.get('icao') || '').trim().toUpperCase();
-      if (!/^[A-Z]{4}$/.test(icao)) return jsonError('icao must be 4 letters', 400);
-      return proxyJson('airports/' + icao + '.json', true);
+      const icaos = parseIcaos(url.searchParams.get('icao'));
+      if (!icaos.length) return jsonError('icao must be 4 letters', 400);
+
+      const airports = (await Promise.all(icaos.map(loadAirport))).filter(Boolean);
+      if (!airports.length) return jsonError('not found', 404);
+
+      return jsonBody(airports);
     }
 
     return jsonError('not found', 404);
