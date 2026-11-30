@@ -145,6 +145,31 @@ function readExternalSegments(path) {
 const { extra: externalSegments, extraCoords } = readExternalSegments(enr.path);
 for (const [ident, pos] of extraCoords) coords.set(ident, pos);
 
+/** Continuaciones en el limite del FIR que el AIP espanol no publica. Los
+ *  puntos y niveles salen de earth_awy.dat (X-Plane): KORAL -> SONSO es el
+ *  tramo UG5-UN871, e ISTER -> LUNOR el N851. Solo se anaden si el AIP sigue
+ *  terminando la aerovia en el punto de frontera. */
+const BOUNDARY_CONTINUATIONS = [
+  { from: "KORAL", airway: "N871", to: "SONSO", lat: 30.012222, lon: -12.101944, minFL: 245, maxFL: 460 },
+  { from: "ISTER", airway: "N851", to: "LUNOR", lat: 40.385, lon: 5.396667, minFL: 195, maxFL: 460 },
+];
+for (const c of BOUNDARY_CONTINUATIONS) {
+  const endsAt = enr.segments.some(
+    (s) => s.to === c.from && normAirway(s.airway) === normAirway(c.airway)
+  );
+  if (!endsAt) continue;
+  if (!coords.has(c.to)) coords.set(c.to, [c.lat, c.lon]);
+  externalSegments.push({
+    airway: c.airway,
+    from: c.from,
+    to: c.to,
+    minFL: c.minFL,
+    maxFL: c.maxFL,
+    lengthNM: null,
+    external: true,
+  });
+}
+
 /** tramos contiguos a un punto, en cualquiera de los dos sentidos: el
  *  RouteSegment solo guarda un orden, no el sentido de la aerovia */
 const adjSegs = new Map();

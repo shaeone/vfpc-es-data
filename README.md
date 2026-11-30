@@ -110,6 +110,10 @@ aparecen a partir de **zoom 8**. Los directos no llevan etiqueta.
 añade igualmente. El AIP cita `LAY` (Laayoune) y `DKH` (Dakhla) en sus tramos
 sin bloque de punto; el generador recupera su posición del `posList` del
 `RouteSegment` y los dibuja como fijos exteriores.
+- En los puntos de frontera donde el AIP termina la aerovía, se añade el
+siguiente punto exterior aunque el AIP no publique el tramo: `KORAL → SONSO`
+(`N871`/`UG5`) e `ISTER → LUNOR` (`N851`), con posiciones y niveles de
+`earth_awy.dat` (X-Plane).
 - Lo que no se puede dibujar se avisa en el panel: puntos sin posición, fijos
 sin posición y aerovías que no están en el En-route de España.
 - Filtros: aeródromo, paridad, rango de FL, prefijo de destino y punto.
