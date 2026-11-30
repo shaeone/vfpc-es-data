@@ -2,19 +2,27 @@
 # Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
 # Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
 # route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
-# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# note="-" = sin aviso: lo que publica el RAD se cumple tal cual y el plugin da OK.
+# note="..." solo para observaciones del RAD (limites de nivel, FRA, cruce de frontera).
 # Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # AGIDO: M192 <- ROLAS FL105-660 | M192 -> AMR FL105-660
-AGIDO   AGIDO1A AGIDO1B AGIDO1X AGIDO2S AGIDO2T dir=even   min=105   max=660   route="M192;ROLAS" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ROLAS (FRA: permitido por RAD 2B (LE2047, LE3076))"
+AGIDO   AGIDO1A AGIDO1B AGIDO1X AGIDO2S AGIDO2T dir=even   min=105   max=245   route="M192" note="-"
+AGIDO   AGIDO1A AGIDO1B AGIDO1X AGIDO2S AGIDO2T dir=even   min=245   route="M192;ROLAS" note="-"
 # DOSEK: N860 -> AMR FL95-660 | N860 <- RESTU FL95-660
-DOSEK   DOSEK2A DOSEK2B DOSEK2S DOSEK2T DOSEK2Y dir=even   min=95    max=660   route="N860;RESTU" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT RESTU (FRA: permitido por RAD 2B (LE2317, LE3046))"
+DOSEK   DOSEK2A DOSEK2B DOSEK2S DOSEK2T DOSEK2Y dir=even   min=95    max=245   route="N860" note="-"
+DOSEK   DOSEK2A DOSEK2B DOSEK2S DOSEK2T DOSEK2Y dir=even   min=245   route="N860;RESTU" note="-"
 # ESILA: N865 <- AMR FL105-660 | N865 -> TENZE FL105-660
-ESILA   ESILA2A ESILA2B ESILA2E ESILA2X ESILA3S ESILA3T ESILA3V dir=even   min=135   max=660   route="N865;UNTOS" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT UNTOS (FRA: permitido por RAD 2B (LE2370, LE3226))"
+ESILA   ESILA2A ESILA2B ESILA2E ESILA2X ESILA3S ESILA3T ESILA3V dir=even   min=135   max=245   route="N865" note="-"
+ESILA   ESILA2A ESILA2B ESILA2E ESILA2X ESILA3S ESILA3T ESILA3V dir=even   min=245   route="N865;UNTOS" note="-"
 # KUNEN: L112 -> AMR FL105-660 | L112 <- NESDA FL105-660
-KUNEN   KUNEN1A KUNEN1E KUNEN2B KUNEN2S KUNEN2T min=105   max=660   route="L112;NESDA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT NESDA (FRA: permitido por RAD 2B (LE2710, LE2881))"
+KUNEN   KUNEN1A KUNEN1E KUNEN2B KUNEN2S KUNEN2T min=105   max=245   route="L112" note="-"
+KUNEN   KUNEN1A KUNEN1E KUNEN2B KUNEN2S KUNEN2T min=245   route="L112;NESDA" note="-"
 # RISPO: M143 -> AMR FL95-660 | M143 <- TOSGA FL95-660
-RISPO   RISPO1A RISPO1B RISPO1X RISPO1Y RISPO2S RISPO2T dir=even   min=95    max=660   route="M143;TOSGA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT TOSGA (FRA: permitido por RAD 2B (LE3065, LE3198))"
+RISPO   RISPO1A RISPO1B RISPO1X RISPO1Y RISPO2S RISPO2T dir=even   min=95    max=245   route="M143" note="-"
+RISPO   RISPO1A RISPO1B RISPO1X RISPO1Y RISPO2S RISPO2T dir=even   min=245   route="M143;TOSGA" note="-"
 # VADAT: N860 -> GONZA FL95-660 | N860 <- AMR FL95-660
-VADAT   VADAT1T VADAT2A VADAT2B VADAT2S dir=odd    min=95    max=660   route="N860;GONZA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT GONZA publicado en RAD 3B (LE5282)"
+VADAT   VADAT1T VADAT2A VADAT2B VADAT2S dir=odd    min=95    max=145   route="N860" note="-"
+VADAT   VADAT1T VADAT2A VADAT2B VADAT2S dir=odd    min=145   max=245   route="GONZA;N860" note="-"
+VADAT   VADAT1T VADAT2A VADAT2B VADAT2S dir=odd    min=245   route="N860" note="-"

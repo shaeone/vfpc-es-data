@@ -76,20 +76,36 @@ const EXTERNAL_FIXES = [
   { ident: "DKH", name: "Dakhla", lat: 23.744844, lon: -15.919839 },
 ];
 
-/** Destinos de directos del RAD que quedan fuera del espacio aereo espanol y
- *  que el AIP no publica como punto propio. Se anaden para poder dibujar el
- *  directo hasta su destino. NEVTU y NIDEB salen del AIP de Marruecos (ENR
- *  4.4); LAVPA, del AIP de Portugal (ENR 4.4); el resto, de earth_fix.dat y
- *  earth_nav.dat (X-Plane). */
+/** Puntos de salida y destinos de directos que el AIP En-route espanol no
+ *  publica como punto propio, para poder dibujarlos. Cada coordenada lleva su
+ *  fuente: AIP de Portugal (LP ENR 4.4), AIP de Francia (FR ENR 4.4), AIP del
+ *  Reino Unido (EG ENR 4.4), AIP de Espana (LE ENR 4.4), AIP de Marruecos
+ *  (ENR 4.4) o earth_nav.dat de X-Plane para los VOR. */
 const RAD_EXTERNAL_FIXES = [
-  { ident: "AMLOK", lat: 29.816667, lon: -10.0225 },
-  { ident: "GLM", lat: 29.014444, lon: -10.065 },
-  { ident: "BEXAL", lat: 35.966667, lon: -11.448333 },
-  { ident: "NEVTU", lat: 32.978611, lon: -13.244722 },
-  { ident: "NIDEB", lat: 32.963333, lon: -11.992222 },
-  { ident: "BAROK", lat: 35.966667, lon: -10.023333 },
-  { ident: "LAVPA", lat: 41.003333, lon: -9.129444 },
-  { ident: "AKUDA", lat: 35.966667, lon: -8.95 },
+  { ident: "AMLOK", lat: 29.816667, lon: -10.0225 }, // AIP Marruecos ENR 4.4
+  { ident: "GLM", lat: 29.014444, lon: -10.065 }, // AIP Marruecos ENR 4.4
+  { ident: "BEXAL", lat: 35.966667, lon: -11.448333 }, // AIP Marruecos ENR 4.4
+  { ident: "NEVTU", lat: 32.978611, lon: -13.244722 }, // AIP Marruecos ENR 4.4
+  { ident: "NIDEB", lat: 32.963333, lon: -11.992222 }, // AIP Marruecos ENR 4.4
+  { ident: "BAROK", lat: 35.966667, lon: -10.023333 }, // AIP Marruecos ENR 4.4
+  { ident: "AKUDA", lat: 35.966667, lon: -8.95 }, // AIP Marruecos ENR 4.4
+  { ident: "LAVPA", lat: 41.003333, lon: -9.129444 }, // AIP Portugal ENR 4.4
+  // Frontera Lisboa / Santa Maria que usa el RAD para los directos de LECO,
+  // LEST y LEVX (LP ENR 4.4, FL055-FL660, ODD/EVEN).
+  { ident: "GUNTI", lat: 39.0, lon: -15.0 },
+  { ident: "KOMUT", lat: 38.0, lon: -15.0 },
+  { ident: "LUTAK", lat: 37.0, lon: -15.0 },
+  { ident: "SONSO", lat: 30.012222, lon: -12.101944 }, // frontera Canarias / Casablanca
+  // Destinos al norte: BISKA es un punto del AIP espanol que el data set
+  // En-route no posiciona; MOSUN, FIFAH y EXMOR son del AIP del Reino Unido
+  // (EG ENR 4.4); VAVIX y BTZ, del AIP de Francia (FR ENR 4.4).
+  { ident: "BISKA", lat: 43.683333, lon: -2.813789 },
+  { ident: "MOSUN", lat: 51.893803, lon: -2.436136 },
+  { ident: "FIFAH", lat: 51.880142, lon: -4.259444 },
+  { ident: "EXMOR", lat: 51.178544, lon: -3.359753 },
+  { ident: "VAVIX", lat: 44.277778, lon: -0.694083 },
+  { ident: "BTZ", lat: 43.466639, lon: -1.510278 }, // VOR Biarritz (earth_nav.dat)
+  { ident: "MAK", lat: 50.964722, lon: 3.496111 }, // NDB Mackel (earth_nav.dat)
 ];
 for (const f of RAD_EXTERNAL_FIXES) {
   if (!coords.has(f.ident)) coords.set(f.ident, [f.lat, f.lon]);
@@ -164,12 +180,35 @@ function readExternalSegments(path) {
 const { extra: externalSegments, extraCoords } = readExternalSegments(enr.path);
 for (const [ident, pos] of extraCoords) coords.set(ident, pos);
 
+/** Aerovia que declara cada punto de salida en `airports/*.json` (cache). */
+let declaresCache = null;
+function airportDeclares(point, token) {
+  if (!declaresCache) {
+    declaresCache = new Map();
+    for (const file of readdirSync(AIRPORTS_DIR).filter((f) => /^[A-Z]{4}\.json$/.test(f))) {
+      const json = JSON.parse(readFileSync(join(AIRPORTS_DIR, file), "utf8"));
+      for (const sid of json.sids ?? []) {
+        const set = declaresCache.get(sid.point) ?? new Set();
+        for (const c of sid.constraints ?? []) {
+          for (const alt of c.route ?? []) {
+            for (const t of alt.split(/\s+/).filter(Boolean)) set.add(t);
+          }
+        }
+        declaresCache.set(sid.point, set);
+      }
+    }
+  }
+  return declaresCache.get(point)?.has(token) ?? false;
+}
+
 /** Continuaciones en el limite del FIR que el AIP espanol no publica. Los
- *  puntos y niveles salen de earth_awy.dat (X-Plane): KORAL -> SONSO es el
- *  tramo UG5-UN871, e ISTER -> LUNOR el N851. Solo se anaden si el AIP sigue
- *  terminando la aerovia en el punto de frontera. */
+ *  puntos, designadores y niveles salen de earth_awy.dat (X-Plane):
+ *  KORAL -> SONSO es el tramo UG5 (bajo, G5), e ISTER -> LUNOR el N851. Solo se
+ *  anaden si el AIP sigue terminando la aerovia en el punto de frontera o si el
+ *  punto de salida la declara (UG5 no esta en el En-route espanol). */
 const BOUNDARY_CONTINUATIONS = [
-  { from: "KORAL", airway: "N871", to: "SONSO", lat: 30.012222, lon: -12.101944, minFL: 245, maxFL: 460 },
+  { from: "KORAL", airway: "G5", to: "SONSO", lat: 30.012222, lon: -12.101944, minFL: 100, maxFL: 195 },
+  { from: "KORAL", airway: "UG5", to: "SONSO", lat: 30.012222, lon: -12.101944, minFL: 195, maxFL: 460 },
   { from: "NARBO", airway: "N726", to: "PESUL", lat: 40.881944, lon: -8.115, minFL: 195, maxFL: 460 },
   { from: "ISTER", airway: "N851", to: "LUNOR", lat: 40.385, lon: 5.396667, minFL: 195, maxFL: 460 },
 ];
@@ -177,7 +216,10 @@ for (const c of BOUNDARY_CONTINUATIONS) {
   const endsAt = enr.segments.some(
     (s) => s.to === c.from && normAirway(s.airway) === normAirway(c.airway)
   );
-  if (!endsAt) continue;
+  // UG5/G5 no existen en el En-route espanol: el tramo se anade igual porque
+  // el punto de salida los declara y el RAD confirma la continuacion.
+  const declared = airportDeclares(c.from, c.airway);
+  if (!endsAt && !declared) continue;
   if (!coords.has(c.to)) coords.set(c.to, [c.lat, c.lon]);
   externalSegments.push({
     airway: c.airway,
@@ -275,6 +317,7 @@ function outgoing(point, constraints, arp) {
       const tokens = alt.split(/\s+/).filter(Boolean);
       if (tokens.length !== 1) continue; // secuencias completas: no se dibujan
       const t = tokens[0];
+      if (t === "DCT") continue; // token suelto: no es un fijo
       if (AIRWAY_RE.test(t)) {
         // el designador exacto manda; UL2 solo si no hay L2 en el punto
         let cands = segs.filter((s) => s.airway === t);

@@ -10,12 +10,6 @@
           "max": 195,
           "route": [
             "BERUX"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         },
         {
@@ -26,33 +20,17 @@
             "BERUX",
             "PETEK",
             "RIPEL"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         },
         {
           "dir": "EVEN",
           "min": 245,
-          "max": 660,
           "route": [
-            "BERUX",
             "HIDRA",
             "KOPAS",
             "MUDOS",
             "PASAS",
-            "PETEK",
-            "PITAX",
-            "RIPEL"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT HIDRA (FRA: permitido por RAD 2B (LE2889, LE2649)); DCT KOPAS (FRA: permitido por RAD 2B (LE2889, LE2693)); DCT MUDOS (FRA: permitido por RAD 2B (LE2889, LE2847)); DCT PASAS (FRA: permitido por RAD 2B (LE2889, LE2968)); DCT PITAX (FRA: permitido por RAD 2B (LE2889, LE3006))"
-            }
+            "PITAX"
           ]
         }
       ]
@@ -63,16 +41,10 @@
         {
           "dir": "EVEN",
           "min": 165,
-          "max": 660,
+          "max": 245,
           "route": [
-            "DIXIS",
-            "ADVAT"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
+            "ADVAT",
+            "DIXIS"
           ]
         }
       ]
@@ -84,12 +56,6 @@
           "dir": "EVEN",
           "route": [
             "N728"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -101,12 +67,6 @@
           "dir": "EVEN",
           "route": [
             "P600"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -118,12 +78,6 @@
           "dir": "EVEN",
           "route": [
             "M190"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -135,12 +89,6 @@
           "dir": "EVEN",
           "route": [
             "N725"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -153,12 +101,6 @@
           "route": [
             "T3",
             "Z406"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -167,16 +109,7 @@
       "point": "NARBO",
       "constraints": [
         {
-          "dir": "ODD",
-          "route": [
-            "N726"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N726 solo en sentido de entrada al punto"
-            }
-          ]
+          "dir": "ODD"
         }
       ]
     },
@@ -191,32 +124,19 @@
             "GUNTI",
             "KOMUT",
             "LUTAK"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         },
         {
           "dir": "ODD",
           "min": 245,
-          "max": 660,
           "route": [
+            "ADVAT",
             "GUNTI",
             "KOMUT",
-            "LUTAK",
             "KORUL",
             "LOTEE",
-            "SOSOV",
-            "ADVAT"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT KORUL (FRA: permitido por RAD 2B (LE2274, LE2703)); DCT LOTEE (FRA: permitido por RAD 2B (LE2274, LE2747)); DCT SOSOV (FRA: permitido por RAD 2B (LE2274, LE3149)); DCT ADVAT (FRA: permitido por RAD 2B (LE2274, LE2036))"
-            }
+            "LUTAK",
+            "SOSOV"
           ]
         }
       ]
@@ -226,112 +146,39 @@
       "constraints": [
         {
           "min": 115,
-          "max": 245,
+          "max": 195,
           "route": [
             "N725",
             "N726",
             "N728",
             "N733",
-            "P600",
-            "M190",
+            "P600"
+          ]
+        },
+        {
+          "min": 195,
+          "max": 245,
+          "route": [
             "MUDOS",
+            "N725",
+            "N726",
+            "N728",
+            "N733",
+            "P600",
             "PETEK",
             "RETEN",
             "RIPEL"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
-            }
           ]
         },
         {
           "min": 95,
-          "max": 245,
+          "max": 195,
           "route": [
-            "N726",
-            "N725",
-            "N728",
-            "N733",
-            "P600",
-            "M190",
-            "MUDOS",
-            "PETEK",
-            "RETEN",
-            "RIPEL"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
-            }
-          ]
-        },
-        {
-          "min": 95,
-          "max": 245,
-          "route": [
-            "N728",
-            "N725",
-            "N726",
-            "N733",
-            "P600",
-            "M190",
-            "MUDOS",
-            "PETEK",
-            "RETEN",
-            "RIPEL"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
-            }
-          ]
-        },
-        {
-          "min": 95,
-          "max": 245,
-          "route": [
-            "N733",
-            "N725",
-            "N726",
-            "N728",
-            "P600",
-            "M190",
-            "MUDOS",
-            "PETEK",
-            "RETEN",
-            "RIPEL"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
-            }
-          ]
-        },
-        {
-          "min": 95,
-          "max": 245,
-          "route": [
-            "P600",
             "N725",
             "N726",
             "N728",
             "N733",
-            "M190",
-            "MUDOS",
-            "PETEK",
-            "RETEN",
-            "RIPEL"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
-            }
+            "P600"
           ]
         }
       ]

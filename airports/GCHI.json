@@ -9,12 +9,6 @@
           "min": 60,
           "dests": [
             "GCLA"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -27,12 +21,6 @@
           "min": 60,
           "dests": [
             "GCFV"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -45,12 +33,6 @@
           "min": 60,
           "dests": [
             "GCRR"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -64,12 +46,6 @@
           "dests": [
             "GCLP",
             "GCTS"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -79,13 +55,7 @@
       "constraints": [
         {
           "dir": "ODD",
-          "min": 60,
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
-          ]
+          "min": 60
         }
       ]
     },
@@ -99,15 +69,7 @@
             "GCXO"
           ],
           "route": [
-            "N728",
-            "N602",
-            "T274"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N602 solo en sentido de entrada al punto; T274 solo en sentido de entrada al punto"
-            }
+            "N728"
           ]
         }
       ]
@@ -123,12 +85,6 @@
           ],
           "route": [
             "T770"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -136,40 +92,19 @@
     {
       "point": "BOXCO",
       "constraints": [
-        {
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
-          ]
-        }
+        {}
       ]
     },
     {
       "point": "ESIQE",
       "constraints": [
-        {
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
-          ]
-        }
+        {}
       ]
     },
     {
       "point": "NASOL",
       "constraints": [
-        {
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
-          ]
-        }
+        {}
       ]
     }
   ]

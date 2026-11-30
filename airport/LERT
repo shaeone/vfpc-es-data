@@ -11,12 +11,6 @@
             "N10",
             "N857",
             "Z230"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
-            }
           ]
         }
       ]
@@ -29,12 +23,6 @@
           "route": [
             "N747",
             "N871"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
-            }
           ]
         }
       ]
@@ -47,14 +35,7 @@
           "route": [
             "M445",
             "M985",
-            "N869",
-            "N864"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. N864 solo en sentido de entrada al punto"
-            }
+            "N869"
           ]
         }
       ]
@@ -73,12 +54,6 @@
             "N851",
             "N869",
             "Z901"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
-            }
           ]
         }
       ]
@@ -89,12 +64,6 @@
         {
           "route": [
             "N747"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
-            }
           ]
         }
       ]

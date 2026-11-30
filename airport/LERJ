@@ -9,12 +9,6 @@
           "route": [
             "N976",
             "T430"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -26,12 +20,6 @@
           "dir": "EVEN",
           "route": [
             "L866"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -45,12 +33,6 @@
             "N10",
             "N857",
             "Q210"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -59,6 +41,7 @@
       "point": "DGO",
       "constraints": [
         {
+          "max": 155,
           "route": [
             "L176",
             "L866",
@@ -66,14 +49,33 @@
             "N858",
             "N867",
             "N976",
-            "T429",
-            "ALEPO"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ALEPO publicado en RAD 3B (LE5271)"
-            }
+            "T429"
+          ]
+        },
+        {
+          "min": 155,
+          "max": 245,
+          "route": [
+            "ALEPO",
+            "L176",
+            "L866",
+            "N725",
+            "N858",
+            "N867",
+            "N976",
+            "T429"
+          ]
+        },
+        {
+          "min": 245,
+          "route": [
+            "L176",
+            "L866",
+            "N725",
+            "N858",
+            "N867",
+            "N976",
+            "T429"
           ]
         }
       ]

@@ -9,12 +9,6 @@
           "min": 70,
           "dests": [
             "GCLA"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -28,32 +22,19 @@
           "max": 195,
           "route": [
             "B18",
-            "Q142",
+            "LAVPA",
             "N729",
             "N981",
-            "LAVPA"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. B18 no consta en el AIP desde BIMBO; Q142 no consta en el AIP desde BIMBO; DCT LAVPA publicado en RAD 3B (LP5030)"
-            }
+            "Q142"
           ]
         },
         {
           "dir": "EVEN",
           "min": 95,
-          "max": 660,
           "route": [
+            "LAVPA",
             "N729",
-            "N981",
-            "LAVPA"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT LAVPA publicado en RAD 3B (LP5030)"
-            }
+            "N981"
           ]
         },
         {
@@ -61,34 +42,22 @@
           "min": 195,
           "max": 245,
           "route": [
-            "UN981",
-            "UN745",
-            "UZ9",
+            "LAVPA",
             "UN729",
-            "LAVPA"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UN745 no consta en el AIP desde BIMBO; UZ9 no consta en el AIP desde BIMBO; DCT LAVPA publicado en RAD 3B (LP5030)"
-            }
+            "UN745",
+            "UN981",
+            "UZ9"
           ]
         },
         {
           "dir": "EVEN",
           "min": 195,
           "route": [
-            "Q206",
-            "UQ142",
+            "LAVPA",
             "N729",
             "N981",
-            "LAVPA"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. Q206 no consta en el AIP desde BIMBO; UQ142 no consta en el AIP desde BIMBO; DCT LAVPA publicado en RAD 3B (LP5030)"
-            }
+            "Q206",
+            "UQ142"
           ]
         }
       ]
@@ -99,6 +68,7 @@
         {
           "dir": "ODD",
           "min": 60,
+          "max": 195,
           "dests": [
             "GCFV"
           ],
@@ -109,81 +79,111 @@
             "N871",
             "N873",
             "Q279",
-            "T274",
-            "Z526",
-            "BIPET"
+            "T274"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 195,
+          "max": 305,
+          "dests": [
+            "GCFV"
           ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. Z526 solo en sentido de entrada al punto; DCT BIPET publicado en RAD 3B (GC5017)"
-            }
+          "route": [
+            "BIPET",
+            "M660",
+            "N729",
+            "N858",
+            "N871",
+            "N873",
+            "Q279",
+            "T274"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 305,
+          "dests": [
+            "GCFV"
+          ],
+          "route": [
+            "M660",
+            "N729",
+            "N858",
+            "N871",
+            "N873",
+            "Q279",
+            "T274"
           ]
         },
         {
           "dir": "ODD",
           "min": 105,
-          "max": 660,
+          "max": 195,
           "route": [
-            "N873",
             "M660",
             "N729",
             "N858",
             "N871",
+            "N873",
             "Q279",
-            "T274",
-            "Z526",
-            "BIPET"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. Z526 solo en sentido de entrada al punto; DCT BIPET publicado en RAD 3B (GC5017)"
-            }
+            "T274"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 195,
+          "max": 305,
+          "route": [
+            "BIPET",
+            "M660",
+            "N729",
+            "N858",
+            "N871",
+            "N873",
+            "Q279",
+            "T274"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 305,
+          "route": [
+            "M660",
+            "N729",
+            "N858",
+            "N871",
+            "N873",
+            "Q279",
+            "T274"
           ]
         },
         {
           "dir": "ODD",
           "min": 95,
-          "max": 660,
+          "max": 195,
           "route": [
-            "Q279",
             "M660",
             "N729",
             "N858",
             "N871",
             "N873",
-            "T274",
-            "Z526",
-            "BIPET"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. Z526 solo en sentido de entrada al punto; DCT BIPET publicado en RAD 3B (GC5017)"
-            }
+            "Q279",
+            "T274"
           ]
         },
         {
           "dir": "ODD",
           "min": 145,
-          "max": 660,
+          "max": 195,
           "route": [
-            "N729",
             "M660",
+            "N729",
             "N858",
             "N871",
             "N873",
             "Q279",
-            "T274",
-            "Z526",
-            "BIPET"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. Z526 solo en sentido de entrada al punto; DCT BIPET publicado en RAD 3B (GC5017)"
-            }
+            "T274"
           ]
         }
       ]
@@ -197,12 +197,6 @@
           "dests": [
             "GCLB",
             "GCLP"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -215,50 +209,54 @@
           "min": 195,
           "max": 305,
           "route": [
+            "ORVEK",
             "Y611",
-            "Z526",
-            "ORVEK"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
+            "Z526"
           ]
         },
         {
           "dir": "EVEN",
-          "min": 195,
-          "max": 660,
+          "min": 305,
           "route": [
-            "Y611",
-            "Z526",
             "ROSTA",
-            "ORVEK"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ROSTA (FRA: permitido por RAD 2B (LE2598, LE2551)); DCT ORVEK publicado en RAD 3B (GC5036)"
-            }
+            "Y611",
+            "Z526"
           ]
         },
         {
           "dir": "EVEN",
           "min": 70,
+          "max": 195,
           "dests": [
             "GCHI"
           ],
           "route": [
             "Y611",
-            "Z526",
-            "ORVEK"
+            "Z526"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 305,
+          "dests": [
+            "GCHI"
           ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ORVEK publicado en RAD 3B (GC5036)"
-            }
+          "route": [
+            "ORVEK",
+            "Y611",
+            "Z526"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 305,
+          "dests": [
+            "GCHI"
+          ],
+          "route": [
+            "Y611",
+            "Z526"
           ]
         }
       ]
@@ -271,14 +269,8 @@
           "min": 195,
           "max": 460,
           "route": [
-            "UN866",
-            "N602"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
+            "N602",
+            "UN866"
           ]
         }
       ]
@@ -291,16 +283,9 @@
           "min": 65,
           "max": 195,
           "route": [
+            "AMLOK",
             "G5",
-            "N871",
-            "GLM",
-            "AMLOK"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. G5 no consta en el AIP desde KORAL; N871 solo en sentido de entrada al punto; DCT GLM publicado en RAD 3B (GM5017); DCT AMLOK publicado en RAD 3B (GM5066)"
-            }
+            "GLM"
           ]
         },
         {
@@ -308,16 +293,9 @@
           "min": 195,
           "max": 460,
           "route": [
-            "UG5",
-            "UN871",
+            "AMLOK",
             "GLM",
-            "AMLOK"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UG5 no consta en el AIP desde KORAL; UN871 solo en sentido de entrada al punto; DCT GLM publicado en RAD 3B (GM5017); DCT AMLOK publicado en RAD 3B (GM5066)"
-            }
+            "UG5"
           ]
         },
         {
@@ -328,15 +306,8 @@
             "GMAD"
           ],
           "route": [
-            "N871",
             "AMLOK",
             "GLM"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N871 solo en sentido de entrada al punto; DCT GLM publicado en RAD 3B (GM5017)"
-            }
           ]
         },
         {
@@ -347,15 +318,8 @@
             "GMAG"
           ],
           "route": [
-            "N871",
-            "GLM",
-            "AMLOK"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N871 solo en sentido de entrada al punto; DCT AMLOK publicado en RAD 3B (GM5066)"
-            }
+            "AMLOK",
+            "GLM"
           ]
         }
       ]
@@ -368,12 +332,6 @@
           "min": 130,
           "dests": [
             "GCRR"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -386,33 +344,18 @@
           "min": 195,
           "max": 305,
           "route": [
-            "N873",
-            "LIMAL",
             "BEXAL",
+            "LIMAL",
             "NEVTU"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N873 solo en sentido de entrada al punto; DCT BEXAL publicado en RAD 3B (GM5019); DCT NEVTU publicado en RAD 3B (GM5040)"
-            }
           ]
         },
         {
           "dir": "EVEN",
-          "min": 195,
+          "min": 305,
           "max": 460,
           "route": [
-            "N873",
             "BEXAL",
-            "NEVTU",
-            "LIMAL"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N873 solo en sentido de entrada al punto; DCT LIMAL publicado en RAD 3B (GC5040)"
-            }
+            "NEVTU"
           ]
         }
       ]
@@ -422,13 +365,7 @@
       "constraints": [
         {
           "dir": "EVEN",
-          "min": 130,
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
-          ]
+          "min": 130
         }
       ]
     },
@@ -440,12 +377,6 @@
           "dests": [
             "GCTS",
             "GCGM"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -458,31 +389,8 @@
           "min": 195,
           "max": 460,
           "route": [
-            "N858",
-            "NIDEB",
-            "BAROK"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N858 solo en sentido de entrada al punto"
-            }
-          ]
-        },
-        {
-          "dir": "EVEN",
-          "min": 195,
-          "max": 460,
-          "route": [
-            "UN858",
             "BAROK",
             "NIDEB"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UN858 solo en sentido de entrada al punto; DCT BAROK publicado en RAD 3B (GM5021); DCT NIDEB publicado en RAD 3B (GM5042)"
-            }
           ]
         }
       ]
@@ -490,14 +398,7 @@
     {
       "point": "LALTO",
       "constraints": [
-        {
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
-          ]
-        }
+        {}
       ]
     }
   ]

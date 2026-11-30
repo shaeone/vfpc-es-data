@@ -2,11 +2,12 @@
 # Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
 # Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
 # route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
-# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# note="-" = sin aviso: lo que publica el RAD se cumple tal cual y el plugin da OK.
+# note="..." solo para observaciones del RAD (limites de nivel, FRA, cruce de frontera).
 # Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # VAB: sin tramos de aerovia en el AIP
-VAB     note="ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
+VAB     note="-"
 # YES: M143 -> TOSGA FL95-660 | M143 <- ANANA FL95-660 | M985 -> XEBAR FL95-660 | M985 <- MAMIS FL95-660 | N747 -> TOSTO FL145-660 | N747 <- BLN FL95-660
-YES     route="M143;M985;N747" note="ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
+YES     route="M143;M985;N747" note="-"

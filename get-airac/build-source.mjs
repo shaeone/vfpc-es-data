@@ -189,46 +189,37 @@ function fraDctRules(point) {
 }
 
 /**
- * Veredicto de un DCT (from -> to) a un nivel dado.
- * OK   : publicado en 3B, o permitido expresamente por las listas de 2B
- * WRN  : FRA sin restriccion publicada
- * ERR  : no permitido (bajo el limite FRA el DCT es 0 NM, o 2B lo excluye)
+ * Bandas de nivel en que el RAD permite el directo from -> to.
+ *
+ *  - RAD 3B: cada fila publicada da su banda [inferior, superior]. El directo
+ *    se admite exactamente dentro de esa banda, no fuera de ella.
+ *  - RAD 2B: si no esta en 3B, el directo solo se admite por encima del limite
+ *    FRA del ACC, y con las listas blancas de 2B en ambos sentidos.
+ *
+ * Devuelve { bands: [[lo, hi], ...], note } con note "" cuando el RAD publica
+ * el directo tal cual, o una observacion del RAD cuando depende de 2B.
  */
-function verdict(from, to, fl, acc, fraMinFL) {
-  const explicit = dctRowsFor(from).filter(
-    (r) =>
-      r.from === from &&
-      r.to === to &&
-      r.available &&
-      (r.minFL == null || fl >= r.minFL) &&
-      (r.maxFL == null || fl <= r.maxFL)
-  );
-  if (explicit.length) return { status: "OK", reason: `DCT publicado en RAD 3B (${explicit[0].id})` };
-
-  if (fl < fraMinFL) {
-    return { status: "ERR", reason: `${acc} por debajo de FL${fraMinFL} tiene limite de DCT 0 NM: no se admite directo` };
+function dctBands(from, to, acc, fraMinFL) {
+  const bands = [];
+  for (const r of dctRowsFor(from)) {
+    if (r.from !== from || r.to !== to || !r.available) continue;
+    bands.push([r.minFL ?? 0, r.maxFL ?? 660]);
   }
+  if (bands.length) return { bands, note: "" };
+
   const o = fraDctRules(from).out;
   const i = fraDctRules(to).in;
-  if (o.allowed === null && o.crossBorder) {
-    return { status: "WRN", reason: `RAD 2B (${o.ids.join(", ")}): desde ${from} solo se admite DCT en cruce de frontera` };
-  }
-  if (o.allowed && o.allowed.length === 0) {
-    return { status: "ERR", reason: `RAD 2B (${o.ids.join(", ")}): no se admite ningun DCT desde ${from}` };
-  }
-  if (o.allowed && !o.allowed.includes(to)) {
-    return { status: "ERR", reason: `RAD 2B (${o.ids.join(", ")}): desde ${from} solo se admite DCT hacia ${o.allowed.join(", ")}` };
-  }
-  if (i.allowed && !i.allowed.includes(from)) {
-    return {
-      status: "ERR",
-      reason: `RAD 2B (${i.ids.join(", ")}): hacia ${to} solo se admite DCT desde ${i.allowed.join(", ") || "ningun punto"}`,
-    };
-  }
-  if (o.allowed || i.allowed) {
-    return { status: "OK", reason: `FRA: permitido por RAD 2B (${[...o.ids, ...i.ids].join(", ")})` };
-  }
-  return { status: "WRN", reason: `FRA sin restriccion publicada en 2B para ${from}/${to}` };
+  const outOk = o.allowed ? o.allowed.includes(to) : o.crossBorder === true;
+  const inOk = i.allowed ? i.allowed.includes(from) : i.crossBorder === true;
+  if (!outOk || !inOk) return { bands: [], note: "" };
+
+  // El limite de nivel ya va en min/max de la fila, asi que no hace falta
+  // aviso: si el vuelo cumple la banda, el plugin da OK. Solo se anota lo que
+  // no se puede expresar con niveles: que el directo exige cruzar la frontera.
+  const note = o.allowed === null || i.allowed === null
+    ? `DCT ${to} solo en cruce de frontera (RAD 2B)`
+    : "";
+  return { bands: [[fraMinFL, 660]], note };
 }
 
 // ------------------------------------------------------------------ lectura
@@ -293,15 +284,6 @@ function buildRow(row, ctx, sidsFor) {
   const hi = row.max ?? 660;
   const adjacentSegs = segmentsFor(row.point);
   const outSegs = adjacentSegs.filter((s) => s.direction === "out");
-  const options = [];
-  const notes = [];
-  const taken = new Set();
-  const add = (v) => {
-    if (!taken.has(v)) {
-      taken.add(v);
-      options.push(v);
-    }
-  };
 
   // vFPC quita el punto de salida SID del principio de la ruta antes de
   // compararla, y descarta los tokens "DCT". Por eso cada alternativa se
@@ -309,7 +291,6 @@ function buildRow(row, ctx, sidsFor) {
   // nunca "GALAT N861" ni "DCT RODRA".
   const declaredAirways = [];
   const declaredDcts = [];
-  const kept = [];
   for (const alt of row.route) {
     const t = alt.split(/[ ]+/).filter(Boolean);
     if (!t.length) continue;
@@ -330,133 +311,131 @@ function buildRow(row, ctx, sidsFor) {
       declaredAirways.push(...t);
       continue;
     }
-    if (t.length === 1) {
-      declaredDcts.push(t[0]);
-      continue;
+    if (t.length === 1) declaredDcts.push(t[0]);
+  }
+
+  /** token -> { bands, note } */
+  const items = new Map();
+  const add = (token, bands, note = "") => {
+    const prev = items.get(token);
+    if (!prev) {
+      items.set(token, { bands: bands.map(([a, b]) => [a, b]), note });
+      return;
     }
-    kept.push(alt.trim());
-  }
+    for (const [a, b] of bands) prev.bands.push([a, b]);
+    if (!prev.note && note) prev.note = note;
+  };
+  const clip = (bands) =>
+    bands
+      .map(([a, b]) => [Math.max(a, lo), Math.min(b, hi)])
+      .filter(([a, b]) => b > a);
 
-  // 1) aerovias declaradas: se conservan siempre (pueden ser rutas de carta
-  //    SID o designadores que el XML En-route no publica). Si el AIP solo las
-  //    da de entrada al punto, se conservan pero se avisa; el caso de DEMOS
-  //    se corrige en su propia fila, quitando N728 y poniendo los directos.
+  // 1) aerovias declaradas. Se eliminan las que el AIP solo publica de entrada
+  //    al punto: no son continuaciones validas de una salida SID. Las que el
+  //    AIP no publica desde el punto (SID de carta, red vecina) se conservan.
   for (const a of declaredAirways) {
-    add(a);
     const matching = adjacentSegs.filter((s) => normAirway(a) === normAirway(s.airway));
-    if (!matching.length) notes.push(`${a} no consta en el AIP desde ${row.point}`);
-    else if (!matching.some((s) => s.direction === "out"))
-      notes.push(`${a} solo en sentido de entrada al punto`);
+    if (matching.length && !matching.some((s) => s.direction === "out")) continue;
+    add(a, [[lo, hi]]);
   }
-  for (const k of kept) add(k);
 
-  // 2) directos: se conservan los publicados/permitidos, los que en realidad
-  //    son una aerovia se convierten, y se quitan los que el RAD no admite
-  const probe = Math.min(Math.max(lo, fraMinFL), hi);
+  // 2) directos: se admite cada uno en la banda de niveles que publica el RAD
+  //    (3B) o, si no esta en 3B, por encima del limite FRA con las listas 2B.
+  //    Un directo que en realidad es el tramo de una aerovia se convierte.
   for (const target of declaredDcts) {
-    const v = verdict(row.point, target, probe, acc, fraMinFL);
-    if (v.status !== "ERR") {
-      add(target);
-      const same = outSegs.find((s) => s.to === target || s.from === target);
-      if (same) notes.push(`DCT ${target} es el tramo de ${same.airway}`);
-      else if (v.status === "WRN") notes.push(`DCT ${target} solo con aviso (${v.reason})`);
-      else if (v.reason.includes("2B")) notes.push(`DCT ${target} (${v.reason})`);
+    const { bands, note } = dctBands(row.point, target, acc, fraMinFL);
+    const kept = clip(bands);
+    if (kept.length) {
+      add(target, kept, note);
       continue;
     }
     const asAirway = outSegs.find((s) => s.to === target || s.from === target);
-    if (asAirway) {
-      add(asAirway.airway);
-      notes.push(`${target} no es directo: ${asAirway.airway} ${flBand(asAirway)}`);
-    } else {
-      notes.push(`quitado DCT ${target} (${v.reason})`);
-    }
+    if (asAirway) add(asAirway.airway, [[lo, hi]]);
   }
 
-  const knownAirways = () =>
-    new Set(
-      options
-        .map((o) => o.split(" ")[0])
-        .filter((v) => AIRWAY_RE.test(v))
-        .map((v) => normAirway(v))
-    );
-
-  // 2b) directos publicados en RAD 3B desde este punto y que no estaban
-  //     declarados en la fuente. Asi los puntos nuevos (DEMOS, RIVEM, NEXEP)
-  //     no se quedan sin las continuaciones que el RAD si permite.
-  const explicit = new Map();
+  // 3) directos publicados en RAD 3B desde este punto que la fuente no declara
+  //    (asi los puntos nuevos no se quedan sin sus continuaciones permitidas).
   for (const r of dctRowsFor(row.point)) {
     if (r.from !== row.point || !r.available) continue;
-    if (r.maxFL != null && r.maxFL <= lo) continue;
-    if (r.minFL != null && r.minFL >= hi) continue;
-    explicit.set(r.to, r.id);
-  }
-  for (const [target, id] of explicit) {
-    if (target === row.point || options.includes(target)) continue;
-    if (knownAirways().has(normAirway(target))) continue;
-    add(target);
-    notes.push(`DCT ${target} publicado en RAD 3B (${id})`);
+    if (r.to === row.point || items.has(r.to)) continue;
+    if (AIRWAY_RE.test(r.to)) continue;
+    const kept = clip([[r.minFL ?? 0, r.maxFL ?? 660]]);
+    if (kept.length) add(r.to, kept);
   }
 
-  // 3) aerovias publicadas en el AIP: solo las que salen del punto y caen
-  //    dentro de la banda de niveles de la fila. Las de solo entrada no son
-  //    continuaciones validas de una salida SID.
+  // 4) aerovias publicadas en el AIP: solo las que salen del punto y caen
+  //    dentro de la banda de niveles de la fila.
   const outInBand = outSegs.filter((s) => {
     const sMin = s.minFL ?? 0;
     const sMax = s.maxFL ?? 660;
     return sMax > lo && sMin < hi;
   });
   for (const s of outInBand) {
-    if (!knownAirways().has(normAirway(s.airway))) add(s.airway);
+    const dup = [...items.keys()].some((t) => normAirway(t) === normAirway(s.airway));
+    if (!dup) add(s.airway, [[Math.max(s.minFL ?? 0, lo), Math.min(s.maxFL ?? 660, hi)]]);
   }
 
-  const inOptions = new Set(
-    options.map((o) => normAirway(o.split(" ")[0])).filter((v) => v !== "DCT")
-  );
-  const undeclared = [
-    ...new Set(
-      outInBand
-        .filter((s) => !inOptions.has(normAirway(s.airway)))
-        .map((s) => `${s.airway}->${s.to} ${flBand(s)}`)
-    ),
-  ];
-  if (undeclared.length) notes.push(`AIP tambien (salida): ${undeclared.join(", ")}`);
+  // ---- trocear la fila por bandas de nivel: cada tramo lleva solo las rutas
+  //      que el RAD permite en esa banda, y note=- cuando no hay observaciones
+  const cuts = new Set([lo, hi]);
+  for (const it of items.values()) {
+    for (const [a, b] of it.bands) {
+      const s = Math.max(a, lo);
+      const e = Math.min(b, hi);
+      if (e > s) { cuts.add(s); cuts.add(e); }
+    }
+  }
+  const marks = [...cuts].sort((x, y) => x - y);
+  const segments = [];
+  for (let i = 0; i < marks.length - 1; i++) {
+    const a = marks[i];
+    const b = marks[i + 1];
+    const tokens = [...items]
+      .filter(([, it]) => it.bands.some(([x, y]) => x <= a && y >= b))
+      .map(([t]) => t)
+      .sort();
+    const notes = [...new Set(
+      [...items]
+        .filter(([t]) => tokens.includes(t))
+        .map(([, it]) => it.note)
+        .filter(Boolean)
+    )];
+    const last = segments[segments.length - 1];
+    if (last && last.route.join(";") === tokens.join(";") && last.notes.join(";") === notes.join(";")) {
+      last.max = b;
+    } else {
+      segments.push({ min: a, max: b, route: tokens, notes });
+    }
+  }
+  // fila sin ninguna continuacion admitida: se conserva la restriccion original
+  if (!segments.length) segments.push({ min: lo, max: hi, route: [], notes: [] });
 
   const sids = [...new Set([...row.sids, ...(sidsFor(row.point) ?? [])])].sort();
-  const base = ctx.hasSids
-    ? `ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD.`
-    : `ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID.`;
-  const note = notes.length ? `${base} ${notes.join("; ")}` : base;
-  return {
-    sids,
-    route: options,
-    constraint: {
-      ...(row.dir ? { dir: row.dir.toUpperCase() } : {}),
-      ...(row.min != null ? { min: row.min } : {}),
-      ...(row.max != null ? { max: row.max } : {}),
-      ...(row.dests.length ? { dests: row.dests } : {}),
-      ...(row.nodests.length ? { nodests: row.nodests } : {}),
-      ...(options.length ? { route: options } : {}),
-      alerts: [{ warn: true, note }],
-    },
+  const base = {
+    ...(row.dir ? { dir: row.dir.toUpperCase() } : {}),
+    ...(row.dests.length ? { dests: row.dests } : {}),
+    ...(row.nodests.length ? { nodests: row.nodests } : {}),
   };
+  return segments.map((seg) => ({
+    sids,
+    route: seg.route,
+    constraint: {
+      ...base,
+      ...(seg.min > 0 ? { min: seg.min } : {}),
+      ...(seg.max < 660 ? { max: seg.max } : {}),
+      ...(seg.route.length ? { route: seg.route } : {}),
+      // note "-" = lo que el RAD publica se cumple tal cual: el plugin da OK.
+      alerts: [{ warn: true, note: seg.notes.length ? seg.notes.join("; ") : "-" }],
+    },
+  }));
 }
 
 /** Filas para un punto de salida SID que no estaba en la fuente: una por
  *  tramo de aerovia saliente del AIP, con los niveles de ese tramo. */
-function rowsForNewPoint(point, sids, { knownAd }) {
+function rowsForNewPoint(point, sids) {
   const outSegs = segmentsFor(point).filter((s) => s.direction === "out");
-  const base = knownAd
-    ? "ES: punto de salida SID del AIP de ENAIRE; aerovias y niveles del AIP."
-    : "ES: aerodromo anadido desde el AIP de ENAIRE; punto de salida SID, aerovias y niveles del AIP.";
-  const tail = " Sin restricciones de destino publicadas.";
   if (!outSegs.length) {
-    return [
-      {
-        sids,
-        route: [],
-        constraint: { alerts: [{ warn: true, note: `${base} Sin tramos de aerovia en el AIP.${tail}` }] },
-      },
-    ];
+    return [{ sids, route: [], constraint: { alerts: [{ warn: true, note: "-" }] } }];
   }
   return outSegs.map((s) => ({
     sids,
@@ -465,7 +444,7 @@ function rowsForNewPoint(point, sids, { knownAd }) {
       ...(s.minFL != null ? { min: s.minFL } : {}),
       ...(s.maxFL != null ? { max: s.maxFL } : {}),
       route: [s.airway],
-      alerts: [{ warn: true, note: `${base} ${s.airway} hacia ${s.to} ${flBand(s)}.${tail}` }],
+      alerts: [{ warn: true, note: "-" }],
     },
   }));
 }
@@ -503,25 +482,44 @@ for (const ad of airports) {
   const existing = readSourceRows(ad);
   const knownAd = existing.length > 0;
 
-  const rows = existing.map((row) => ({ point: row.point, ...buildRow(row, ctx, sidsFor) }));
+  const rows = existing.flatMap((row) =>
+    buildRow(row, ctx, sidsFor).map((entry) => ({ point: row.point, ...entry }))
+  );
 
   // puntos de salida SID que faltaban en la fuente
   const present = new Set(existing.map((r) => r.point));
   const added = [];
   for (const [point, list] of [...sids.byExit].sort((a, b) => a[0].localeCompare(b[0]))) {
     if (present.has(point)) continue;
-    for (const entry of rowsForNewPoint(point, list, { knownAd })) {
+    for (const entry of rowsForNewPoint(point, list)) {
       rows.push({ point, ...entry });
       added.push(point);
     }
   }
 
-  // deduplicar filas identicas (mismo punto, restriccion y SID)
+  // deduplicar filas identicas (mismo punto, restriccion y SID). La ruta es un
+  // conjunto de alternativas, asi que el orden no cuenta: STG no necesita cinco
+  // filas iguales con las aerovias en distinto orden.
   const seen = new Set();
-  const kept = rows.filter((r) => {
-    const key = `${r.point}|${JSON.stringify(r.constraint)}|${r.sids.join(" ")}`;
+  let kept = rows.filter((r) => {
+    const route = [...(r.constraint.route ?? [])].sort().join(";");
+    const { route: _ignored, ...rest } = r.constraint;
+    const key = `${r.point}|${JSON.stringify(rest)}|${route}|${r.sids.join(" ")}`;
     if (seen.has(key)) return false;
     seen.add(key);
+    return true;
+  });
+
+  // una fila sin ninguna continuacion admitida solo aporta ruido: si el punto
+  // tiene otras filas con ruta, se tira. Si todas estan vacias, se conserva una
+  // para que el punto siga documentado.
+  const withRoute = new Set(kept.filter((r) => r.constraint.route?.length).map((r) => r.point));
+  const noRouteKept = new Set();
+  kept = kept.filter((r) => {
+    if (r.constraint.route?.length) return true;
+    if (withRoute.has(r.point)) return false;
+    if (noRouteKept.has(r.point)) return false;
+    noRouteKept.add(r.point);
     return true;
   });
 
@@ -544,7 +542,8 @@ for (const ad of airports) {
   lines.push(`# Fuentes: ${rad.cover} + ${enr.file} + AIP AD 2 cartas SID`);
   lines.push(`# Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."`);
   lines.push(`# route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.`);
-  lines.push(`# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.`);
+  lines.push(`# note="-" = sin aviso: lo que publica el RAD se cumple tal cual y el plugin da OK.`);
+  lines.push(`# note="..." solo para observaciones del RAD (limites de nivel, FRA, cruce de frontera).`);
   lines.push(`# Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.`);
   lines.push(`# Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.`);
   lines.push("");

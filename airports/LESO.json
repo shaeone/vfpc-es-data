@@ -6,15 +6,10 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "max": 195,
           "route": [
-            "VAVIX",
-            "URUNA"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT VAVIX publicado en RAD 3B (LF50121); DCT URUNA publicado en RAD 3B (LF50182)"
-            }
+            "URUNA",
+            "VAVIX"
           ]
         }
       ]
@@ -32,14 +27,7 @@
             "N857",
             "N976",
             "N995",
-            "P152",
-            "T424"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T424 solo en sentido de entrada al punto"
-            }
+            "P152"
           ]
         }
       ]
@@ -52,12 +40,6 @@
           "route": [
             "L176",
             "M601"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -73,14 +55,7 @@
             "N75",
             "N867",
             "P87",
-            "T429",
-            "M601"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M601 solo en sentido de entrada al punto"
-            }
+            "T429"
           ]
         }
       ]

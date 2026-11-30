@@ -2,34 +2,33 @@
 # Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
 # Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
 # route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
-# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# note="-" = sin aviso: lo que publica el RAD se cumple tal cual y el plugin da OK.
+# note="..." solo para observaciones del RAD (limites de nivel, FRA, cruce de frontera).
 # Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # NEXEP: sin tramos de aerovia en el AIP
-NEXEP   NEXEP1N NEXEP1U dir=even   min=165   max=195   route="BERUX" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-NEXEP   NEXEP1N NEXEP1U dir=even   min=195   max=245   route="BERUX;PETEK;RIPEL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-NEXEP   NEXEP1N NEXEP1U dir=even   min=245   max=660   route="BERUX;HIDRA;KOPAS;MUDOS;PASAS;PETEK;PITAX;RIPEL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT HIDRA (FRA: permitido por RAD 2B (LE2889, LE2649)); DCT KOPAS (FRA: permitido por RAD 2B (LE2889, LE2693)); DCT MUDOS (FRA: permitido por RAD 2B (LE2889, LE2847)); DCT PASAS (FRA: permitido por RAD 2B (LE2889, LE2968)); DCT PITAX (FRA: permitido por RAD 2B (LE2889, LE3006))"
+NEXEP   NEXEP1N NEXEP1U dir=even   min=165   max=195   route="BERUX" note="-"
+NEXEP   NEXEP1N NEXEP1U dir=even   min=195   max=245   route="BERUX;PETEK;RIPEL" note="-"
+NEXEP   NEXEP1N NEXEP1U dir=even   min=245   route="HIDRA;KOPAS;MUDOS;PASAS;PITAX" note="-"
 # RIVEM: sin tramos de aerovia en el AIP
-RIVEM   RIVEM1N RIVEM1U dir=even   min=165   max=660   route="DIXIS;ADVAT" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+RIVEM   RIVEM1N RIVEM1U dir=even   min=165   max=245   route="ADVAT;DIXIS" note="-"
 # KORAV: N728 <- KORUL FL95-245 | N728 -> STG FL95-245
-KORAV   KORAV1N KORAV1U dir=even   route="N728" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+KORAV   KORAV1N KORAV1U dir=even   route="N728" note="-"
 # MEGAT: P600 <- LOTEE FL95-245 | P600 -> STG FL95-245
-MEGAT   MEGAT1N MEGAT1U dir=even   route="P600" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MEGAT   MEGAT1N MEGAT1U dir=even   route="P600" note="-"
 # ROXER: M190 <- MASIP FL95-245 | M190 -> STG FL95-245
-ROXER   ROXER1N ROXER1U ROXER3E ROXER3F dir=even   route="M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ROXER   ROXER1N ROXER1U ROXER3E ROXER3F dir=even   route="M190" note="-"
 # LOMDA: N725 -> BISMU FL115-245 | N725 <- STG FL115-245
-LOMDA   LOMDA1N LOMDA1U LOMDA2E LOMDA3F dir=even   route="N725" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+LOMDA   LOMDA1N LOMDA1U LOMDA2E LOMDA3F dir=even   route="N725" note="-"
 # BEDAL: T3 -> ASPOR FL105-245 | T3 <- FINAM FL105-245 | Z406 -> RALUS FL105-245
-BEDAL   BEDAL1N BEDAL1U BEDAL2A BEDAL2B dir=even   route="T3;Z406" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BEDAL   BEDAL1N BEDAL1U BEDAL2A BEDAL2B dir=even   route="T3;Z406" note="-"
 # NARBO: N726 <- STG FL95-245
-NARBO   NARBO1N NARBO1U dir=odd    route="N726" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N726 solo en sentido de entrada al punto"
+NARBO   NARBO1N NARBO1U dir=odd    note="-"
 # DEMOS: N728 <- STG FL95-245
-DEMOS   DEMOS1N DEMOS1U dir=odd    min=55    max=245   route="GUNTI;KOMUT;LUTAK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-DEMOS   DEMOS1N DEMOS1U dir=odd    min=245   max=660   route="GUNTI;KOMUT;LUTAK;KORUL;LOTEE;SOSOV;ADVAT" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT KORUL (FRA: permitido por RAD 2B (LE2274, LE2703)); DCT LOTEE (FRA: permitido por RAD 2B (LE2274, LE2747)); DCT SOSOV (FRA: permitido por RAD 2B (LE2274, LE3149)); DCT ADVAT (FRA: permitido por RAD 2B (LE2274, LE2036))"
+DEMOS   DEMOS1N DEMOS1U dir=odd    min=55    max=245   route="GUNTI;KOMUT;LUTAK" note="-"
+DEMOS   DEMOS1N DEMOS1U dir=odd    min=245   route="ADVAT;GUNTI;KOMUT;KORUL;LOTEE;LUTAK;SOSOV" note="-"
 # STG: M190 <- ROXER FL95-245 | N725 -> LOMDA FL115-245 | N726 -> NARBO FL95-245 | N728 -> DEMOS FL95-245 | N728 <- KORAV FL95-245 | N733 -> ELTEP FL95-245 | P600 -> ASDEB FL95-245 | P600 <- MEGAT FL95-245
-STG     STG1N STG1U    min=115   max=245   route="N725;N726;N728;N733;P600;M190;MUDOS;PETEK;RETEN;RIPEL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
-STG     STG1N STG1U    min=95    max=245   route="N726;N725;N728;N733;P600;M190;MUDOS;PETEK;RETEN;RIPEL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
-STG     STG1N STG1U    min=95    max=245   route="N728;N725;N726;N733;P600;M190;MUDOS;PETEK;RETEN;RIPEL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
-STG     STG1N STG1U    min=95    max=245   route="N733;N725;N726;N728;P600;M190;MUDOS;PETEK;RETEN;RIPEL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
-STG     STG1N STG1U    min=95    max=245   route="P600;N725;N726;N728;N733;M190;MUDOS;PETEK;RETEN;RIPEL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M190 solo en sentido de entrada al punto; DCT MUDOS publicado en RAD 3B (LE5216); DCT PETEK publicado en RAD 3B (LE5218); DCT RETEN publicado en RAD 3B (LE5220); DCT RIPEL publicado en RAD 3B (LE5221)"
+STG     STG1N STG1U    min=115   max=195   route="N725;N726;N728;N733;P600" note="-"
+STG     STG1N STG1U    min=195   max=245   route="MUDOS;N725;N726;N728;N733;P600;PETEK;RETEN;RIPEL" note="-"
+STG     STG1N STG1U    min=95    max=195   route="N725;N726;N728;N733;P600" note="-"

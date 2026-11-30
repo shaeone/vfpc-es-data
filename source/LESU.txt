@@ -2,11 +2,12 @@
 # Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
 # Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
 # route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
-# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# note="-" = sin aviso: lo que publica el RAD se cumple tal cual y el plugin da OK.
+# note="..." solo para observaciones del RAD (limites de nivel, FRA, cruce de frontera).
 # Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # REBUL: L110 -> LATRO FL95-305 | L110 <- LRD FL95-305 | M601 -> GEMAS FL105-660 | M601 <- VIBOK FL105-660 | N863 -> ARBEK FL115-660 | N863 <- USKAR FL115-660
-REBUL   REBUL1Z        min=95    max=305   route="L110;M601;N863" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-REBUL   REBUL1Z        min=105   max=660   route="M601;L110;N863" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-REBUL   REBUL1Z        min=115   max=660   route="N863;L110;M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+REBUL   REBUL1Z        min=95    max=305   route="L110;M601;N863" note="-"
+REBUL   REBUL1Z        min=105   route="L110;M601;N863" note="-"
+REBUL   REBUL1Z        min=115   route="L110;M601;N863" note="-"

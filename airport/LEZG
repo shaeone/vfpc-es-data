@@ -7,12 +7,6 @@
         {
           "route": [
             "M601"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -23,12 +17,6 @@
         {
           "route": [
             "M601"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -41,12 +29,6 @@
           "route": [
             "M601",
             "N860"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -58,12 +40,6 @@
           "route": [
             "N870",
             "T600"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -75,14 +51,7 @@
           "dir": "ODD",
           "route": [
             "M176",
-            "Z596",
-            "T520"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T520 solo en sentido de entrada al punto"
-            }
+            "Z596"
           ]
         }
       ]
@@ -91,16 +60,26 @@
       "point": "ALEPO",
       "constraints": [
         {
+          "max": 155,
           "route": [
             "N10",
-            "N857",
-            "DGO"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT DGO publicado en RAD 3B (LE5270)"
-            }
+            "N857"
+          ]
+        },
+        {
+          "min": 155,
+          "max": 245,
+          "route": [
+            "DGO",
+            "N10",
+            "N857"
+          ]
+        },
+        {
+          "min": 245,
+          "route": [
+            "N10",
+            "N857"
           ]
         }
       ]

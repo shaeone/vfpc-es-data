@@ -8,12 +8,6 @@
           "route": [
             "N725",
             "N864"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -27,16 +21,7 @@
             "M30",
             "N733",
             "N873",
-            "N976",
-            "N745",
-            "Y27",
-            "Z406"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N745 solo en sentido de entrada al punto; Y27 solo en sentido de entrada al punto; Z406 solo en sentido de entrada al punto"
-            }
+            "N976"
           ]
         }
       ]
@@ -49,12 +34,6 @@
           "route": [
             "M30",
             "N725"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]

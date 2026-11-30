@@ -2,19 +2,22 @@
 # Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
 # Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
 # route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
-# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# note="-" = sin aviso: lo que publica el RAD se cumple tal cual y el plugin da OK.
+# note="..." solo para observaciones del RAD (limites de nivel, FRA, cruce de frontera).
 # Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # SURCO: M601 -> RONNY FL95-660 | M601 <- MARIO FL105-660
-SURCO   SURCO1D SURCO1E SURCO2C route="M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SURCO   SURCO1D SURCO1E SURCO2C route="M601" note="-"
 # MARIO: M601 <- POSSY FL105-660 | M601 -> SURCO FL105-660
-MARIO   MARIO1D MARIO2C route="M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MARIO   MARIO1D MARIO2C route="M601" note="-"
 # GRAUS: M601 <- ALOSU FL105-660 | M601 -> POSSY FL105-660 | N860 <- TURUV FL125-660 | N860 -> LOBAR FL95-660
-GRAUS   GRAUS1M GRAUS2H dir=even   route="M601;N860" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+GRAUS   GRAUS1M GRAUS2H dir=even   route="M601;N860" note="-"
 # PONEN: N870 <- PISUS FL135-660 | N870 -> SEROX FL135-660 | T600 -> CASPE FL145-660
-PONEN   PONEN1B PONEN2A route="N870;T600" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+PONEN   PONEN1B PONEN2A route="N870;T600" note="-"
 # CMA: M176 <- EXEMU FL145-660 | M176 -> DISVU FL95-660 | T520 <- RUBEO FL145-660 | Z596 <- NEXAS FL95-660 | Z596 -> EDIMU FL95-660
-CMA     CMA2E CMA3D    dir=odd    route="M176;Z596;T520" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. T520 solo en sentido de entrada al punto"
+CMA     CMA2E CMA3D    dir=odd    route="M176;Z596" note="-"
 # ALEPO: N10 <- NOLSA FL85-660 | N10 -> VASUM FL85-660 | N857 <- NOLSA FL85-660 | N857 -> VASUM FL85-660
-ALEPO   ALEPO2B        route="N10;N857;DGO" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT DGO publicado en RAD 3B (LE5270)"
+ALEPO   ALEPO2B        max=155   route="N10;N857" note="-"
+ALEPO   ALEPO2B        min=155   max=245   route="DGO;N10;N857" note="-"
+ALEPO   ALEPO2B        min=245   route="N10;N857" note="-"

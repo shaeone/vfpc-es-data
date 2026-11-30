@@ -2,13 +2,14 @@
 # Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
 # Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
 # route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
-# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# note="-" = sin aviso: lo que publica el RAD se cumple tal cual y el plugin da OK.
+# note="..." solo para observaciones del RAD (limites de nivel, FRA, cruce de frontera).
 # Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # ALT: L112 <- OSVAN FL95-285 | L150 <- NARGO FL145-660 | L150 -> MAGAL FL75-660 | L34 -> VLC FL95-660 | M176 <- SERRA FL135-660 | M603 <- GERVU FL95-660 | N851 <- RESTU FL105-660 | N851 -> SUMMO FL95-660 | Y810 -> VSJ FL95-285
-ALT     ALT1L ALT1S    dir=even   route="L150;L34;N851;Y810;L112;M176;M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. L112 solo en sentido de entrada al punto; M176 solo en sentido de entrada al punto; M603 solo en sentido de entrada al punto"
+ALT     ALT1L ALT1S    dir=even   route="L150;L34;N851;Y810" note="-"
 # RESTU: N851 -> ALT FL105-660 | N851 <- TOSGA FL105-660 | N860 -> DOSEK FL95-660 | N860 <- NARGO FL95-660
-RESTU   RESTU1L RESTU1S route="N851;N860" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+RESTU   RESTU1L RESTU1S route="N851;N860" note="-"
 # DINCO: L112 -> DIMER FL95-285 | L112 <- POLCI FL95-285
-DINCO   DINCO1L DINCO1S dir=odd    route="L112" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+DINCO   DINCO1L DINCO1S dir=odd    route="L112" note="-"

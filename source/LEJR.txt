@@ -2,23 +2,26 @@
 # Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
 # Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
 # route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
-# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# note="-" = sin aviso: lo que publica el RAD se cumple tal cual y el plugin da OK.
+# note="..." solo para observaciones del RAD (limites de nivel, FRA, cruce de frontera).
 # Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # HIJ: M30 <- PARKA FL145-660 | M30 -> OXACA FL145-660 | N10 <- CRISA FL95-660 | N10 -> SVL FL95-660 | N857 <- MOLIN FL145-660 | N857 -> SVL FL95-660 | Z230 -> RUSEM FL95-660
-HIJ     HIJ2Q HIJ2V    dir=even   route="M30;N10;N857;Z230" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+HIJ     HIJ2Q HIJ2V    dir=even   route="M30;N10;N857;Z230" note="-"
 # MAR: L27 -> BLN FL95-660 | L27 <- VJF FL95-660 | M744 <- MGA FL95-660 | M744 -> SVL FL95-660 | N864 <- VULPE FL95-660 | N864 -> OGROH FL100-660 | N871 -> ALCOL FL95-660 | N871 <- VJF FL95-660
-MAR     MAR2W MAR3Q    dir=even   route="L27;M744;N864;N871" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MAR     MAR2W MAR3Q    dir=even   route="L27;M744;N864;N871" note="-"
 # MGA: L112 -> NESDA FL105-660 | L195 -> INKAL FL95-660 | M744 -> MAR FL95-660 | M744 <- UMUKA FL95-660 | M985 <- PIMOS FL85-660 | M985 -> VIBAS FL95-660 | M999 -> PODES FL155-660 | N493 -> BERUM FL155-660 | N851 <- BRIKE FL145-660 | N851 -> RIXUR FL145-660 | N869 <- BLN FL95-660 | N869 -> PIMOS FL85-660 | Z901 -> EPATA FL95-145
-MGA     MGA3Q MGA4K    route="L112;L195;M744;M985;M999;N493;N851;N869;Z901" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MGA     MGA3Q MGA4K    route="L112;L195;M744;M985;M999;N493;N851;N869;Z901" note="-"
 # PEPAS: L58 -> OBAKA FL145-660 | L58 <- VIBAS FL145-660 | M445 -> ARPEX FL145-660 | M445 <- RIXUR FL145-660
-PEPAS   PEPAS2W PEPAS3Q dir=even   route="L58;M445" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+PEPAS   PEPAS2W PEPAS3Q dir=even   route="L58;M445" note="-"
 # VJF: L27 -> MAR FL95-660 | L27 <- XULIM FL95-660 | L82 -> TAVSI FL195-660 | N10 -> LINTO FL65-660 | N10 <- SVL FL95-660 | N851 -> BRIKE FL145-660 | N871 -> MAR FL95-660 | N871 <- ADUBI FL145-660 | Z19 -> SOVIS FL95-660 | Z53 <- ADKIM FL75-195
-VJF     VJF2V VJF3P VJF3Q dir=odd    route="L27;L82;N10;N851;N871;Z19;Z53" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. Z53 solo en sentido de entrada al punto"
+VJF     VJF2V VJF3P VJF3Q dir=odd    route="L27;L82;N10;N851;N871;Z19" note="-"
 # ONUBA: N747 <- NAPES FL95-660 | N747 -> PIMUR FL95-660
-ONUBA   ONUBA2Q ONUBA2S ONUBA2V dir=odd    route="N747" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ONUBA   ONUBA2Q ONUBA2S ONUBA2V dir=odd    route="N747" note="-"
 # SANTA: M744 -> ROSAL FL95-660 | M744 <- SVL FL95-660
-SANTA   SANTA2Q SANTA2S SANTA2V dir=even   route="M744;SVL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SVL publicado en RAD 3B (LE5000)"
+SANTA   SANTA2Q SANTA2S SANTA2V dir=even   max=55    route="M744" note="-"
+SANTA   SANTA2Q SANTA2S SANTA2V dir=even   min=55    max=145   route="M744;SVL" note="-"
+SANTA   SANTA2Q SANTA2S SANTA2V dir=even   min=145   route="M744" note="-"
 # OXACA: M30 <- HIJ FL145-660 | M30 -> PIMUR FL145-660 | N858 -> DIONY FL145-660 | N858 <- OSLEP FL195-660 | Z180 <- SVL FL145-660 | Z180 -> USIBA FL145-660
-OXACA   OXACA1Q OXACA1S dir=even   route="M30;N858;Z180" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+OXACA   OXACA1Q OXACA1S dir=even   route="M30;N858;Z180" note="-"

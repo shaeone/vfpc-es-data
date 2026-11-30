@@ -2,9 +2,10 @@
 # Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
 # Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
 # route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
-# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# note="-" = sin aviso: lo que publica el RAD se cumple tal cual y el plugin da OK.
+# note="..." solo para observaciones del RAD (limites de nivel, FRA, cruce de frontera).
 # Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # HUE: P152 <- POSSY FL65-145 | P152 -> VETAR FL65-145
-HUE     HUE1A HUE1B HUE1C HUE1D min=65    max=145   route="P152" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+HUE     HUE1A HUE1B HUE1C HUE1D min=65    max=145   route="P152" note="-"

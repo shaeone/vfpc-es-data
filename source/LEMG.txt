@@ -2,35 +2,44 @@
 # Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
 # Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
 # route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
-# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# note="-" = sin aviso: lo que publica el RAD se cumple tal cual y el plugin da OK.
+# note="..." solo para observaciones del RAD (limites de nivel, FRA, cruce de frontera).
 # Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # BLN: L27 -> ANZAN FL95-660 | L27 <- MAR FL95-660 | M192 -> BAZAS FL105-660 | N747 <- KUKAL FL95-660 | N747 -> YES FL95-660 | N865 <- TINEK FL135-660 | N865 -> MORAL FL95-660 | N869 <- ANZAN FL95-660 | N869 -> MGA FL95-660
-BLN     BLN4L BLN5H BLN5P dir=even   min=95    max=325   dests=LEMD,LECU,LEGT,LEMD,LETO,LEVS  route="N865;N869;L27;N747;M192" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-BLN     BLN4L BLN5H BLN5P dir=even   min=95    route="N865;N869;L27;N747;M192" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BLN     BLN4L BLN5H BLN5P dir=even   min=95    max=325   dests=LEMD,LECU,LEGT,LEMD,LETO,LEVS  route="L27;M192;N747;N865;N869" note="-"
+BLN     BLN4L BLN5H BLN5P dir=even   min=95    route="L27;M192;N747;N865;N869" note="-"
 # VIBAS: L58 -> PEPAS FL145-660 | M985 -> BAZAS FL85-660 | M985 <- MGA FL95-660 | N865 -> TINEK FL85-660 | N865 <- KENCA FL85-660 | T249 -> ARPEX FL145-660
-VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=even   min=85    route="M985;L58;N865;T249;ROLAS" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ROLAS publicado en RAD 3B (LE5078)"
-VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=even   min=145   route="T249;L58;M985;N865;ROLAS" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ROLAS publicado en RAD 3B (LE5078)"
-VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=odd    min=135   route="N865;L58;M985;T249;ROLAS" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ROLAS publicado en RAD 3B (LE5078)"
+VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=even   min=85    max=195   route="L58;M985;N865;T249" note="-"
+VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=even   min=195   max=245   route="L58;M985;N865;ROLAS;T249" note="-"
+VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=even   min=245   route="L58;M985;N865;T249" note="-"
+VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=even   min=145   max=195   route="L58;M985;N865;T249" note="-"
+VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=odd    min=135   max=195   route="L58;M985;N865;T249" note="-"
+VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=odd    min=195   max=245   route="L58;M985;N865;ROLAS;T249" note="-"
+VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=odd    min=245   route="L58;M985;N865;T249" note="-"
 # EPATA: Z901 <- MGA FL95-145 | Z901 -> PEKOP FL95-145
-EPATA   EPATA1H EPATA1L EPATA1P EPATA1Q EPATA1V dir=odd    min=95    max=145   route="Z901" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+EPATA   EPATA1H EPATA1L EPATA1P EPATA1Q EPATA1V dir=odd    min=95    max=145   route="Z901" note="-"
 # RIXUR: M445 -> PEPAS FL145-660 | M445 <- PIMOS FL145-660 | N851 <- MGA FL145-660 | N851 -> UNTOS FL135-660
-RIXUR   RIXUR1H RIXUR1L RIXUR1P dir=even   min=145   route="N851;M445" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-RIXUR   RIXUR1H RIXUR1L RIXUR1P dir=even   min=135   route="M445;N851" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+RIXUR   RIXUR1H RIXUR1L RIXUR1P dir=even   min=145   route="M445;N851" note="-"
+RIXUR   RIXUR1H RIXUR1L RIXUR1P dir=even   min=135   route="M445;N851" note="-"
 # UMUKA: M744 -> MGA FL95-660 | M744 <- OBAKA FL95-660
-UMUKA   UMUKA1H UMUKA1L UMUKA1P dir=odd    min=95    route="M744;RESTU" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT RESTU publicado en RAD 3B (LE5288)"
+UMUKA   UMUKA1H UMUKA1L UMUKA1P dir=odd    min=95    max=145   route="M744" note="-"
+UMUKA   UMUKA1H UMUKA1L UMUKA1P dir=odd    min=145   max=245   route="M744;RESTU" note="-"
+UMUKA   UMUKA1H UMUKA1L UMUKA1P dir=odd    min=245   route="M744" note="-"
 # INKAL: L195 <- MGA FL95-660 | L195 -> LUVIV FL95-660
-INKAL   INKAL1L INKAL3H INKAL3P dir=odd    min=95    route="L195" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+INKAL   INKAL1L INKAL3H INKAL3P dir=odd    min=95    route="L195" note="-"
 # PIMOS: M445 -> RIXUR FL145-660 | M985 -> MGA FL85-660 | M985 <- XAVIR FL85-660 | N864 <- OGROH FL85-660 | N869 -> GALTO FL85-660 | N869 <- MGA FL85-660
-PIMOS   PIMOS1L PIMOS3H PIMOS3P dir=odd    min=85    route="M985;N869;M445;N864" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N864 solo en sentido de entrada al punto"
+PIMOS   PIMOS1L PIMOS3H PIMOS3P dir=odd    min=85    route="M445;M985;N869" note="-"
 # JRZ: sin tramos de aerovia en el AIP
-JRZ     JRZ2L JRZ3H JRZ3P dests=LEJR  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+JRZ     JRZ2L JRZ3H JRZ3P dests=LEJR  note="-"
 # SVL: M744 -> SANTA FL95-660 | M744 <- MAR FL95-660 | N10 <- HIJ FL95-660 | N10 -> VJF FL95-660 | N747 -> AMOTA FL95-660 | N747 <- PIMUR FL95-660 | N857 -> CLANA FL95-660 | N857 <- HIJ FL95-660 | Z180 -> OXACA FL145-660
-SVL     SVL3L SVL4H SVL4P dir=even   min=145   route="Z180;UM744;N10;N747;N857" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-SVL     SVL3L SVL4H SVL4P dir=even   min=95    route="M744;N10;N747;N857;Z180;SANTA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SANTA publicado en RAD 3B (LE5001)"
-SVL     SVL3L SVL4H SVL4P dir=odd    min=95    route="N747;N857;N10;M744;Z180;SANTA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SANTA publicado en RAD 3B (LE5001)"
+SVL     SVL3L SVL4H SVL4P dir=even   min=145   route="N10;N747;N857;UM744;Z180" note="-"
+SVL     SVL3L SVL4H SVL4P dir=even   min=95    max=145   route="M744;N10;N747;N857;SANTA;Z180" note="-"
+SVL     SVL3L SVL4H SVL4P dir=even   min=145   route="M744;N10;N747;N857;Z180" note="-"
+SVL     SVL3L SVL4H SVL4P dir=odd    min=95    max=145   route="M744;N10;N747;N857;SANTA;Z180" note="-"
+SVL     SVL3L SVL4H SVL4P dir=odd    min=145   route="M744;N10;N747;N857;Z180" note="-"
 # GDA: sin tramos de aerovia en el AIP
-GDA     GDA2H GDA2L GDA2P note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+GDA     GDA2H GDA2L GDA2P note="-"
 # NESDA: L112 -> KUNEN FL105-660 | L112 <- MGA FL105-660
-NESDA   NESDA1L NESDA2H NESDA2P min=105   max=660   route="L112" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+NESDA   NESDA1L NESDA2H NESDA2P min=105   route="L112" note="-"

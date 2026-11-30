@@ -37,7 +37,7 @@ aeródromos españoles. No hay que tocar una línea de C++.
 
 ## Cobertura
 
-**46 aeródromos, 358 puntos de salida y 704 restricciones**, todos los que
+**46 aeródromos, 357 puntos de salida y 779 restricciones**, todos los que
 publican cartas SID en el AIP de ENAIRE (44 secciones AD 2; `LEPA`/`LESJ` son el
 mismo aeródromo).
 
@@ -46,10 +46,16 @@ punto de salida y los designadores que lo usan. Las aerovías y sus niveles
 salen del *data set* En-route del AIP en AIXM; los directos, de las listas
 blancas del RAD (Annex 2B) y de los DCT publicados (Annex 3B).
 
-Ninguna línea está revisada a mano una por una, así que todas llevan un aviso
-`WRN` con la explicación de lo que se ha corregido (`DCT` que en realidad es una
-aerovía, opciones que el RAD no admite, aerovías que el AIP no confirma...).
-Cuando revises una línea y esté bien, ponle `note=-` y dejará de avisar.
+El RAD se aplica tal cual: cada restricción lleva la banda de niveles en la que
+el directo o la aerovía está publicado (`min`/`max`), y `note=-` para que el
+plugin dé `OK` cuando el vuelo cae dentro de esa banda. Solo queda un aviso
+cuando el RAD impone algo que los niveles no pueden expresar (por ejemplo, que
+el directo solo se admita cruzando una frontera).
+
+Las aerovías que el AIP solo publica **de entrada** al punto de salida se
+eliminan: no son continuaciones válidas de una SID. La única excepción son las
+continuaciones de frontera de `earth_awy.dat` (X-Plane): `UG5`/`G5` de `KORAL` a
+`SONSO`, `N726` de `NARBO` a `PESUL` y `N851` de `ISTER` a `LUNOR`.
 
 ## Estructura del repositorio
 
@@ -117,13 +123,14 @@ añade igualmente. El AIP cita `LAY` (Laayoune) y `DKH` (Dakhla) en sus tramos
 sin bloque de punto; el generador recupera su posición del `posList` del
 `RouteSegment` y los dibuja como fijos exteriores.
 - En los puntos de frontera donde el AIP termina la aerovía, se añade el
-siguiente punto exterior aunque el AIP no publique el tramo: `KORAL → SONSO`
-(`N871`/`UG5`), `NARBO → PESUL` (`N726`) e `ISTER → LUNOR` (`N851`), con
-posiciones y niveles de `earth_awy.dat` (X-Plane).
+  siguiente punto exterior aunque el AIP no publique el tramo: `KORAL → SONSO`
+  (`UG5`/`G5`), `NARBO → PESUL` (`N726`) e `ISTER → LUNOR` (`N851`), con
+  posiciones y niveles de `earth_awy.dat` (X-Plane).
 - Los directos que salen del FIR también se dibujan si su destino aparece en
-el RAD y se conoce su posición: `AMLOK`, `GLM`, `BEXAL`, `NEVTU`, `NIDEB`,
-`BAROK`, `LAVPA` y `AKUDA` (AIP de Marruecos/Portugal, `earth_fix.dat` y
-`earth_nav.dat`).
+  el RAD y se conoce su posición: `AMLOK`, `GLM`, `BEXAL`, `NEVTU`, `NIDEB`,
+  `BAROK`, `AKUDA`, `GUNTI`, `KOMUT`, `LUTAK`, `SONSO`, `MAK`, `MOSUN`,
+  `FIFAH`, `EXMOR`, `VAVIX`, `BISKA` y `BTZ` (AIP de España, Portugal, Francia,
+  Reino Unido y Marruecos; VOR de `earth_nav.dat`).
 - Lo que no se puede dibujar se avisa en el panel: puntos sin posición, fijos
 sin posición y aerovías que no están en el En-route de España.
 - Filtros: aeródromo, paridad, rango de FL, prefijo de destino y punto.

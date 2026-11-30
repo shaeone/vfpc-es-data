@@ -2,15 +2,18 @@
 # Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
 # Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
 # route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
-# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# note="-" = sin aviso: lo que publica el RAD se cumple tal cual y el plugin da OK.
+# note="..." solo para observaciones del RAD (limites de nivel, FRA, cruce de frontera).
 # Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # MIRPO: N976 <- DGO FL145-660 | N976 -> PPN FL145-660 | T430 -> MALOB FL85-145 | T430 <- LPA FL95-145
-MIRPO   MIRPO1S MIRPO1X dir=even   route="N976;T430" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MIRPO   MIRPO1S MIRPO1X dir=even   route="N976;T430" note="-"
 # VEGEL: L866 -> PPN FL65-195 | L866 <- LPA FL85-195
-VEGEL   VEGEL1S VEGEL1X dir=even   route="L866" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+VEGEL   VEGEL1S VEGEL1X dir=even   route="L866" note="-"
 # GARVU: N10 -> BANEV FL85-660 | N10 <- VASUM FL85-660 | N857 -> BANEV FL85-660 | N857 <- VASUM FL85-660 | Q210 -> LPA FL75-145
-GARVU   GARVU1S GARVU1X GARVU4N dir=odd    route="N10;N857;Q210" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+GARVU   GARVU1S GARVU1X GARVU4N dir=odd    route="N10;N857;Q210" note="-"
 # DGO: L176 -> CEGAM FL95-660 | L866 -> LPA FL85-145 | N725 <- KOHDE FL115-660 | N725 -> VASUM FL145-660 | N858 -> ABRIX FL195-660 | N858 <- EDIGO FL105-660 | N867 <- BLV FL145-660 | N867 -> GASMO FL95-660 | N976 <- NEA FL95-660 | N976 -> MIRPO FL145-660 | T429 <- VRA FL95-145 | T429 -> LPA FL145-660
-DGO     DGO1S DGO1X DGO5K route="L176;L866;N725;N858;N867;N976;T429;ALEPO" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ALEPO publicado en RAD 3B (LE5271)"
+DGO     DGO1S DGO1X DGO5K max=155   route="L176;L866;N725;N858;N867;N976;T429" note="-"
+DGO     DGO1S DGO1X DGO5K min=155   max=245   route="ALEPO;L176;L866;N725;N858;N867;N976;T429" note="-"
+DGO     DGO1S DGO1X DGO5K min=245   route="L176;L866;N725;N858;N867;N976;T429" note="-"

@@ -6,16 +6,25 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "max": 145,
           "route": [
-            "M30",
-            "N480",
-            "KORUL"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N480 solo en sentido de entrada al punto; DCT KORUL publicado en RAD 3B (LE5283)"
-            }
+            "M30"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 145,
+          "max": 245,
+          "route": [
+            "KORUL",
+            "M30"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 245,
+          "route": [
+            "M30"
           ]
         }
       ]
@@ -27,12 +36,6 @@
           "dir": "EVEN",
           "route": [
             "M190"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -44,12 +47,6 @@
           "dir": "ODD",
           "route": [
             "M30"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -62,12 +59,6 @@
           "route": [
             "N872",
             "Y27"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -79,12 +70,6 @@
           "dir": "ODD",
           "route": [
             "M190"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         }
       ]
@@ -92,17 +77,7 @@
     {
       "point": "LEVNO",
       "constraints": [
-        {
-          "route": [
-            "Q210"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. Q210 solo en sentido de entrada al punto"
-            }
-          ]
-        }
+        {}
       ]
     }
   ]

@@ -2,27 +2,28 @@
 # Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
 # Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
 # route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
-# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# note="-" = sin aviso: lo que publica el RAD se cumple tal cual y el plugin da OK.
+# note="..." solo para observaciones del RAD (limites de nivel, FRA, cruce de frontera).
 # Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # ARACO: sin tramos de aerovia en el AIP
-ARACO   ARACO1X ARACO2X dir=even   min=60    dests=GCLA  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ARACO   ARACO1X ARACO2X dir=even   min=60    dests=GCLA  note="-"
 # KOPUD: sin tramos de aerovia en el AIP
-KOPUD   dir=odd    min=60    dests=GCFV  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+KOPUD   dir=odd    min=60    dests=GCFV  note="-"
 # LARYS: sin tramos de aerovia en el AIP
-LARYS   dir=odd    min=60    dests=GCRR  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+LARYS   dir=odd    min=60    dests=GCRR  note="-"
 # YELBE: sin tramos de aerovia en el AIP
-YELBE   YELBE1X        dir=odd    min=90    dests=GCLP,GCTS  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+YELBE   YELBE1X        dir=odd    min=90    dests=GCLP,GCTS  note="-"
 # LPC: sin tramos de aerovia en el AIP
-LPC     LPC2X          dir=odd    min=60    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+LPC     LPC2X          dir=odd    min=60    note="-"
 # TFN: N602 <- KASAS FL95-660 | N728 -> LOMAS FL95-660 | N728 <- BRICK FL95-660 | T274 <- GDV FL95-660
-TFN     TFN2X          dir=odd    min=100   dests=GCXO  route="N728;N602;T274" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N602 solo en sentido de entrada al punto; T274 solo en sentido de entrada al punto"
+TFN     TFN2X          dir=odd    min=100   dests=GCXO  route="N728" note="-"
 # TFS: T770 -> URQUI FL95-660
-TFS     dir=odd    min=60    dests=GCGM  route="T770" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+TFS     dir=odd    min=60    dests=GCGM  route="T770" note="-"
 # BOXCO: sin tramos de aerovia en el AIP
-BOXCO   BOXCO1X        note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BOXCO   BOXCO1X        note="-"
 # ESIQE: sin tramos de aerovia en el AIP
-ESIQE   ESIQE1X        note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ESIQE   ESIQE1X        note="-"
 # NASOL: sin tramos de aerovia en el AIP
-NASOL   NASOL1X        note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+NASOL   NASOL1X        note="-"

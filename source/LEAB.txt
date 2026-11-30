@@ -2,19 +2,22 @@
 # Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
 # Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
 # route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
-# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# note="-" = sin aviso: lo que publica el RAD se cumple tal cual y el plugin da OK.
+# note="..." solo para observaciones del RAD (limites de nivel, FRA, cruce de frontera).
 # Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # MOTIL: L150 <- NANDO FL95-660 | L150 -> SOSAV FL145-660
-MOTIL   dir=even   route="L150" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MOTIL   dir=even   route="L150" note="-"
 # SOSAV: L150 -> ASTRO FL145-660 | L150 <- MOTIL FL145-660 | L45 -> MOPIR FL95-245
-SOSAV   SOSAV3A SOSAV3B route="L150;L45" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SOSAV   SOSAV3A SOSAV3B route="L150;L45" note="-"
 # ASTRO: L150 <- SOSAV FL145-660 | L150 -> NARGO FL145-660 | M985 <- POBOS FL95-660 | M985 -> SERRA FL95-660 | Z224 -> LASPO FL95-660
-ASTRO   route="L150;M985;Z224;CATON" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT CATON publicado en RAD 3B (LE5002)"
+ASTRO   max=75    route="L150;M985;Z224" note="-"
+ASTRO   min=75    max=245   route="CATON;L150;M985;Z224" note="-"
+ASTRO   min=245   route="L150;M985;Z224" note="-"
 # BLN: L27 -> ANZAN FL95-660 | L27 <- MAR FL95-660 | M192 -> BAZAS FL105-660 | N747 <- KUKAL FL95-660 | N747 -> YES FL95-660 | N865 <- TINEK FL135-660 | N865 -> MORAL FL95-660 | N869 <- ANZAN FL95-660 | N869 -> MGA FL95-660
-BLN     dir=odd    route="L27;M192;N747;N865;N869" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BLN     dir=odd    route="L27;M192;N747;N865;N869" note="-"
 # ANANA: M143 <- ULSES FL95-660 | M143 -> YES FL95-660
-ANANA   route="M143" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ANANA   route="M143" note="-"
 # YES: M143 -> TOSGA FL95-660 | M143 <- ANANA FL95-660 | M985 -> XEBAR FL95-660 | M985 <- MAMIS FL95-660 | N747 -> TOSTO FL145-660 | N747 <- BLN FL95-660
-YES     dir=odd    route="M143;M985;N747" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+YES     dir=odd    route="M143;M985;N747" note="-"

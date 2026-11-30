@@ -11,42 +11,22 @@
             "L110",
             "M601",
             "N863"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         },
         {
           "min": 105,
-          "max": 660,
           "route": [
-            "M601",
             "L110",
+            "M601",
             "N863"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
           ]
         },
         {
           "min": 115,
-          "max": 660,
           "route": [
-            "N863",
             "L110",
-            "M601"
-          ],
-          "alerts": [
-            {
-              "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-            }
+            "M601",
+            "N863"
           ]
         }
       ]

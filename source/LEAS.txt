@@ -2,19 +2,22 @@
 # Fuentes: RAD 2612 V1.19 (Rolling RAD Document) + LE_Amdt_A_2026_11_AIP_DS_FULL_EnRoute.xml + AIP AD 2 cartas SID
 # Formato fuente vFPC: punto [SIDs] dir=odd|even min=NNN max=NNN dests=... route="..."
 # route= es lo que sigue al punto, sin el punto y sin "DCT": "N861;RODRA" = aerovia N861 o directo a RODRA.
-# note="..." es el mismo aviso (warn) que lleva el JSON del plugin.
+# note="-" = sin aviso: lo que publica el RAD se cumple tal cual y el plugin da OK.
+# note="..." solo para observaciones del RAD (limites de nivel, FRA, cruce de frontera).
 # Niveles de aerovia: limite inferior-superior del tramo en el AIP, en FL.
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # MAVOS: M30 <- LOTEE FL95-245 | M30 -> VES FL95-245 | N480 <- BALDA FL145-245
-MAVOS   MAVOS1M MAVOS1N dir=even   route="M30;N480;KORUL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N480 solo en sentido de entrada al punto; DCT KORUL publicado en RAD 3B (LE5283)"
+MAVOS   MAVOS1M MAVOS1N dir=even   max=145   route="M30" note="-"
+MAVOS   MAVOS1M MAVOS1N dir=even   min=145   max=245   route="KORUL;M30" note="-"
+MAVOS   MAVOS1M MAVOS1N dir=even   min=245   route="M30" note="-"
 # AMAKA: M190 <- LASKU FL95-245 | M190 -> VES FL95-245
-AMAKA   AMAKA1M AMAKA1N AMAKA2E AMAKA3F dir=even   route="M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+AMAKA   AMAKA1M AMAKA1N AMAKA2E AMAKA3F dir=even   route="M190" note="-"
 # XONDA: M30 -> GOTOX FL105-245 | M30 <- VES FL95-245
-XONDA   XONDA1M XONDA1N XONDA2E XONDA3F dir=odd    route="M30" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+XONDA   XONDA1M XONDA1N XONDA2E XONDA3F dir=odd    route="M30" note="-"
 # KUVAN: N872 <- BISMU FL105-245 | N872 -> VES FL105-245 | Y27 -> LARVO FL105-245
-KUVAN   KUVAN1M KUVAN1N dir=odd    route="N872;Y27" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+KUVAN   KUVAN1M KUVAN1N dir=odd    route="N872;Y27" note="-"
 # MASIP: M190 <- VES FL95-245 | M190 -> ROXER FL95-245
-MASIP   MASIP1M MASIP1N dir=odd    route="M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MASIP   MASIP1M MASIP1N dir=odd    route="M190" note="-"
 # LEVNO: Q210 <- JOCRE FL95-245
-LEVNO   LEVNO1M LEVNO1N route="Q210" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. Q210 solo en sentido de entrada al punto"
+LEVNO   LEVNO1M LEVNO1N note="-"
