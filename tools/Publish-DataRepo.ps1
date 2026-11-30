@@ -114,6 +114,14 @@ $git = Resolve-GitPath
 if (-not $git) {
     Fail "No encuentro git. Instala Git para Windows (https://git-scm.com/download/win) o anade su carpeta al PATH."
 }
+
+# git busca los helpers (git-credential-manager) en su propia carpeta: si el .bat
+# se lanza sin PATH de Git, hay que anadirla para que el push pueda autenticarse.
+$gitDir = Split-Path -Parent $git
+if ($env:PATH -notlike "*$gitDir*") {
+    $env:PATH = "$gitDir;$env:PATH"
+}
+
 Write-Host "vFPC-ES datos: $repoRoot"
 Write-Host "git:          $git"
 
@@ -252,7 +260,16 @@ try {
 
     # 'origin HEAD' empuja a la rama del mismo nombre sin depender del upstream
     & $git push origin HEAD
-    if ($LASTEXITCODE -ne 0) { Fail "git push fallo (revisa remoto/credenciales)" }
+    if ($LASTEXITCODE -ne 0) {
+        Write-Host ""
+        Write-Host "   El commit esta hecho pero no se ha podido subir." -ForegroundColor Yellow
+        Write-Host "   Autenticate una vez en una consola normal:" -ForegroundColor Yellow
+        Write-Host "     cd `"$repoRoot`""
+        Write-Host "     & `"$git`" push origin HEAD"
+        Write-Host "   Se abrira el navegador (Git Credential Manager); despues este" -ForegroundColor Yellow
+        Write-Host "   .bat ya podra subir sin preguntar." -ForegroundColor Yellow
+        Fail "git push fallo"
+    }
 
     Write-Host ""
     Write-Host "Publicado. El worker sirve los cambios en ~1 minuto." -ForegroundColor Green
