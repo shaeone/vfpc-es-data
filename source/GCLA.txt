@@ -8,10 +8,17 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # BIMBO: N729 -> GURKA FL95-660 | N981 -> PITAB FL195-660
-BIMBO   BIMBO6T BIMBO6U dir=even   min=195   route="LAVPA;N729;N981;Q206;UQ142" note="-"
+BIMBO   BIMBO6T BIMBO6U dir=even   min=195   route="LAVPA;N729;N981" note="-"
+BIMBO   BIMBO6T BIMBO6U dir=even   min=195   route="Q206" note="Q206 no consta en el AIP ni en el RAD (solo carta SID)"
+BIMBO   BIMBO6T BIMBO6U dir=even   min=195   route="UQ142" note="UQ142 no consta en el AIP ni en el RAD (solo carta SID)"
 BIMBO   BIMBO6T BIMBO6U dir=even   min=95    route="LAVPA;N729;N981" note="-"
-BIMBO   BIMBO6T BIMBO6U dir=even   min=195   max=245   route="LAVPA;UN729;UN745;UN981;UZ9" note="-"
-BIMBO   BIMBO6T BIMBO6U dir=even   min=95    max=195   route="B18;LAVPA;N729;N981" note="-"
+BIMBO   BIMBO6T BIMBO6U dir=even   min=195   max=245   route="LAVPA;UN729;UN981" note="-"
+BIMBO   BIMBO6T BIMBO6U dir=even   min=195   max=245   route="LAVPA;N729;N981" note="-"
+BIMBO   BIMBO6T BIMBO6U dir=even   min=195   max=245   route="UN745" note="UN745 no consta en el AIP desde BIMBO ni en el RAD"
+BIMBO   BIMBO6T BIMBO6U dir=even   min=195   max=245   route="UZ9" note="UZ9 no consta en el AIP ni en el RAD (solo carta SID)"
+BIMBO   BIMBO6T BIMBO6U dir=even   min=95    max=195   route="LAVPA;N729;N981" note="-"
+BIMBO   BIMBO6T BIMBO6U dir=even   min=95    max=195   route="LAVPA;N729" note="-"
+BIMBO   BIMBO6T BIMBO6U dir=even   min=95    max=195   route="B18" note="B18 no consta en el AIP ni en el RAD (solo carta SID)"
 BIMBO   BIMBO6T BIMBO6U dir=even   min=245   route="LAVPA;N729;N981" note="-"
 # GDV: M660 -> ROTUM FL95-660 | N729 <- KASAS FL95-660 | N729 -> REMGI FL145-660 | N858 -> VASTO FL195-660 | N871 <- URQUI FL95-660 | N871 -> LZR FL95-660 | N873 <- LOMAS FL105-660 | N873 -> SAMAR FL195-660 | Q279 -> COSTI FL95-660 | T274 -> TFN FL95-660 | Z526 <- MERAN FL145-660
 GDV     GDV4T GDV4U    dir=odd    min=60    max=195   dests=GCFV  route="M660;N729;N858;N871;N873;Q279;T274" note="-"
@@ -21,8 +28,10 @@ LPC     dir=odd    min=60    dests=GCLB,GCLP  note="-"
 # KONBA: N602 -> KASAS FL195-660 | N866 -> GURKA FL195-660
 KONBA   KONBA2T KONBA2U dir=even   min=195   max=460   route="N602;UN866" note="-"
 # KORAL: N871 <- LZR FL95-660
-KORAL   KORAL7T KORAL7U dir=even   min=65    max=195   route="AMLOK;G5;GLM" note="-"
-KORAL   KORAL7T KORAL7U dir=even   min=195   max=460   route="AMLOK;GLM;UG5" note="-"
+KORAL   KORAL7T KORAL7U dir=even   min=65    max=195   route="AMLOK;GLM" note="-"
+KORAL   KORAL7T KORAL7U dir=even   min=65    max=195   route="G5" note="G5 no consta en el AIP ni en el RAD (solo carta SID)"
+KORAL   KORAL7T KORAL7U dir=even   min=195   max=460   route="AMLOK;GLM" note="-"
+KORAL   KORAL7T KORAL7U dir=even   min=195   max=460   route="UG5" note="UG5 no consta en el AIP ni en el RAD (solo carta SID)"
 KORAL   KORAL7T KORAL7U dir=even   min=95    max=460   dests=GMAD  route="AMLOK;GLM" note="-"
 KORAL   KORAL7T KORAL7U dir=odd    min=95    max=460   dests=GMAG  route="AMLOK;GLM" note="-"
 # LARYS: sin tramos de aerovia en el AIP

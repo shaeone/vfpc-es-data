@@ -12,7 +12,7 @@ DOSUL   DOSUL4R DOSUL4S DOSUL5A DOSUL5B dir=even   min=95    route="N75" note="-
 # MAPAX: N867 -> BLV FL95-660 | N867 <- NENEM FL95-660
 MAPAX   MAPAX4R MAPAX4S MAPAX5A MAPAX5B dir=even   min=95    route="N867" note="-"
 # BISKA: sin tramos de aerovia en el AIP
-BISKA   dir=even   min=95    route="P87" note="-"
+BISKA   dir=even   min=95    route="P87" note="P87 no consta en el AIP desde BISKA ni en el RAD"
 # SSN: L176 -> LUSEM FL195-660 | L176 <- BAGAS FL65-660 | M190 -> ICASO FL75-660 | N10 -> DITOP FL65-145 | P181 <- VRA FL145-660 | P181 -> URUNA FL65-660
 SSN     SSN3R SSN3S SSN4A SSN4B dir=even   min=195   route="L176;M190;N10;P181" note="-"
 SSN     SSN3R SSN3S SSN4A SSN4B dir=even   min=65    route="L176;M190;N10;P181" note="-"

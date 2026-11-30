@@ -14,8 +14,10 @@ DESUM   DESUM1M DESUM1Y DESUM2N dir=even   min=195   max=460   route="AKUDA" not
 # KEMEV: sin tramos de aerovia en el AIP
 KEMEV   KEMEV3M KEMEV3N dir=odd    note="-"
 # KORAL: N871 <- LZR FL95-660
-KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=even   min=65    max=195   route="AMLOK;G5;GLM" note="-"
-KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=even   min=195   max=460   route="AMLOK;GLM;UG5" note="-"
+KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=even   min=65    max=195   route="AMLOK;GLM" note="-"
+KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=even   min=65    max=195   route="G5" note="G5 no consta en el AIP ni en el RAD (solo carta SID)"
+KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=even   min=195   max=460   route="AMLOK;GLM" note="-"
+KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=even   min=195   max=460   route="UG5" note="UG5 no consta en el AIP ni en el RAD (solo carta SID)"
 KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=even   min=95    max=460   dests=GMAD  route="AMLOK;GLM" note="-"
 KORAL   KORAL1G KORAL1P KORAL7M KORAL9N dir=odd    min=95    max=460   dests=GMAG  route="AMLOK;GLM" note="-"
 # LARYS: sin tramos de aerovia en el AIP

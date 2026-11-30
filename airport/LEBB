@@ -33,6 +33,12 @@
           "min": 95,
           "route": [
             "P87"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "P87 no consta en el AIP desde BISKA ni en el RAD"
+            }
           ]
         }
       ]

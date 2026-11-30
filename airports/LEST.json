@@ -63,8 +63,21 @@
           "min": 95,
           "max": 145,
           "route": [
-            "M190",
+            "M190"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 145,
+          "route": [
             "R42"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "R42 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
           ]
         }
       ]

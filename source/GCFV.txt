@@ -8,8 +8,10 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # KORAL: N871 <- LZR FL95-660
-KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=even   min=100   max=195   route="AMLOK;G5;GLM" note="-"
-KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=even   min=195   max=460   route="AMLOK;GLM;UG5" note="-"
+KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=even   min=100   max=195   route="AMLOK;GLM" note="-"
+KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=even   min=100   max=195   route="G5" note="G5 no consta en el AIP ni en el RAD (solo carta SID)"
+KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=even   min=195   max=460   route="AMLOK;GLM" note="-"
+KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=even   min=195   max=460   route="UG5" note="UG5 no consta en el AIP ni en el RAD (solo carta SID)"
 KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=even   min=100   max=460   dests=GMAD  route="AMLOK;GLM" note="-"
 KORAL   KORAL1Q KORAL1S KORAL1W KORAL7R dir=odd    min=100   max=460   dests=GMAG  route="AMLOK;GLM" note="-"
 # LARYS: sin tramos de aerovia en el AIP

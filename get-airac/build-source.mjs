@@ -69,6 +69,10 @@ const rad = await loadRad(CACHE, { offline, refresh });
 const enr = await loadEnroute({ cache: CACHE, offline, refresh });
 console.log(`${rad.cover} · ${enr.file} · tramos de aerovia: ${enr.segments.length}`);
 
+/** Aerovias que publica el AIP, en cualquier punto (para distinguir una
+ *  aerovia que no pasa por este punto de una que el AIP no publica). */
+const AIP_AIRWAYS = new Set([...enr.routes.values()].map(normAirway));
+
 // --------------------------------------------------------------- contexto AD
 const fraCache = new Map();
 function fraFor(acc) {
@@ -334,7 +338,14 @@ function buildRow(row, ctx, sidsFor) {
   for (const a of declaredAirways) {
     const matching = adjacentSegs.filter((s) => normAirway(a) === normAirway(s.airway));
     if (matching.length && !matching.some((s) => s.direction === "out")) continue;
-    add(a, [[lo, hi]]);
+    // Lo que el AIP no confirma desde este punto no puede ir en silencio: el
+    // RAD no publica aerovias, asi que solo el AIP puede dar el OK.
+    const note = !matching.length
+      ? AIP_AIRWAYS.has(normAirway(a))
+        ? `${a} no consta en el AIP desde ${row.point} ni en el RAD`
+        : `${a} no consta en el AIP ni en el RAD (solo carta SID)`
+      : "";
+    add(a, [[lo, hi]], note);
   }
 
   // 2) directos: se admite cada uno en la banda de niveles que publica el RAD
@@ -349,6 +360,8 @@ function buildRow(row, ctx, sidsFor) {
     }
     const asAirway = outSegs.find((s) => s.to === target || s.from === target);
     if (asAirway) add(asAirway.airway, [[lo, hi]]);
+    // Ni 3B ni 2B lo publican: se conserva, pero con aviso (el plugin dara WRN).
+    else add(target, [[lo, hi]], `DCT ${target} no consta en el RAD ni en el AIP`);
   }
 
   // 3) directos publicados en RAD 3B desde este punto que la fuente no declara
@@ -388,25 +401,27 @@ function buildRow(row, ctx, sidsFor) {
   for (let i = 0; i < marks.length - 1; i++) {
     const a = marks[i];
     const b = marks[i + 1];
-    const tokens = [...items]
-      .filter(([, it]) => it.bands.some(([x, y]) => x <= a && y >= b))
-      .map(([t]) => t)
-      .sort();
-    const notes = [...new Set(
-      [...items]
-        .filter(([t]) => tokens.includes(t))
-        .map(([, it]) => it.note)
-        .filter(Boolean)
-    )];
-    const last = segments[segments.length - 1];
-    if (last && last.route.join(";") === tokens.join(";") && last.notes.join(";") === notes.join(";")) {
-      last.max = b;
-    } else {
-      segments.push({ min: a, max: b, route: tokens, notes });
+    // Las rutas confirmadas no pueden heredar el aviso de otra que no lo esta:
+    // se agrupan por aviso, de modo que una fila solo lleva rutas con el mismo
+    // nivel de confianza (note=- o el aviso concreto).
+    const groups = new Map();
+    for (const [t, it] of items) {
+      if (!it.bands.some(([x, y]) => x <= a && y >= b)) continue;
+      const key = it.note || "";
+      groups.set(key, [...(groups.get(key) ?? []), t]);
+    }
+    for (const key of [...groups.keys()].sort()) {
+      const tokens = groups.get(key).sort();
+      const last = segments[segments.length - 1];
+      if (last && last.note === key && last.route.join(";") === tokens.join(";")) {
+        last.max = b;
+      } else {
+        segments.push({ min: a, max: b, route: tokens, note: key });
+      }
     }
   }
   // fila sin ninguna continuacion admitida: se conserva la restriccion original
-  if (!segments.length) segments.push({ min: lo, max: hi, route: [], notes: [] });
+  if (!segments.length) segments.push({ min: lo, max: hi, route: [], note: "" });
 
   const sids = [...new Set([...row.sids, ...(sidsFor(row.point) ?? [])])].sort();
   const base = {
@@ -423,7 +438,7 @@ function buildRow(row, ctx, sidsFor) {
       ...(seg.max < 660 ? { max: seg.max } : {}),
       ...(seg.route.length ? { route: seg.route } : {}),
       // note "-" = lo que el RAD publica se cumple tal cual: el plugin da OK.
-      alerts: [{ warn: true, note: seg.notes.length ? seg.notes.join("; ") : "-" }],
+      alerts: [{ warn: true, note: seg.note || "-" }],
     },
   }));
 }

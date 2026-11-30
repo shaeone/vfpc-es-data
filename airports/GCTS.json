@@ -9,11 +9,46 @@
           "min": 95,
           "max": 195,
           "route": [
-            "B18",
             "LAVPA",
             "N729",
-            "N981",
+            "N981"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 195,
+          "route": [
+            "LAVPA",
+            "N729"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 195,
+          "route": [
+            "B18"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "B18 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 195,
+          "route": [
             "Q142"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Q142 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
           ]
         },
         {
@@ -32,9 +67,45 @@
           "route": [
             "LAVPA",
             "N729",
-            "UN745",
-            "UN981",
+            "UN981"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 245,
+          "route": [
+            "LAVPA",
+            "N729",
+            "N981"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 245,
+          "route": [
+            "UN745"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "UN745 no consta en el AIP desde BIMBO ni en el RAD"
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 245,
+          "route": [
             "UZ9"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "UZ9 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
           ]
         },
         {
@@ -43,9 +114,33 @@
           "route": [
             "LAVPA",
             "N729",
-            "N981",
-            "Q206",
+            "N981"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "route": [
+            "Q206"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "Q206 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "route": [
             "UQ142"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "UQ142 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
           ]
         },
         {
@@ -130,8 +225,21 @@
           "max": 195,
           "route": [
             "AMLOK",
-            "G5",
             "GLM"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 65,
+          "max": 195,
+          "route": [
+            "G5"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "G5 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
           ]
         },
         {
@@ -140,8 +248,21 @@
           "max": 460,
           "route": [
             "AMLOK",
-            "GLM",
+            "GLM"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
             "UG5"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "UG5 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
           ]
         },
         {
@@ -287,8 +408,46 @@
           ],
           "route": [
             "N728",
-            "N729",
+            "N729"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 145,
+          "max": 305,
+          "dests": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T",
+            "V",
+            "W",
+            "X",
+            "Y",
+            "Z"
+          ],
+          "route": [
             "N857"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "N857 no consta en el AIP desde REMGI ni en el RAD"
+            }
           ]
         },
         {
@@ -322,8 +481,78 @@
           "route": [
             "DEREV",
             "N728",
-            "N729",
+            "N729"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 305,
+          "dests": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T",
+            "V",
+            "W",
+            "X",
+            "Y",
+            "Z"
+          ],
+          "route": [
+            "N728",
+            "N729"
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 305,
+          "dests": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T",
+            "V",
+            "W",
+            "X",
+            "Y",
+            "Z"
+          ],
+          "route": [
             "N857"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "N857 no consta en el AIP desde REMGI ni en el RAD"
+            }
           ]
         },
         {

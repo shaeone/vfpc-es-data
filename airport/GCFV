@@ -10,8 +10,21 @@
           "max": 195,
           "route": [
             "AMLOK",
-            "G5",
             "GLM"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 100,
+          "max": 195,
+          "route": [
+            "G5"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "G5 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
           ]
         },
         {
@@ -20,8 +33,21 @@
           "max": 460,
           "route": [
             "AMLOK",
-            "GLM",
+            "GLM"
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 460,
+          "route": [
             "UG5"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "UG5 no consta en el AIP ni en el RAD (solo carta SID)"
+            }
           ]
         },
         {

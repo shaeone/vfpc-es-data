@@ -37,7 +37,7 @@ aeródromos españoles. No hay que tocar una línea de C++.
 
 ## Cobertura
 
-**46 aeródromos, 357 puntos de salida y 759 restricciones**, todos los que
+**46 aeródromos, 357 puntos de salida y 826 restricciones**, todos los que
 publican cartas SID en el AIP de ENAIRE (44 secciones AD 2; `LEPA`/`LESJ` son el
 mismo aeródromo).
 
@@ -48,9 +48,15 @@ blancas del RAD (Annex 2B) y de los DCT publicados (Annex 3B).
 
 El RAD se aplica tal cual: cada restricción lleva la banda de niveles en la que
 el directo o la aerovía está publicado (`min`/`max`), y `note=-` para que el
-plugin dé `OK` cuando el vuelo cae dentro de esa banda. Solo queda un aviso
-cuando el RAD impone algo que los niveles no pueden expresar (por ejemplo, que
-el directo solo se admita cruzando una frontera).
+plugin dé `OK` cuando el vuelo cae dentro de esa banda. Cada fila agrupa rutas
+con el mismo nivel de confianza, así que una aerovía o un directo sin confirmar
+no contagia su aviso a los que sí lo están.
+
+Queda aviso (`WRN`) en lo que no consta ni en el AIP ni en el RAD: las aerovías
+que solo aparecen en cartas SID o en la red del país vecino (`G5`/`UG5`, `B112`,
+`N985`, `R42`, `Q142`, `Q206`, `UZ9`, `B18`...) y, si apareciera, cualquier
+directo que el RAD no publique. Un directo confirmado por 3B o por las listas
+de 2B va siempre con `note=-`.
 
 Las aerovías que el AIP solo publica **de entrada** al punto de salida se
 eliminan: no son continuaciones válidas de una SID. La única excepción son las
