@@ -76,7 +76,46 @@ function Write-Step {
     Write-Host "== $Text" -ForegroundColor Cyan
 }
 
+# Al ejecutar el .bat desde el Explorador, el PATH no incluye Git Bash ni el git
+# que trae Freebuff: se busca tambien en las instalaciones habituales.
+function Resolve-GitPath {
+    $cmd = Get-Command git -ErrorAction SilentlyContinue
+    if ($cmd) { return $cmd.Source }
+
+    $candidates = New-Object System.Collections.Generic.List[string]
+    if ($env:ProgramFiles) {
+        $candidates.Add((Join-Path $env:ProgramFiles 'Git\cmd\git.exe'))
+    }
+    if (${env:ProgramFiles(x86)}) {
+        $candidates.Add((Join-Path ${env:ProgramFiles(x86)} 'Git\cmd\git.exe'))
+    }
+    if ($env:LOCALAPPDATA) {
+        $candidates.Add((Join-Path $env:LOCALAPPDATA 'Programs\Git\cmd\git.exe'))
+        $candidates.Add((Join-Path $env:LOCALAPPDATA 'Programs\@codebufffreebuff-desktop\resources\git\ucrt64\bin\git.exe'))
+
+        # GitHub Desktop instala git en app-<version>\resources\app\git
+        $ghd = Join-Path $env:LOCALAPPDATA 'GitHubDesktop'
+        if (Test-Path -LiteralPath $ghd) {
+            $found = @(Get-ChildItem -LiteralPath $ghd -Directory -Filter 'app-*' -ErrorAction SilentlyContinue |
+                Sort-Object Name -Descending |
+                ForEach-Object { Join-Path $_.FullName 'resources\app\git\cmd\git.exe' } |
+                Where-Object { Test-Path -LiteralPath $_ })
+            if ($found.Count -gt 0) { $candidates.AddRange([string[]]$found) }
+        }
+    }
+
+    foreach ($c in $candidates) {
+        if ($c -and (Test-Path -LiteralPath $c)) { return $c }
+    }
+    return $null
+}
+
+$git = Resolve-GitPath
+if (-not $git) {
+    Fail "No encuentro git. Instala Git para Windows (https://git-scm.com/download/win) o anade su carpeta al PATH."
+}
 Write-Host "vFPC-ES datos: $repoRoot"
+Write-Host "git:          $git"
 
 # ---------------------------------------------------------------- 1. generar
 if (-not $SkipGenerate) {
@@ -190,10 +229,10 @@ if ($DryRun) {
 
 Push-Location $repoRoot
 try {
-    & git add -A
+    & $git add -A
     if ($LASTEXITCODE -ne 0) { Fail "git add fallo" }
 
-    $staged = @(& git diff --cached --name-only)
+    $staged = @(& $git diff --cached --name-only)
     if ($staged.Count -eq 0) {
         Write-Host "   Sin cambios que publicar." -ForegroundColor Yellow
         exit 0
@@ -203,7 +242,7 @@ try {
         $Message = "Datos vFPC ES: {0} aerodromos ({1})" -f $airports.Count, (Get-Date -Format 'yyyy-MM-dd')
     }
 
-    & git commit -m $Message
+    & $git commit -m $Message
     if ($LASTEXITCODE -ne 0) { Fail "git commit fallo" }
 
     if ($NoPush) {
@@ -212,7 +251,7 @@ try {
     }
 
     # 'origin HEAD' empuja a la rama del mismo nombre sin depender del upstream
-    & git push origin HEAD
+    & $git push origin HEAD
     if ($LASTEXITCODE -ne 0) { Fail "git push fallo (revisa remoto/credenciales)" }
 
     Write-Host ""
