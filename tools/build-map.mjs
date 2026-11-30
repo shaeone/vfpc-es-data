@@ -151,6 +151,7 @@ for (const [ident, pos] of extraCoords) coords.set(ident, pos);
  *  terminando la aerovia en el punto de frontera. */
 const BOUNDARY_CONTINUATIONS = [
   { from: "KORAL", airway: "N871", to: "SONSO", lat: 30.012222, lon: -12.101944, minFL: 245, maxFL: 460 },
+  { from: "NARBO", airway: "N726", to: "PESUL", lat: 40.881944, lon: -8.115, minFL: 195, maxFL: 460 },
   { from: "ISTER", airway: "N851", to: "LUNOR", lat: 40.385, lon: 5.396667, minFL: 195, maxFL: 460 },
 ];
 for (const c of BOUNDARY_CONTINUATIONS) {
