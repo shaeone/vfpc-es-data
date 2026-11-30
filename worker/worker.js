@@ -13,6 +13,9 @@
 
 const UPSTREAM = 'https://raw.githubusercontent.com/shaeone/vfpc-es-data/main/';
 const CACHE_SECONDS = 60;
+// Cambia la URL del raw cada minuto: un publish se ve sin esperar a que
+// expire una entrada vieja de la cache de Cloudflare/GitHub.
+const cacheBust = () => Math.floor(Date.now() / (CACHE_SECONDS * 1000));
 
 function jsonError(message, status) {
   return new Response(JSON.stringify({ error: message }), {
@@ -41,7 +44,7 @@ function parseIcaos(raw) {
 }
 
 async function loadAirport(icao) {
-  const upstream = await fetch(UPSTREAM + 'airports/' + icao + '.json', {
+  const upstream = await fetch(UPSTREAM + 'airports/' + icao + '.json?v=' + cacheBust(), {
     cf: { cacheTtl: CACHE_SECONDS },
   });
   if (!upstream.ok) return null;
@@ -55,7 +58,9 @@ async function loadAirport(icao) {
 }
 
 async function proxyVersion() {
-  const upstream = await fetch(UPSTREAM + 'version.json', { cf: { cacheTtl: CACHE_SECONDS } });
+  const upstream = await fetch(UPSTREAM + 'version.json?v=' + cacheBust(), {
+    cf: { cacheTtl: CACHE_SECONDS },
+  });
   if (!upstream.ok) return jsonError('not found', 404);
 
   let parsed;
