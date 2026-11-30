@@ -1,0 +1,341 @@
+{
+  "icao": "LEBG",
+  "sids": [
+    {
+      "point": "AMGAR",
+      "constraints": [
+        {
+          "min": 75,
+          "max": 145,
+          "route": [
+            "M299"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ARLUN",
+      "constraints": [
+        {
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N865"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "DGO",
+      "constraints": [
+        {
+          "min": 95,
+          "max": 660,
+          "route": [
+            "L176",
+            "L866",
+            "N725",
+            "N858",
+            "N867",
+            "N976",
+            "T429",
+            "ALEPO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "min": 85,
+          "max": 145,
+          "route": [
+            "L866",
+            "L176",
+            "N725",
+            "N858",
+            "N867",
+            "N976",
+            "T429"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "min": 145,
+          "max": 660,
+          "route": [
+            "N725",
+            "L176",
+            "L866",
+            "N858",
+            "N867",
+            "N976",
+            "T429",
+            "ALEPO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "min": 195,
+          "max": 660,
+          "route": [
+            "N858",
+            "L176",
+            "L866",
+            "N725",
+            "N867",
+            "N976",
+            "T429",
+            "ALEPO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N867",
+            "L176",
+            "L866",
+            "N725",
+            "N858",
+            "N976",
+            "T429",
+            "ALEPO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "min": 145,
+          "max": 660,
+          "route": [
+            "N976",
+            "L176",
+            "L866",
+            "N725",
+            "N858",
+            "N867",
+            "T429",
+            "ALEPO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "min": 145,
+          "max": 660,
+          "route": [
+            "T429",
+            "L176",
+            "L866",
+            "N725",
+            "N858",
+            "N867",
+            "N976",
+            "ALEPO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "NEA",
+      "constraints": [
+        {
+          "min": 95,
+          "max": 660,
+          "route": [
+            "L14",
+            "M299",
+            "N864",
+            "N976",
+            "P181"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "min": 95,
+          "max": 145,
+          "route": [
+            "M299",
+            "L14",
+            "N864",
+            "N976",
+            "P181"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N864",
+            "L14",
+            "M299",
+            "N976",
+            "P181"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N976",
+            "L14",
+            "M299",
+            "N864",
+            "P181"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "min": 145,
+          "max": 660,
+          "route": [
+            "P181",
+            "L14",
+            "M299",
+            "N864",
+            "N976"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "RATAS",
+      "constraints": [
+        {
+          "min": 115,
+          "max": 660,
+          "route": [
+            "N725",
+            "N864"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N864",
+            "N725"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "UNGAS",
+      "constraints": [
+        {
+          "min": 145,
+          "max": 660,
+          "route": [
+            "N865",
+            "Y753"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "min": 75,
+          "max": 245,
+          "route": [
+            "Y753",
+            "N865"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -8,12 +8,13 @@
 
       1. bun tools/build-airports.mjs   (source -> airports)
       2. bun tools/validate-airports.mjs     (aborta si algun aerodromo no valida)
-      3. Deja vfpc_config.json apuntando al worker y limpia los restos del
-         montaje estatico anterior (airport/, version, .nojekyll)
+      3. Genera airport/<ICAO> y version desde airports/<ICAO>.json y
+         version.json, y deja vfpc_config.json apuntando al worker.
       4. git add + commit + push (salvo -DryRun o -NoPush)
 
-    El worker sirve airports/<ICAO>.json como airport?icao=<ICAO> (array) y
-    version.json como version.
+    El worker sirve airports/<ICAO>.json como airport?icao=<ICAO> (array),
+    airport/<ICAO> (objeto) y version.json como version. La copia estatica
+    airport/<ICAO> + version tambien queda publicada en GitHub Pages.
 
 .PARAMETER DllBaseUrl
     URL que se escribe en vfpc_config.json, o sea la que usa el DLL.
@@ -190,24 +191,22 @@ if (-not (Test-Path -LiteralPath $sourceDir)) {
 
 Write-Host ("   {0} aerodromos y version.json correctos" -f $airports.Count)
 
-# ------------------------------------------------ 3. config y limpieza
-Write-Step "3/4 Configuracion y limpieza"
+# ------------------------------------------------ 3. config y estaticos
+Write-Step "3/4 Configuracion y ficheros estaticos"
 
-# El worker sirve airports/<ICAO>.json y version.json. Estas copias sin
-# extension eran del montaje estatico anterior: si quedan, se borran.
-$legacy = @(
-    $servedVersion,
-    $servedAirportDir,
-    (Join-Path $repoRoot '.nojekyll')
-)
-foreach ($item in $legacy) {
-    if (Test-Path -LiteralPath $item) {
-        Remove-Item -LiteralPath $item -Recurse -Force
-        Write-Host "   eliminado $(Split-Path -Leaf $item)"
-    }
+# El plugin tambien puede pedir airport/<ICAO> y version (sin extension).
+# Se publican como copia exacta de airports/<ICAO>.json y version.json.
+if (Test-Path -LiteralPath $servedAirportDir) {
+    Remove-Item -LiteralPath $servedAirportDir -Recurse -Force
 }
+New-Item -ItemType Directory -Path $servedAirportDir | Out-Null
+foreach ($file in $airports) {
+    Copy-Item -LiteralPath $file.FullName -Destination (Join-Path $servedAirportDir $file.BaseName) -Force
+}
+Copy-Item -LiteralPath $versionFile -Destination $servedVersion -Force
+New-Item -ItemType File -Path (Join-Path $repoRoot '.nojekyll') -Force | Out-Null
 
-Write-Host ("   {0} ficheros en airports/" -f $airports.Count)
+Write-Host ("   {0} ficheros en airports/ y airport/ + version + .nojekyll" -f $airports.Count)
 
 # ------------------------------------------------------- config del plugin
 if (-not $DllBaseUrl) { $DllBaseUrl = $defaultDllBaseUrl }
@@ -230,6 +229,10 @@ Write-Host ""
 Write-Host "   Lo que pide el DLL (worker):" -ForegroundColor DarkGray
 Write-Host "     ${DllBaseUrl}version"
 Write-Host "     ${DllBaseUrl}airport?icao=LEMD"
+Write-Host "     ${DllBaseUrl}airport/LEMD"
+Write-Host "   Copia estatica (GitHub Pages):" -ForegroundColor DarkGray
+Write-Host "     https://shaeone.github.io/vfpc-es-data/version"
+Write-Host "     https://shaeone.github.io/vfpc-es-data/airport/LEMD"
 
 # ------------------------------------------------------------------ 4. git
 Write-Step "4/4 Git"

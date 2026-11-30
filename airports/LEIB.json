@@ -191,6 +191,9 @@
             "LEMH",
             "LESL"
           ],
+          "route": [
+            "ELTAN"
+          ],
           "alerts": [
             {
               "warn": true,
@@ -208,7 +211,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOTAX (FRA: permitido por RAD 2B (LE2677, LE3150))"
             }
           ]
         }

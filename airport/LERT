@@ -1,0 +1,102 @@
+{
+  "icao": "LERT",
+  "sids": [
+    {
+      "point": "HIJ",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "route": [
+            "M30",
+            "N10",
+            "N857",
+            "Z230"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ALCOL",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "route": [
+            "N747",
+            "N871"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "PIMOS",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "route": [
+            "M445",
+            "M985",
+            "N869"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "MGA",
+      "constraints": [
+        {
+          "route": [
+            "L112",
+            "L195",
+            "M744",
+            "M985",
+            "M999",
+            "N493",
+            "N851",
+            "N869",
+            "Z901"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ONUBA",
+      "constraints": [
+        {
+          "route": [
+            "N747"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

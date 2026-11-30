@@ -11,7 +11,7 @@ HIJ     dir=even   route="M30;N10;N857;Z230" note="ES: aerovias y niveles del AI
 # ALCOL: N747 <- VULPE FL95-660 | N747 -> KUKAL FL95-660 | N871 <- MAR FL95-660 | N871 -> PIPHU FL95-660
 ALCOL   dir=even   route="N747;N871" note="ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
 # PIMOS: M445 -> RIXUR FL145-660 | M985 -> MGA FL85-660 | M985 <- XAVIR FL85-660 | N864 <- OGROH FL85-660 | N869 -> GALTO FL85-660 | N869 <- MGA FL85-660
-PIMOS   dir=odd    route="M445;M985;N869;N864" note="ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
+PIMOS   dir=odd    route="M445;M985;N869" note="ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
 # MGA: L112 -> NESDA FL105-660 | L195 -> INKAL FL95-660 | M744 -> MAR FL95-660 | M744 <- UMUKA FL95-660 | M985 <- PIMOS FL85-660 | M985 -> VIBAS FL95-660 | M999 -> PODES FL155-660 | N493 -> BERUM FL155-660 | N851 <- BRIKE FL145-660 | N851 -> RIXUR FL145-660 | N869 <- BLN FL95-660 | N869 -> PIMOS FL85-660 | Z901 -> EPATA FL95-145
 MGA     route="L112;L195;M744;M985;M999;N493;N851;N869;Z901" note="ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
 # ONUBA: N747 <- NAPES FL95-660 | N747 -> PIMUR FL95-660

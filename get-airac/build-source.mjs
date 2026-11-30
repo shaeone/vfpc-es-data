@@ -337,11 +337,19 @@ function buildRow(row, ctx, sidsFor) {
     kept.push(alt.trim());
   }
 
-  // 1) aerovias declaradas: se conservan; se avisa si el AIP no las confirma
+  // 1) aerovias declaradas: se conservan; se avisa si el AIP no las confirma.
+  //    Si el AIP solo las publica de entrada al punto, no sirven para una
+  //    salida SID: se anotan pero no se ponen en route (p. ej. N728 en DEMOS).
   for (const a of declaredAirways) {
-    add(a);
-    if (!adjacentSegs.some((s) => normAirway(a) === normAirway(s.airway)))
+    const matching = adjacentSegs.filter((s) => normAirway(a) === normAirway(s.airway));
+    if (!matching.length) {
+      add(a);
       notes.push(`${a} no consta en el AIP desde ${row.point}`);
+    } else if (!matching.some((s) => s.direction === "out")) {
+      notes.push(`${a} solo en sentido de entrada al punto; no se usa en la salida`);
+    } else {
+      add(a);
+    }
   }
   for (const k of kept) add(k);
 
@@ -352,12 +360,13 @@ function buildRow(row, ctx, sidsFor) {
     const v = verdict(row.point, target, probe, acc, fraMinFL);
     if (v.status !== "ERR") {
       add(target);
-      const same = adjacentSegs.find((s) => s.to === target || s.from === target);
+      const same = outSegs.find((s) => s.to === target || s.from === target);
       if (same) notes.push(`DCT ${target} es el tramo de ${same.airway}`);
       else if (v.status === "WRN") notes.push(`DCT ${target} solo con aviso (${v.reason})`);
+      else if (v.reason.includes("2B")) notes.push(`DCT ${target} (${v.reason})`);
       continue;
     }
-    const asAirway = adjacentSegs.find((s) => s.to === target || s.from === target);
+    const asAirway = outSegs.find((s) => s.to === target || s.from === target);
     if (asAirway) {
       add(asAirway.airway);
       notes.push(`${target} no es directo: ${asAirway.airway} ${flBand(asAirway)}`);
@@ -366,9 +375,6 @@ function buildRow(row, ctx, sidsFor) {
     }
   }
 
-  // 3) aerovias publicadas en el AIP: se anaden a la ruta de la fila sin
-  //    tocar dir, min, max, dests ni nodests, para que todos los puntos que
-  //    ya existen tengan las continuaciones del En-route.
   const knownAirways = () =>
     new Set(
       options
@@ -376,7 +382,33 @@ function buildRow(row, ctx, sidsFor) {
         .filter((v) => AIRWAY_RE.test(v))
         .map((v) => normAirway(v))
     );
-  for (const s of adjacentSegs) {
+
+  // 2b) directos publicados en RAD 3B desde este punto y que no estaban
+  //     declarados en la fuente. Asi los puntos nuevos (DEMOS, RIVEM, NEXEP)
+  //     no se quedan sin las continuaciones que el RAD si permite.
+  const explicit = new Map();
+  for (const r of dctRowsFor(row.point)) {
+    if (r.from !== row.point || !r.available) continue;
+    if (r.maxFL != null && r.maxFL <= lo) continue;
+    if (r.minFL != null && r.minFL >= hi) continue;
+    explicit.set(r.to, r.id);
+  }
+  for (const [target, id] of explicit) {
+    if (target === row.point || options.includes(target)) continue;
+    if (knownAirways().has(normAirway(target))) continue;
+    add(target);
+    notes.push(`DCT ${target} publicado en RAD 3B (${id})`);
+  }
+
+  // 3) aerovias publicadas en el AIP: solo las que salen del punto y caen
+  //    dentro de la banda de niveles de la fila. Las de solo entrada no son
+  //    continuaciones validas de una salida SID.
+  const outInBand = outSegs.filter((s) => {
+    const sMin = s.minFL ?? 0;
+    const sMax = s.maxFL ?? 660;
+    return sMax > lo && sMin < hi;
+  });
+  for (const s of outInBand) {
     if (!knownAirways().has(normAirway(s.airway))) add(s.airway);
   }
 
@@ -385,12 +417,12 @@ function buildRow(row, ctx, sidsFor) {
   );
   const undeclared = [
     ...new Set(
-      adjacentSegs
+      outInBand
         .filter((s) => !inOptions.has(normAirway(s.airway)))
         .map((s) => `${s.airway}->${s.to} ${flBand(s)}`)
     ),
   ];
-  if (undeclared.length) notes.push(`AIP tambien: ${undeclared.join(", ")}`);
+  if (undeclared.length) notes.push(`AIP tambien (salida): ${undeclared.join(", ")}`);
 
   const sids = [...new Set([...row.sids, ...(sidsFor(row.point) ?? [])])].sort();
   const base = ctx.hasSids

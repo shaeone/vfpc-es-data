@@ -1,0 +1,108 @@
+{
+  "icao": "LEZG",
+  "sids": [
+    {
+      "point": "SURCO",
+      "constraints": [
+        {
+          "route": [
+            "M601"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "MARIO",
+      "constraints": [
+        {
+          "route": [
+            "M601"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "GRAUS",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "route": [
+            "M601",
+            "N860"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "PONEN",
+      "constraints": [
+        {
+          "route": [
+            "N870",
+            "T600"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "CMA",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "route": [
+            "M176",
+            "Z596"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ALEPO",
+      "constraints": [
+        {
+          "route": [
+            "N10",
+            "N857",
+            "DGO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

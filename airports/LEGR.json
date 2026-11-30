@@ -31,7 +31,8 @@
             "L58",
             "M985",
             "N865",
-            "T249"
+            "T249",
+            "ROLAS"
           ],
           "alerts": [
             {
@@ -51,12 +52,13 @@
             "N10",
             "N747",
             "N857",
-            "Z180"
+            "Z180",
+            "SANTA"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SANTA es el tramo de M744"
             }
           ]
         }

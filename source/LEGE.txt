@@ -7,17 +7,17 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # BGR: L110 <- GIR FL95-245 | L110 -> DIBER FL95-660 | L16 <- DALIN FL95-660 | L16 -> NUCAT FL75-195 | M984 -> BISBA FL95-145 | N855 <- FEVIK FL95-660 | N855 -> KANIG FL95-660 | N975 <- NENDA FL145-660 | N975 -> BISBA FL95-660 | T410 <- SLL FL145-660
-BGR     BGR1A BGR1B BGR1W BGR4Z BGR5H BGR6G dir=even   min=95    max=660   dests=LF,EB,EG,EH,ED,EF,EK,EN  route="N855;L110;L16;M984;N975;T410;KANIG" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT KANIG es el tramo de N855"
-BGR     BGR1A BGR1B BGR1W BGR4Z BGR5H BGR6G dir=odd    min=95    max=305   dests=LEPA,LEIB,LESB,LESJ  route="N855;L110;L16;M984;N975;T410" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-BGR     BGR1A BGR1B BGR1W BGR4Z BGR5H BGR6G dir=odd    min=95    max=245   dests=LEMH,LESL  route="L16;L110;M984;N855;N975;T410" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-BGR     BGR1A BGR1B BGR1W BGR4Z BGR5H BGR6G dir=odd    min=95    max=660   route="L16;L110;M984;N855;N975;T410" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-BGR     BGR1A BGR1B BGR1W BGR4Z BGR5H BGR6G dir=odd    min=95    max=660   route="N855;L110;L16;M984;N975;T410" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BGR     BGR1A BGR1B BGR1W BGR4Z BGR5H BGR6G dir=even   min=95    max=660   dests=LF,EB,EG,EH,ED,EF,EK,EN  route="N855;L110;L16;M984;N975;KANIG;MAK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT KANIG es el tramo de N855"
+BGR     BGR1A BGR1B BGR1W BGR4Z BGR5H BGR6G dir=odd    min=95    max=305   dests=LEPA,LEIB,LESB,LESJ  route="N855;L110;L16;M984;N975;MAK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BGR     BGR1A BGR1B BGR1W BGR4Z BGR5H BGR6G dir=odd    min=95    max=245   dests=LEMH,LESL  route="L16;L110;M984;N855;N975;MAK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BGR     BGR1A BGR1B BGR1W BGR4Z BGR5H BGR6G dir=odd    min=95    max=660   route="L16;L110;M984;N855;N975;MAK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BGR     BGR1A BGR1B BGR1W BGR4Z BGR5H BGR6G dir=odd    min=95    max=660   route="N855;L110;L16;M984;N975;MAK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # GEANT: N727 -> GIR FL195-660
 GEANT   GEANT1A GEANT1B GEANT1H GEANT2G dir=even   min=195   route="N727" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # MAMUK: L110 -> GIR FL95-305 | L110 <- LATRO FL95-305 | N31 <- BERGA FL125-245 | N31 -> SLL FL125-245
-MAMUK   MAMUK1A MAMUK1B MAMUK2G MAMUK3H dir=odd    min=95    max=195   dests=LELL,LEBL,LEDA,LESU  route="L110;N31" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-MAMUK   MAMUK1A MAMUK1B MAMUK2G MAMUK3H dir=odd    min=95    max=295   dests=LEBB,LEBG,LEPP,LERJ,LESO,LEVT,LEXJ  route="L110;N31" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-MAMUK   MAMUK1A MAMUK1B MAMUK2G MAMUK3H dir=odd    min=95    max=305   dests=LEAS,LEVD,LELN,LPPR,LECO,LEST,LEVX  route="L110;N31" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-MAMUK   MAMUK1A MAMUK1B MAMUK2G MAMUK3H dir=odd    min=95    max=660   route="L110;N31" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MAMUK   MAMUK1A MAMUK1B MAMUK2G MAMUK3H dir=odd    min=95    max=195   dests=LELL,LEBL,LEDA,LESU  route="L110;N31;SLL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
+MAMUK   MAMUK1A MAMUK1B MAMUK2G MAMUK3H dir=odd    min=95    max=295   dests=LEBB,LEBG,LEPP,LERJ,LESO,LEVT,LEXJ  route="L110;N31;SLL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
+MAMUK   MAMUK1A MAMUK1B MAMUK2G MAMUK3H dir=odd    min=95    max=305   dests=LEAS,LEVD,LELN,LPPR,LECO,LEST,LEVX  route="L110;N31;SLL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
+MAMUK   MAMUK1A MAMUK1B MAMUK2G MAMUK3H dir=odd    min=95    max=660   route="L110;N31;SLL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
 # VIBOK: M601 -> REBUL FL105-660 | M601 <- CAVES FL105-660 | T410 -> SLL FL145-660 | T410 <- ARBEK FL195-660
 VIBOK   VIBOK1G VIBOK1H min=95    max=195   dests=LERS  route="M601;T410" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

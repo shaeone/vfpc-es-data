@@ -1,0 +1,82 @@
+{
+  "icao": "LERJ",
+  "sids": [
+    {
+      "point": "MIRPO",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "route": [
+            "N976",
+            "T430"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "VEGEL",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "route": [
+            "L866"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "GARVU",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "route": [
+            "N10",
+            "N857",
+            "Q210"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "DGO",
+      "constraints": [
+        {
+          "route": [
+            "L176",
+            "L866",
+            "N725",
+            "N858",
+            "N867",
+            "N976",
+            "T429",
+            "ALEPO"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

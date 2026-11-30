@@ -1,0 +1,36 @@
+{
+  "icao": "LERI",
+  "sids": [
+    {
+      "point": "VAB",
+      "constraints": [
+        {
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "YES",
+      "constraints": [
+        {
+          "route": [
+            "M143",
+            "M985",
+            "N747"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

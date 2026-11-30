@@ -1,0 +1,124 @@
+{
+  "icao": "LEAM",
+  "sids": [
+    {
+      "point": "AGIDO",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 105,
+          "max": 660,
+          "route": [
+            "M192",
+            "ROLAS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ROLAS (FRA: permitido por RAD 2B (LE2047, LE3076))"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "DOSEK",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N860",
+            "RESTU"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT RESTU (FRA: permitido por RAD 2B (LE2317, LE3046))"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ESILA",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 135,
+          "max": 660,
+          "route": [
+            "N865",
+            "UNTOS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT UNTOS (FRA: permitido por RAD 2B (LE2370, LE3226))"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "KUNEN",
+      "constraints": [
+        {
+          "min": 105,
+          "max": 660,
+          "route": [
+            "L112",
+            "NESDA"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT NESDA (FRA: permitido por RAD 2B (LE2710, LE2881))"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "RISPO",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "M143",
+            "TOSGA"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT TOSGA (FRA: permitido por RAD 2B (LE3065, LE3198))"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "VADAT",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N860",
+            "GONZA"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT GONZA es el tramo de N860"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

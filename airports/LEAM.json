@@ -15,7 +15,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ROLAS es el tramo de M192"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ROLAS (FRA: permitido por RAD 2B (LE2047, LE3076))"
             }
           ]
         }
@@ -35,7 +35,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT RESTU es el tramo de N860"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT RESTU (FRA: permitido por RAD 2B (LE2317, LE3046))"
             }
           ]
         }
@@ -55,7 +55,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT UNTOS (FRA: permitido por RAD 2B (LE2370, LE3226))"
             }
           ]
         }
@@ -74,7 +74,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT NESDA es el tramo de L112"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT NESDA (FRA: permitido por RAD 2B (LE2710, LE2881))"
             }
           ]
         }
@@ -94,7 +94,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT TOSGA es el tramo de M143"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT TOSGA (FRA: permitido por RAD 2B (LE3065, LE3198))"
             }
           ]
         }
@@ -108,12 +108,13 @@
           "min": 95,
           "max": 660,
           "route": [
-            "N860"
+            "N860",
+            "GONZA"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT GONZA es el tramo de N860"
             }
           ]
         }

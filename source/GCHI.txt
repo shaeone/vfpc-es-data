@@ -17,7 +17,7 @@ YELBE   YELBE1X        dir=odd    min=90    dests=GCLP,GCTS  note="ES: SID del A
 # LPC: sin tramos de aerovia en el AIP
 LPC     LPC2X          dir=odd    min=60    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # TFN: N602 <- KASAS FL95-660 | N728 -> LOMAS FL95-660 | N728 <- BRICK FL95-660 | T274 <- GDV FL95-660
-TFN     TFN2X          dir=odd    min=100   dests=GCXO  route="N728;N602;T274" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+TFN     TFN2X          dir=odd    min=100   dests=GCXO  route="N728" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # TFS: T770 -> URQUI FL95-660
 TFS     dir=odd    min=60    dests=GCGM  route="T770" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # BOXCO: sin tramos de aerovia en el AIP

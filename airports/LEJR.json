@@ -94,8 +94,7 @@
             "N10",
             "N851",
             "N871",
-            "Z19",
-            "Z53"
+            "Z19"
           ],
           "alerts": [
             {
@@ -129,12 +128,13 @@
         {
           "dir": "EVEN",
           "route": [
-            "M744"
+            "M744",
+            "SVL"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SVL (FRA: permitido por RAD 2B (LE3117, LE3170))"
             }
           ]
         }

@@ -6,10 +6,52 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "min": 165,
+          "max": 195,
+          "route": [
+            "BERUX"
+          ],
           "alerts": [
             {
               "warn": true,
               "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "max": 245,
+          "route": [
+            "BERUX",
+            "PETEK",
+            "RIPEL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "dir": "EVEN",
+          "min": 245,
+          "max": 660,
+          "route": [
+            "BERUX",
+            "HIDRA",
+            "KOPAS",
+            "MUDOS",
+            "PASAS",
+            "PETEK",
+            "PITAX",
+            "RIPEL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT HIDRA (FRA: permitido por RAD 2B (LE2889, LE2649)); DCT KOPAS (FRA: permitido por RAD 2B (LE2889, LE2693)); DCT MUDOS (FRA: permitido por RAD 2B (LE2889, LE2847)); DCT PASAS (FRA: permitido por RAD 2B (LE2889, LE2968)); DCT PITAX (FRA: permitido por RAD 2B (LE2889, LE3006))"
             }
           ]
         }
@@ -20,6 +62,12 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "min": 165,
+          "max": 660,
+          "route": [
+            "DIXIS",
+            "ADVAT"
+          ],
           "alerts": [
             {
               "warn": true,
@@ -120,9 +168,6 @@
       "constraints": [
         {
           "dir": "ODD",
-          "route": [
-            "N726"
-          ],
           "alerts": [
             {
               "warn": true,
@@ -137,13 +182,37 @@
       "constraints": [
         {
           "dir": "ODD",
+          "min": 55,
+          "max": 245,
           "route": [
-            "N728"
+            "GUNTI",
+            "KOMUT",
+            "LUTAK"
           ],
           "alerts": [
             {
               "warn": true,
               "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 245,
+          "max": 660,
+          "route": [
+            "GUNTI",
+            "KOMUT",
+            "LUTAK",
+            "KORUL",
+            "LOTEE",
+            "SOSOV",
+            "ADVAT"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT KORUL (FRA: permitido por RAD 2B (LE2274, LE2703)); DCT LOTEE (FRA: permitido por RAD 2B (LE2274, LE2747)); DCT SOSOV (FRA: permitido por RAD 2B (LE2274, LE3149)); DCT ADVAT (FRA: permitido por RAD 2B (LE2274, LE2036))"
             }
           ]
         }
@@ -161,7 +230,10 @@
             "N728",
             "N733",
             "P600",
-            "M190"
+            "MUDOS",
+            "PETEK",
+            "RETEN",
+            "RIPEL"
           ],
           "alerts": [
             {
@@ -179,7 +251,10 @@
             "N728",
             "N733",
             "P600",
-            "M190"
+            "MUDOS",
+            "PETEK",
+            "RETEN",
+            "RIPEL"
           ],
           "alerts": [
             {
@@ -197,7 +272,10 @@
             "N726",
             "N733",
             "P600",
-            "M190"
+            "MUDOS",
+            "PETEK",
+            "RETEN",
+            "RIPEL"
           ],
           "alerts": [
             {
@@ -215,7 +293,10 @@
             "N726",
             "N728",
             "P600",
-            "M190"
+            "MUDOS",
+            "PETEK",
+            "RETEN",
+            "RIPEL"
           ],
           "alerts": [
             {
@@ -233,7 +314,10 @@
             "N726",
             "N728",
             "N733",
-            "M190"
+            "MUDOS",
+            "PETEK",
+            "RETEN",
+            "RIPEL"
           ],
           "alerts": [
             {

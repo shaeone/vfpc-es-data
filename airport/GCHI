@@ -1,0 +1,174 @@
+{
+  "icao": "GCHI",
+  "sids": [
+    {
+      "point": "ARACO",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 60,
+          "dests": [
+            "GCLA"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "KOPUD",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 60,
+          "dests": [
+            "GCFV"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "LARYS",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 60,
+          "dests": [
+            "GCRR"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "YELBE",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 90,
+          "dests": [
+            "GCLP",
+            "GCTS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "LPC",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 60,
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "TFN",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 100,
+          "dests": [
+            "GCXO"
+          ],
+          "route": [
+            "N728"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "TFS",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 60,
+          "dests": [
+            "GCGM"
+          ],
+          "route": [
+            "T770"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "BOXCO",
+      "constraints": [
+        {
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ESIQE",
+      "constraints": [
+        {
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "NASOL",
+      "constraints": [
+        {
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

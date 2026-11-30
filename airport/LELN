@@ -1,0 +1,60 @@
+{
+  "icao": "LELN",
+  "sids": [
+    {
+      "point": "RATAS",
+      "constraints": [
+        {
+          "route": [
+            "N725",
+            "N864"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ZMR",
+      "constraints": [
+        {
+          "route": [
+            "L155",
+            "M30",
+            "N733",
+            "N873",
+            "N976"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ROVAK",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "route": [
+            "M30",
+            "N725"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

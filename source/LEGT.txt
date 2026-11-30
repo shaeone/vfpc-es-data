@@ -7,15 +7,15 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # CJN: L150 <- RBO FL145-660 | L150 -> VILLA FL?-660 | L27 -> BRITO FL?-660 | L27 <- INTAX FL?-660 | M143 -> ULSES FL?-660 | N10 <- PINAR FL?-660 | N10 -> VTB FL?-660 | N733 -> BENED FL?-660 | N733 <- DISKO FL145-660 | N975 -> ADUXO FL?-660 | N975 <- PALIO FL?-660 | Z245 <- TERSA FL145-660
-CJN     CJN4H          max=660   route="L150;L27;M143;N10;N733;N975;Z245" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-CJN     CJN4H          max=660   route="L27;L150;M143;N10;N733;N975;Z245" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-CJN     CJN4H          max=660   route="M143;L150;L27;N10;N733;N975;Z245" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-CJN     CJN4H          max=660   route="N10;L150;L27;M143;N733;N975;Z245" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-CJN     CJN4H          max=660   route="N733;L150;L27;M143;N10;N975;Z245" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-CJN     CJN4H          max=660   route="N975;L150;L27;M143;N10;N733;Z245" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+CJN     CJN4H          max=660   route="L150;L27;M143;N10;N733;N975" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+CJN     CJN4H          max=660   route="L27;L150;M143;N10;N733;N975" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+CJN     CJN4H          max=660   route="M143;L150;L27;N10;N733;N975" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+CJN     CJN4H          max=660   route="N10;L150;L27;M143;N733;N975" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+CJN     CJN4H          max=660   route="N733;L150;L27;M143;N10;N975" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+CJN     CJN4H          max=660   route="N975;L150;L27;M143;N10;N733" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # NVS: L155 <- AVILA FL?-660 | L155 -> VTB FL145-660 | L185 <- LUPES FL?-660 | M871 <- DIPOL FL?-660 | M871 -> PDT FL145-660 | Z230 <- TLD FL?-660
-NVS     NVS3H          min=145   max=660   route="L155;M871;L185;Z230" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-NVS     NVS3H          min=145   max=660   route="M871;L155;L185;Z230" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+NVS     NVS3H          min=145   max=660   route="L155;M871" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+NVS     NVS3H          min=145   max=660   route="M871;L155" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # PINAR: N10 -> CJN FL?-660 | N10 <- BAN FL?-660 | N870 <- RBO FL?-660 | N870 -> SEGRE FL?-660
 PINAR   PINAR3J        max=660   route="N10;N870" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 PINAR   PINAR3J        max=660   route="N870;N10" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
@@ -29,14 +29,14 @@ SIE     SIE3J          max=660   route="N858;N865;T430" note="ES: SID del AIP de
 SIE     SIE3J          max=660   route="N865;N858;T430" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 SIE     SIE3J          max=660   route="T430;N858;N865" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # TLD: L184 -> RBO FL195-660 | N858 -> SIE FL?-660 | N858 <- PARKA FL145-660 | N864 -> DOPEN FL?-660 | N864 <- DISKO FL?-660 | N975 -> GOTOR FL?-660 | N975 <- NATPA FL?-660 | Z230 -> NVS FL?-660 | Z230 <- USOKO FL?-660 | Z405 <- BARDI FL165-660 | Z405 -> VTB FL145-660 | Z409 <- RUKER FL?-660
-TLD     TLD2H          min=195   max=660   route="L184;N858;N864;N975;Z230;Z405;Z409" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-TLD     TLD2H          max=660   route="N858;L184;N864;N975;Z230;Z405;Z409" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-TLD     TLD2H          max=660   route="N864;L184;N858;N975;Z230;Z405;Z409" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-TLD     TLD2H          max=660   route="N975;L184;N858;N864;Z230;Z405;Z409" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-TLD     TLD2H          max=660   route="Z230;L184;N858;N864;N975;Z405;Z409" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-TLD     TLD2H          min=145   max=660   route="Z405;L184;N858;N864;N975;Z230;Z409" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+TLD     TLD2H          min=195   max=660   route="L184;N858;N864;N975;Z230;Z405;BEXID" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+TLD     TLD2H          max=660   route="N858;L184;N864;N975;Z230;Z405;BEXID" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+TLD     TLD2H          max=660   route="N864;L184;N858;N975;Z230;Z405;BEXID" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+TLD     TLD2H          max=660   route="N975;L184;N858;N864;Z230;Z405;BEXID" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+TLD     TLD2H          max=660   route="Z230;L184;N858;N864;N975;Z405;BEXID" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+TLD     TLD2H          min=145   max=660   route="Z405;L184;N858;N864;N975;Z230;BEXID" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # VTB: L155 <- NVS FL145-660 | N10 -> INPAN FL?-660 | N10 <- CJN FL?-660 | N865 -> SIE FL145-660 | N865 <- BEXID FL?-660 | N867 -> IDEVU FL?-660 | N867 <- RBO FL195-660 | N871 -> PALIO FL145-660 | N871 <- ETANA FL?-660 | Z405 <- TLD FL145-660
-VTB     VTB2H          max=660   route="N10;N865;N867;N871;L155;Z405" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-VTB     VTB2H          min=145   max=660   route="N865;N10;N867;N871;L155;Z405" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-VTB     VTB2H          max=660   route="N867;N10;N865;N871;L155;Z405" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-VTB     VTB2H          min=145   max=660   route="N871;N10;N865;N867;L155;Z405" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+VTB     VTB2H          max=660   route="N10;N865;N867;N871" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+VTB     VTB2H          min=145   max=660   route="N865;N10;N867;N871" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+VTB     VTB2H          max=660   route="N867;N10;N865;N871" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+VTB     VTB2H          min=145   max=660   route="N871;N10;N865;N867" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

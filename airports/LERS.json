@@ -15,8 +15,7 @@
           "route": [
             "N863",
             "N725",
-            "T410",
-            "T113"
+            "T410"
           ],
           "alerts": [
             {
@@ -47,8 +46,7 @@
           "route": [
             "N863",
             "N725",
-            "T410",
-            "T113"
+            "T410"
           ],
           "alerts": [
             {
@@ -91,8 +89,7 @@
           "route": [
             "N863",
             "N725",
-            "T410",
-            "T113"
+            "T410"
           ],
           "alerts": [
             {
@@ -138,8 +135,7 @@
           "route": [
             "N863",
             "N725",
-            "T410",
-            "T113"
+            "T410"
           ],
           "alerts": [
             {
@@ -187,8 +183,7 @@
           "route": [
             "N863",
             "N725",
-            "T410",
-            "T113"
+            "T410"
           ],
           "alerts": [
             {
@@ -204,8 +199,7 @@
           "route": [
             "N863",
             "N725",
-            "T410",
-            "T113"
+            "T410"
           ],
           "alerts": [
             {
@@ -221,8 +215,7 @@
           "route": [
             "N725",
             "N863",
-            "T410",
-            "T113"
+            "T410"
           ],
           "alerts": [
             {
@@ -265,12 +258,14 @@
             "Q700",
             "Z167",
             "Z174",
-            "N31"
+            "EXMOR",
+            "MOSUN",
+            "FIFAH"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. quitado DCT MOSUN (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); quitado DCT FIFAH (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031)"
             }
           ]
         },
@@ -304,7 +299,7 @@
             "Q700",
             "Z167",
             "Z174",
-            "N31"
+            "EXMOR"
           ],
           "alerts": [
             {
@@ -354,12 +349,14 @@
             "Q700",
             "Z167",
             "Z174",
-            "N31"
+            "EXMOR",
+            "MOSUN",
+            "FIFAH"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. quitado DCT MOSUN (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); quitado DCT FIFAH (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031)"
             }
           ]
         },
@@ -405,7 +402,7 @@
             "Q700",
             "Z167",
             "Z174",
-            "N31"
+            "EXMOR"
           ],
           "alerts": [
             {
@@ -458,12 +455,14 @@
             "Q700",
             "Z167",
             "Z174",
-            "N31"
+            "EXMOR",
+            "MOSUN",
+            "FIFAH"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. quitado DCT MOSUN (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); quitado DCT FIFAH (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031)"
             }
           ]
         },
@@ -512,7 +511,7 @@
             "Q700",
             "Z167",
             "Z174",
-            "N31"
+            "EXMOR"
           ],
           "alerts": [
             {
@@ -567,12 +566,14 @@
             "Q700",
             "Z167",
             "Z174",
-            "N31"
+            "EXMOR",
+            "MOSUN",
+            "FIFAH"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. quitado DCT MOSUN (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); quitado DCT FIFAH (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031)"
             }
           ]
         },
@@ -623,7 +624,7 @@
             "Q700",
             "Z167",
             "Z174",
-            "N31"
+            "EXMOR"
           ],
           "alerts": [
             {
@@ -646,12 +647,14 @@
             "Q700",
             "Z167",
             "Z174",
-            "N31"
+            "EXMOR",
+            "MOSUN",
+            "FIFAH"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. quitado DCT MOSUN (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); quitado DCT FIFAH (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031)"
             }
           ]
         },
@@ -670,7 +673,7 @@
             "Q700",
             "Z167",
             "Z174",
-            "N31"
+            "EXMOR"
           ],
           "alerts": [
             {
@@ -701,12 +704,14 @@
             "N975",
             "Z167",
             "Z174",
-            "N31"
+            "EXMOR",
+            "MOSUN",
+            "FIFAH"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. quitado DCT MOSUN (LECBACC por debajo de FL245 tiene limite de DCT 0 NM: no se admite directo); quitado DCT FIFAH (LECBACC por debajo de FL245 tiene limite de DCT 0 NM: no se admite directo); DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031)"
             }
           ]
         },
@@ -724,12 +729,14 @@
             "Q700",
             "Z167",
             "Z174",
-            "N31"
+            "EXMOR",
+            "MOSUN",
+            "FIFAH"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. quitado DCT MOSUN (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); quitado DCT FIFAH (RAD 2B (LE2172): desde BCN solo se admite DCT hacia ANTON, CAVES, CORDA, DIPES, FEVIK, GARBI, LORES, RODRA, SADUR, SALON); DCT MOSUN publicado en RAD 3B (EG5026); DCT FIFAH publicado en RAD 3B (EG51031)"
             }
           ]
         }
@@ -1049,9 +1056,7 @@
             "LEZG"
           ],
           "route": [
-            "N860",
-            "N862",
-            "Y80"
+            "N860"
           ],
           "alerts": [
             {

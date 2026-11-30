@@ -104,7 +104,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT PAPOS es el tramo de N863"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT PAPOS (FRA: permitido por RAD 2B (LE2321, LE2965))"
             }
           ]
         },
@@ -128,7 +128,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT PAPOS es el tramo de N863"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT PAPOS (FRA: permitido por RAD 2B (LE2321, LE2965))"
             }
           ]
         },
@@ -165,7 +165,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT PAPOS es el tramo de N863"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT PAPOS (FRA: permitido por RAD 2B (LE2321, LE2965))"
             }
           ]
         },
@@ -180,7 +180,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT PAPOS es el tramo de N863"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT PAPOS (FRA: permitido por RAD 2B (LE2321, LE2965))"
             }
           ]
         }
@@ -208,7 +208,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT IXUPA es el tramo de N733; DCT MARTA es el tramo de N856"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT IXUPA (FRA: permitido por RAD 2B (LE2359, LE2674)); DCT MARTA es el tramo de N856"
             }
           ]
         },
@@ -232,7 +232,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT IXUPA es el tramo de N733; DCT MARTA es el tramo de N856"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT IXUPA (FRA: permitido por RAD 2B (LE2359, LE2674)); DCT MARTA es el tramo de N856"
             }
           ]
         },
@@ -249,7 +249,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT IXUPA es el tramo de N733; DCT MARTA es el tramo de N856"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT IXUPA (FRA: permitido por RAD 2B (LE2359, LE2674)); DCT MARTA es el tramo de N856"
             }
           ]
         }
@@ -324,7 +324,6 @@
           "min": 195,
           "max": 500,
           "route": [
-            "UN851",
             "LUNOR"
           ],
           "alerts": [
@@ -371,7 +370,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT LAPIT es el tramo de N853"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT LAPIT (FRA: permitido por RAD 2B (LE2811, LE2717))"
             }
           ]
         },
@@ -411,7 +410,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT LAPIT es el tramo de N853"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT LAPIT (FRA: permitido por RAD 2B (LE2811, LE2717))"
             }
           ]
         }

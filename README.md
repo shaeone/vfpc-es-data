@@ -11,6 +11,7 @@ servidor configurado en `vfpc_config.json`:
 GET <base_url>version
 GET <base_url>airport?icao=LEMD          (un aeródromo)
 GET <base_url>airport?icao=LEMD+LEBB     (varios, como los pide vFPC 3)
+GET <base_url>airport/LEMD               (forma de airport_endpoint)
 ```
 
 El servidor oficial (`https://vfpcplugin.org/`) sólo publica aeródromos del
@@ -23,8 +24,10 @@ aeródromos españoles. No hay que tocar una línea de C++.
 | --- | --- |
 | `vfpc_config.json` | Configuración del plugin (apunta al worker) |
 | `version.json` | Respuesta de `/version` (el plugin se desactiva si no puede leerla) |
+| `version` | Copia estática de `version.json`, para `version_endpoint` |
 | `source/<ICAO>.txt` | **Fuente de verdad** editable, un fichero por aeródromo |
 | `airports/<ICAO>.json` | JSON generado que consume el plugin |
+| `airport/<ICAO>` | Copia estática del JSON, sin extensión, para `airport_endpoint` |
 | `get-airac/` | Extracción del AIP de ENAIRE (SID) y del RAD, y generación de `source/` |
 | `tools/` | Conversor TXT→JSON, validador, publicador y el menú `vfpc-es.bat` |
 | `worker/` | Worker desplegado: convierte `airport?icao=AAA+BBB` en `airports/AAA.json` + `airports/BBB.json` |
@@ -34,7 +37,7 @@ aeródromos españoles. No hay que tocar una línea de C++.
 
 ## Cobertura
 
-**46 aeródromos, 358 puntos de salida y 696 restricciones**, todos los que
+**46 aeródromos, 358 puntos de salida y 704 restricciones**, todos los que
 publican cartas SID en el AIP de ENAIRE (44 secciones AD 2; `LEPA`/`LESJ` son el
 mismo aeródromo).
 
@@ -52,7 +55,9 @@ Cuando revises una línea y esté bien, ponle `note=-` y dejará de avisar.
 
 ```
 version.json              versión que anuncia el plugin
+version                   copia estática de version.json (sin extensión)
 airports/<ICAO>.json      datos de cada aeródromo (46) — generado, no editar
+airport/<ICAO>            copia estática de airports/<ICAO>.json (sin extensión)
 source/<ICAO>.txt         fuente editable, una línea por restricción
 source/_ARCHIVO-MADRE.txt plantilla de formato (se ignora al generar)
 get-airac/                AIP de ENAIRE y RAD (ver get-airac/README.md)
@@ -78,9 +83,10 @@ worker/                   worker desplegado
 vfpc_config.json          el que se copia junto al DLL
 ```
 
-El plugin pide `{base_url}airport?icao=XXXX` y `{base_url}version`, rutas que no
-existen como ficheros. El worker de `worker/` las traduce: lee
-`airports/<ICAO>.json` y `version.json` y devuelve el aeródromo como array.
+El plugin pide `{base_url}airport?icao=XXXX`, `{base_url}airport/XXXX` y
+`{base_url}version`. El worker de `worker/` las traduce: lee
+`airports/<ICAO>.json` y `version.json`; la query devuelve un array y
+`airport/<ICAO>` devuelve el objeto, igual que la copia estática de Pages.
 
 ## Visor de mapa
 
@@ -273,8 +279,8 @@ El servidor sirve el mismo formato a las dos generaciones del plugin:
 - **vFPC 4.x** pide un aeródromo por llamada y acepta array u objeto.
 
 Por eso `/airport` devuelve siempre un array, también cuando sólo se pide un
-aeródromo. Los ICAO que no existan se omiten y, si no queda ninguno, se devuelve
-404.
+aeródromo; `/airport/<ICAO>` devuelve el objeto de `airport/<ICAO>`. Los ICAO
+que no existan se omiten y, si no queda ninguno, se devuelve 404.
 
 `version.json` anuncia `vfpc_version`/`min_version` **3.7.1.0** a propósito: son
 los datos locales de España, no hay actualizaciones que ofrecer y así el plugin
@@ -328,9 +334,10 @@ y acepta la extensión `.vfpc`.
 1. Edita `source/<ICAO>.txt` (o regenera con `get-airac/build-source.mjs`).
 2. Doble clic en `tools\vfpc-es.bat` → opción **3. Generar + validar + publicar**.
 
-Eso regenera `airports/*.json`, valida los 46 aeródromos, deja
-`vfpc_config.json` apuntando al worker y hace `git add` + `commit` + `push` en
-este repositorio. El worker sirve los cambios en ~1 minuto.
+Eso regenera `airports/*.json`, las copias estáticas `airport/<ICAO>` y
+`version`, valida los 46 aeródromos, deja `vfpc_config.json` apuntando al worker
+y hace `git add` + `commit` + `push` en este repositorio. El worker sirve los
+cambios en ~1 minuto.
 
 Equivalente manual:
 

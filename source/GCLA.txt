@@ -7,38 +7,38 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # BIMBO: N729 -> GURKA FL95-660 | N981 -> PITAB FL195-660
-BIMBO   BIMBO6T BIMBO6U dir=even   min=195   route="UQ142;Q206;N729;N981" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UQ142 no consta en el AIP desde BIMBO; Q206 no consta en el AIP desde BIMBO"
+BIMBO   BIMBO6T BIMBO6U dir=even   min=195   route="UQ142;Q206;N729;N981;LAVPA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UQ142 no consta en el AIP desde BIMBO; Q206 no consta en el AIP desde BIMBO"
 BIMBO   BIMBO6T BIMBO6U dir=even   min=95    max=660   route="N729;N981;LAVPA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-BIMBO   BIMBO6T BIMBO6U dir=even   min=195   max=245   route="UN981;UN745;UN729;UZ9" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UN745 no consta en el AIP desde BIMBO; UZ9 no consta en el AIP desde BIMBO"
-BIMBO   BIMBO6T BIMBO6U dir=even   min=95    max=195   route="B18;N729;N981" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. B18 no consta en el AIP desde BIMBO"
-BIMBO   BIMBO6T BIMBO6U dir=even   min=245   route="N729;N981" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BIMBO   BIMBO6T BIMBO6U dir=even   min=195   max=245   route="UN981;UN745;UN729;UZ9;LAVPA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UN745 no consta en el AIP desde BIMBO; UZ9 no consta en el AIP desde BIMBO"
+BIMBO   BIMBO6T BIMBO6U dir=even   min=95    max=195   route="B18;N729;N981;LAVPA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. B18 no consta en el AIP desde BIMBO"
+BIMBO   BIMBO6T BIMBO6U dir=even   min=245   route="N729;N981;LAVPA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # GDV: M660 -> ROTUM FL95-660 | N729 <- KASAS FL95-660 | N729 -> REMGI FL145-660 | N858 -> VASTO FL195-660 | N871 <- URQUI FL95-660 | N871 -> LZR FL95-660 | N873 <- LOMAS FL105-660 | N873 -> SAMAR FL195-660 | Q279 -> COSTI FL95-660 | T274 -> TFN FL95-660 | Z526 <- MERAN FL145-660
-GDV     GDV4T GDV4U    dir=odd    min=60    dests=GCFV  route="M660;N729;N858;N871;N873;Q279;T274;Z526" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+GDV     GDV4T GDV4U    dir=odd    min=60    dests=GCFV  route="M660;N729;N858;N871;N873;Q279;T274;BIPET" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # LPC: sin tramos de aerovia en el AIP
 LPC     dir=odd    min=60    dests=GCLB,GCLP  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # KONBA: N602 -> KASAS FL195-660 | N866 -> GURKA FL195-660
 KONBA   KONBA2T KONBA2U dir=even   min=195   max=460   route="UN866;N602" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # KORAL: N871 <- LZR FL95-660
-KORAL   KORAL7T KORAL7U dir=even   min=65    max=195   route="G5;N871" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. G5 no consta en el AIP desde KORAL"
-KORAL   KORAL7T KORAL7U dir=even   min=195   max=460   route="UG5;UN871" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UG5 no consta en el AIP desde KORAL"
-KORAL   KORAL7T KORAL7U dir=even   min=95    max=460   dests=GMAD  route="N871;AMLOK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-KORAL   KORAL7T KORAL7U dir=odd    min=95    max=460   dests=GMAG  route="N871;GLM" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+KORAL   KORAL7T KORAL7U dir=even   min=65    max=195   route="G5;GLM;AMLOK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. G5 no consta en el AIP desde KORAL"
+KORAL   KORAL7T KORAL7U dir=even   min=195   max=460   route="UG5;GLM;AMLOK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UG5 no consta en el AIP desde KORAL"
+KORAL   KORAL7T KORAL7U dir=even   min=95    max=460   dests=GMAD  route="AMLOK;GLM" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+KORAL   KORAL7T KORAL7U dir=odd    min=95    max=460   dests=GMAG  route="GLM;AMLOK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # LARYS: sin tramos de aerovia en el AIP
 LARYS   LARYS2T LARYS2U dir=odd    min=65    dests=GCRR  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # SAMAR: N873 <- GDV FL195-660
-SAMAR   SAMAR6T SAMAR6U dir=even   min=195   max=305   route="N873;LIMAL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-SAMAR   SAMAR6T SAMAR6U dir=even   min=195   max=460   route="N873;BEXAL;NEVTU" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SAMAR   SAMAR6T SAMAR6U dir=even   min=195   max=305   route="LIMAL;BEXAL;NEVTU" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SAMAR   SAMAR6T SAMAR6U dir=even   min=195   max=460   route="BEXAL;NEVTU;LIMAL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # SARAY: sin tramos de aerovia en el AIP
 SARAY   SARAY1T SARAY1U dir=even   min=130   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # VASTO: N858 <- GDV FL195-660
-VASTO   VASTO5T VASTO5U dir=even   min=195   max=460   route="UN858;NIDEB;BAROK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+VASTO   VASTO5T VASTO5U dir=even   min=195   max=460   route="NIDEB;BAROK" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # YEQAY: sin tramos de aerovia en el AIP
 YEQAY   YEQAY1T YEQAY1U dir=odd    min=110   dests=GCTS,GCGM  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # TFN: N602 <- KASAS FL95-660 | N728 -> LOMAS FL95-660 | N728 <- BRICK FL95-660 | T274 <- GDV FL95-660
-TFN     TFN4T TFN4U    dir=odd    min=90    dests=GCXO  route="N728;N602;T274" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-TFN     TFN4T TFN4U    dir=odd    min=95    max=660   route="T274;N728;N602" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-TFN     TFN4T TFN4U    dir=even   min=95    max=660   route="N602;N728;T274" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-TFN     TFN4T TFN4U    min=95    max=660   route="N728;N602;T274" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+TFN     TFN4T TFN4U    dir=odd    min=90    dests=GCXO  route="N728" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+TFN     TFN4T TFN4U    dir=odd    min=95    max=660   route="N728" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+TFN     TFN4T TFN4U    dir=even   min=95    max=660   route="N728" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+TFN     TFN4T TFN4U    min=95    max=660   route="N728" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # TFS: T770 -> URQUI FL95-660
 TFS     dir=odd    min=70    dests=GCGM  route="T770" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # LALTO: sin tramos de aerovia en el AIP

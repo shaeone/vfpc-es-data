@@ -31,7 +31,8 @@
             "B18",
             "Q142",
             "N729",
-            "N981"
+            "N981",
+            "LAVPA"
           ],
           "alerts": [
             {
@@ -48,7 +49,8 @@
             "UN981",
             "UN745",
             "UZ9",
-            "UN729"
+            "UN729",
+            "LAVPA"
           ],
           "alerts": [
             {
@@ -64,7 +66,8 @@
             "UQ142",
             "Q206",
             "N729",
-            "N981"
+            "N981",
+            "LAVPA"
           ],
           "alerts": [
             {
@@ -95,7 +98,8 @@
           "max": 660,
           "route": [
             "N729",
-            "N981"
+            "N981",
+            "LAVPA"
           ],
           "alerts": [
             {
@@ -117,7 +121,8 @@
           ],
           "route": [
             "Y611",
-            "Z526"
+            "Z526",
+            "ORVEK"
           ],
           "alerts": [
             {
@@ -133,12 +138,13 @@
           "route": [
             "Y611",
             "Z526",
-            "ROSTA"
+            "ROSTA",
+            "ORVEK"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ROSTA es el tramo de Y611"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ROSTA (FRA: permitido por RAD 2B (LE2598, LE2551))"
             }
           ]
         }
@@ -209,7 +215,8 @@
           "max": 195,
           "route": [
             "G5",
-            "N871"
+            "GLM",
+            "AMLOK"
           ],
           "alerts": [
             {
@@ -224,7 +231,8 @@
           "max": 460,
           "route": [
             "UG5",
-            "UN871"
+            "GLM",
+            "AMLOK"
           ],
           "alerts": [
             {
@@ -241,8 +249,8 @@
             "GMAD"
           ],
           "route": [
-            "N871",
-            "AMLOK"
+            "AMLOK",
+            "GLM"
           ],
           "alerts": [
             {
@@ -259,8 +267,8 @@
             "GMAG"
           ],
           "route": [
-            "N871",
-            "GLM"
+            "GLM",
+            "AMLOK"
           ],
           "alerts": [
             {
@@ -304,7 +312,6 @@
             "Z"
           ],
           "route": [
-            "Z353",
             "N873",
             "Z27"
           ],
@@ -346,8 +353,7 @@
           ],
           "route": [
             "Z27",
-            "N873",
-            "Z353"
+            "N873"
           ],
           "alerts": [
             {
@@ -511,8 +517,9 @@
           "min": 195,
           "max": 305,
           "route": [
-            "N873",
-            "LIMAL"
+            "LIMAL",
+            "BEXAL",
+            "NEVTU"
           ],
           "alerts": [
             {
@@ -526,9 +533,9 @@
           "min": 195,
           "max": 460,
           "route": [
-            "N873",
             "BEXAL",
-            "NEVTU"
+            "NEVTU",
+            "LIMAL"
           ],
           "alerts": [
             {
@@ -564,9 +571,7 @@
             "GCXO"
           ],
           "route": [
-            "N728",
-            "N602",
-            "T274"
+            "N728"
           ],
           "alerts": [
             {
@@ -589,8 +594,7 @@
           ],
           "route": [
             "N728",
-            "N873",
-            "Y39"
+            "N873"
           ],
           "alerts": [
             {
@@ -627,7 +631,8 @@
           "min": 195,
           "max": 460,
           "route": [
-            "UN858"
+            "BAROK",
+            "NIDEB"
           ],
           "alerts": [
             {
@@ -641,7 +646,6 @@
           "min": 195,
           "max": 460,
           "route": [
-            "N858",
             "NIDEB",
             "BAROK"
           ],
@@ -658,9 +662,6 @@
       "point": "COSTI",
       "constraints": [
         {
-          "route": [
-            "Q279"
-          ],
           "alerts": [
             {
               "warn": true,

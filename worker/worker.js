@@ -2,10 +2,13 @@
 //   GET {base_url}airport?icao=LEMD        (uno)
 //   GET {base_url}airport?icao=LEMD+LEBB   (varios, unidos por '+')
 //   GET {base_url}version
-// y NO lee airport_endpoint / version_endpoint del vfpc_config.json.
+// y para las versiones que usan airport_endpoint/version_endpoint:
+//   GET {base_url}airport/LEMD             (objeto, como airport/LEMD estatico)
+//   GET {base_url}version
 //
-// Traduce esa query a los ficheros estaticos del repo de datos (raw de GitHub):
+// Traduce esas rutas a los ficheros del repo de datos (raw de GitHub):
 //   airport?icao=LEMD+LEBB -> airports/LEMD.json + airports/LEBB.json
+//   airport/LEMD           -> airports/LEMD.json (objeto)
 //   version                -> version.json
 
 const UPSTREAM = 'https://raw.githubusercontent.com/shaeone/vfpc-es-data/main/';
@@ -76,6 +79,13 @@ export default {
 
     if (url.pathname === '/version') {
       return proxyVersion();
+    }
+
+    const pathMatch = url.pathname.match(/^\/airport\/([A-Za-z]{4})\/?$/);
+    if (pathMatch) {
+      const airport = await loadAirport(pathMatch[1].toUpperCase());
+      if (!airport) return jsonError('not found', 404);
+      return jsonBody(airport);
     }
 
     if (url.pathname === '/airport' || url.pathname === '/airport/') {

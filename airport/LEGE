@@ -1,0 +1,259 @@
+{
+  "icao": "LEGE",
+  "sids": [
+    {
+      "point": "BGR",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 95,
+          "max": 660,
+          "dests": [
+            "LF",
+            "EB",
+            "EG",
+            "EH",
+            "ED",
+            "EF",
+            "EK",
+            "EN"
+          ],
+          "route": [
+            "N855",
+            "L110",
+            "L16",
+            "M984",
+            "N975",
+            "KANIG",
+            "MAK"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT KANIG es el tramo de N855"
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 305,
+          "dests": [
+            "LEPA",
+            "LEIB",
+            "LESB",
+            "LESJ"
+          ],
+          "route": [
+            "N855",
+            "L110",
+            "L16",
+            "M984",
+            "N975",
+            "MAK"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 245,
+          "dests": [
+            "LEMH",
+            "LESL"
+          ],
+          "route": [
+            "L16",
+            "L110",
+            "M984",
+            "N855",
+            "N975",
+            "MAK"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "L16",
+            "L110",
+            "M984",
+            "N855",
+            "N975",
+            "MAK"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N855",
+            "L110",
+            "L16",
+            "M984",
+            "N975",
+            "MAK"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "GEANT",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "min": 195,
+          "route": [
+            "N727"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "MAMUK",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 195,
+          "dests": [
+            "LELL",
+            "LEBL",
+            "LEDA",
+            "LESU"
+          ],
+          "route": [
+            "L110",
+            "N31",
+            "SLL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 295,
+          "dests": [
+            "LEBB",
+            "LEBG",
+            "LEPP",
+            "LERJ",
+            "LESO",
+            "LEVT",
+            "LEXJ"
+          ],
+          "route": [
+            "L110",
+            "N31",
+            "SLL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 305,
+          "dests": [
+            "LEAS",
+            "LEVD",
+            "LELN",
+            "LPPR",
+            "LECO",
+            "LEST",
+            "LEVX"
+          ],
+          "route": [
+            "L110",
+            "N31",
+            "SLL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
+            }
+          ]
+        },
+        {
+          "dir": "ODD",
+          "min": 95,
+          "max": 660,
+          "route": [
+            "L110",
+            "N31",
+            "SLL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "VIBOK",
+      "constraints": [
+        {
+          "min": 95,
+          "max": 195,
+          "dests": [
+            "LERS"
+          ],
+          "route": [
+            "M601",
+            "T410"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

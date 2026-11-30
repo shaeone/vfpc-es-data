@@ -45,7 +45,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BODEQ es el tramo de M985; DCT DALIN es el tramo de L16; DCT VERSO es el tramo de L16"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BODEQ es el tramo de M985; DCT DALIN es el tramo de L16; DCT VERSO (FRA: permitido por RAD 2B (LE2045, LE3256))"
             }
           ]
         },
@@ -93,7 +93,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BODEQ es el tramo de M985; DCT DALIN es el tramo de L16; DCT VERSO es el tramo de L16"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BODEQ es el tramo de M985; DCT DALIN es el tramo de L16; DCT VERSO (FRA: permitido por RAD 2B (LE2045, LE3256))"
             }
           ]
         },
@@ -143,7 +143,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BODEQ es el tramo de M985; DCT DALIN es el tramo de L16; DCT VERSO es el tramo de L16"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BODEQ es el tramo de M985; DCT DALIN es el tramo de L16; DCT VERSO (FRA: permitido por RAD 2B (LE2045, LE3256))"
             }
           ]
         },
@@ -161,7 +161,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BODEQ es el tramo de M985; DCT DALIN es el tramo de L16; DCT VERSO es el tramo de L16"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BODEQ es el tramo de M985; DCT DALIN es el tramo de L16; DCT VERSO (FRA: permitido por RAD 2B (LE2045, LE3256))"
             }
           ]
         }
@@ -210,7 +210,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT AGENA es el tramo de L16; DCT PIVUS es el tramo de N870"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT AGENA (FRA: permitido por RAD 2B (LE2270, LE2044)); DCT PIVUS es el tramo de N870"
             }
           ]
         },
@@ -257,7 +257,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT AGENA es el tramo de L16; DCT PIVUS es el tramo de N870"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT AGENA (FRA: permitido por RAD 2B (LE2270, LE2044)); DCT PIVUS es el tramo de N870"
             }
           ]
         },
@@ -306,7 +306,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT AGENA es el tramo de L16; DCT PIVUS es el tramo de N870"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT AGENA (FRA: permitido por RAD 2B (LE2270, LE2044)); DCT PIVUS es el tramo de N870"
             }
           ]
         },
@@ -323,7 +323,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT AGENA es el tramo de L16; DCT PIVUS es el tramo de N870"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT AGENA (FRA: permitido por RAD 2B (LE2270, LE2044)); DCT PIVUS es el tramo de N870"
             }
           ]
         }
@@ -805,12 +805,13 @@
           ],
           "route": [
             "L110",
-            "N31"
+            "N31",
+            "SLL"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
             }
           ]
         }
@@ -1007,9 +1008,6 @@
             "LFLI",
             "LFHN"
           ],
-          "route": [
-            "N861"
-          ],
           "alerts": [
             {
               "warn": true,
@@ -1050,9 +1048,6 @@
             "ETAR",
             "ETSB",
             "LFJL"
-          ],
-          "route": [
-            "N861"
           ],
           "alerts": [
             {
@@ -1097,9 +1092,6 @@
             "EHVK",
             "EHWO"
           ],
-          "route": [
-            "N861"
-          ],
           "alerts": [
             {
               "warn": true,
@@ -1111,9 +1103,6 @@
           "dir": "EVEN",
           "min": 195,
           "max": 660,
-          "route": [
-            "N861"
-          ],
           "alerts": [
             {
               "warn": true,

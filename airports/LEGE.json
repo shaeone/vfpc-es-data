@@ -24,8 +24,8 @@
             "L16",
             "M984",
             "N975",
-            "T410",
-            "KANIG"
+            "KANIG",
+            "MAK"
           ],
           "alerts": [
             {
@@ -50,7 +50,7 @@
             "L16",
             "M984",
             "N975",
-            "T410"
+            "MAK"
           ],
           "alerts": [
             {
@@ -73,7 +73,7 @@
             "M984",
             "N855",
             "N975",
-            "T410"
+            "MAK"
           ],
           "alerts": [
             {
@@ -92,7 +92,7 @@
             "M984",
             "N855",
             "N975",
-            "T410"
+            "MAK"
           ],
           "alerts": [
             {
@@ -111,7 +111,7 @@
             "L16",
             "M984",
             "N975",
-            "T410"
+            "MAK"
           ],
           "alerts": [
             {
@@ -155,12 +155,13 @@
           ],
           "route": [
             "L110",
-            "N31"
+            "N31",
+            "SLL"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
             }
           ]
         },
@@ -179,12 +180,13 @@
           ],
           "route": [
             "L110",
-            "N31"
+            "N31",
+            "SLL"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
             }
           ]
         },
@@ -203,12 +205,13 @@
           ],
           "route": [
             "L110",
-            "N31"
+            "N31",
+            "SLL"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
             }
           ]
         },
@@ -218,12 +221,13 @@
           "max": 660,
           "route": [
             "L110",
-            "N31"
+            "N31",
+            "SLL"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SLL es el tramo de N31"
             }
           ]
         }

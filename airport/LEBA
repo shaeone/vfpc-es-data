@@ -1,0 +1,74 @@
+{
+  "icao": "LEBA",
+  "sids": [
+    {
+      "point": "ALCOL",
+      "constraints": [
+        {
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N747",
+            "N871"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        },
+        {
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N871",
+            "N747"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "AMOTA",
+      "constraints": [
+        {
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N747"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "PIPHU",
+      "constraints": [
+        {
+          "min": 95,
+          "max": 660,
+          "route": [
+            "N871"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

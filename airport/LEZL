@@ -1,0 +1,169 @@
+{
+  "icao": "LEZL",
+  "sids": [
+    {
+      "point": "HIJ",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "route": [
+            "M30",
+            "N10",
+            "N857",
+            "Z230"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "BUDIT",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "route": [
+            "M445"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "VIBAS",
+      "constraints": [
+        {
+          "route": [
+            "L58",
+            "M985",
+            "N865",
+            "T249",
+            "ROLAS"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "MAR",
+      "constraints": [
+        {
+          "route": [
+            "L27",
+            "M744",
+            "N864",
+            "N871"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "VJF",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "route": [
+            "L27",
+            "L82",
+            "N10",
+            "N851",
+            "N871",
+            "Z19"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "JRZ",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "CLANA",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "route": [
+            "N857"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "ONUBA",
+      "constraints": [
+        {
+          "dir": "ODD",
+          "route": [
+            "N747"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "SANTA",
+      "constraints": [
+        {
+          "dir": "EVEN",
+          "route": [
+            "M744",
+            "SVL"
+          ],
+          "alerts": [
+            {
+              "warn": true,
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SVL (FRA: permitido por RAD 2B (LE3117, LE3170))"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

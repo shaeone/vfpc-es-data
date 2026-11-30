@@ -34,7 +34,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT AMPOL es el tramo de M182"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT AMPOL (FRA: permitido por RAD 2B (LE2801, LE2075))"
             }
           ]
         },
@@ -71,7 +71,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT LOTOS es el tramo de T412"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT LOTOS (FRA: permitido por RAD 2B (LE2866, LE2749))"
             }
           ]
         }

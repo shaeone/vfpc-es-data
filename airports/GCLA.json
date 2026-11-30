@@ -11,7 +11,8 @@
             "UQ142",
             "Q206",
             "N729",
-            "N981"
+            "N981",
+            "LAVPA"
           ],
           "alerts": [
             {
@@ -44,7 +45,8 @@
             "UN981",
             "UN745",
             "UN729",
-            "UZ9"
+            "UZ9",
+            "LAVPA"
           ],
           "alerts": [
             {
@@ -60,7 +62,8 @@
           "route": [
             "B18",
             "N729",
-            "N981"
+            "N981",
+            "LAVPA"
           ],
           "alerts": [
             {
@@ -74,7 +77,8 @@
           "min": 245,
           "route": [
             "N729",
-            "N981"
+            "N981",
+            "LAVPA"
           ],
           "alerts": [
             {
@@ -102,7 +106,7 @@
             "N873",
             "Q279",
             "T274",
-            "Z526"
+            "BIPET"
           ],
           "alerts": [
             {
@@ -161,7 +165,8 @@
           "max": 195,
           "route": [
             "G5",
-            "N871"
+            "GLM",
+            "AMLOK"
           ],
           "alerts": [
             {
@@ -176,7 +181,8 @@
           "max": 460,
           "route": [
             "UG5",
-            "UN871"
+            "GLM",
+            "AMLOK"
           ],
           "alerts": [
             {
@@ -193,8 +199,8 @@
             "GMAD"
           ],
           "route": [
-            "N871",
-            "AMLOK"
+            "AMLOK",
+            "GLM"
           ],
           "alerts": [
             {
@@ -211,8 +217,8 @@
             "GMAG"
           ],
           "route": [
-            "N871",
-            "GLM"
+            "GLM",
+            "AMLOK"
           ],
           "alerts": [
             {
@@ -249,8 +255,9 @@
           "min": 195,
           "max": 305,
           "route": [
-            "N873",
-            "LIMAL"
+            "LIMAL",
+            "BEXAL",
+            "NEVTU"
           ],
           "alerts": [
             {
@@ -264,9 +271,9 @@
           "min": 195,
           "max": 460,
           "route": [
-            "N873",
             "BEXAL",
-            "NEVTU"
+            "NEVTU",
+            "LIMAL"
           ],
           "alerts": [
             {
@@ -300,7 +307,6 @@
           "min": 195,
           "max": 460,
           "route": [
-            "UN858",
             "NIDEB",
             "BAROK"
           ],
@@ -342,9 +348,7 @@
             "GCXO"
           ],
           "route": [
-            "N728",
-            "N602",
-            "T274"
+            "N728"
           ],
           "alerts": [
             {
@@ -358,9 +362,7 @@
           "min": 95,
           "max": 660,
           "route": [
-            "T274",
-            "N728",
-            "N602"
+            "N728"
           ],
           "alerts": [
             {
@@ -374,9 +376,7 @@
           "min": 95,
           "max": 660,
           "route": [
-            "N602",
-            "N728",
-            "T274"
+            "N728"
           ],
           "alerts": [
             {
@@ -389,9 +389,7 @@
           "min": 95,
           "max": 660,
           "route": [
-            "N728",
-            "N602",
-            "T274"
+            "N728"
           ],
           "alerts": [
             {
