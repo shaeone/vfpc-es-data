@@ -347,7 +347,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "Datos ES: restricciones pendientes de verificar contra el AIP."
+              "note": "prueba de nota para CCS"
             }
           ]
         },
