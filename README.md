@@ -197,31 +197,31 @@ Este repositorio es el proyecto completo: ya no hace falta el fork del plugin,
 que no contenía nada necesario para volar.
 
 ```
-version                 fichero servido al plugin
-version.json            fuente de esa version
-airport/<ICAO>          fichero servido (JSON sin extension)
-airports/<ICAO>.json    el mismo JSON, con extension para leerlo
+version.json            version que anuncia el plugin
+airports/<ICAO>.json    datos de cada aerodromo (40)
 source/<ICAO>.txt       fuentes editables
 source/_ARCHIVO-MADRE.txt  volcado original de SIDs
 tools/                  conversor, validador, publicador y vfpc-es.bat
 editor/sublime/         sintaxis, completados y esquema de Sublime Text
 server/                 servidor local de pruebas (opcional)
 worker/                 worker desplegado: adapta airport?icao=XXX
-.nojekyll               evita el procesado de Pages
 vfpc_config.json        el que se copia junto al DLL
 ```
 
-Los ficheros servidos van **sin extension** porque el plugin concatena
-`base_url + airport_endpoint + ICAO`; `.nojekyll` evita que Pages los procese.
+El plugin pide `{base_url}airport?icao=XXXX` y `{base_url}version`, rutas que no
+existen como ficheros. El worker de `worker/` las traduce: lee
+`airports/<ICAO>.json` y `version.json` (via `raw`), envuelve el aerodromo en un
+array y lo devuelve como `application/json`.
 
 ## Publicar cambios
 
 1. Edita `source/<ICAO>.txt`.
 2. Doble clic en `tools\vfpc-es.bat` → opcion **3. Generar + validar + publicar**.
 
-Eso regenera `airports/*.json`, valida los 40 aerodromos, reconstruye `version`
-y `airport/<ICAO>`, deja `vfpc_config.json` apuntando al worker y hace `git add`
-+ `commit` + `push` en este mismo repositorio.
+Eso regenera `airports/*.json`, valida los 40 aerodromos, deja
+`vfpc_config.json` apuntando al worker y hace `git add` + `commit` + `push` en
+este mismo repositorio. Si quedan restos del montaje estatico anterior
+(`airport/`, `version`, `.nojekyll`), los borra.
 
 Equivalente manual, desde la raiz:
 
@@ -235,8 +235,8 @@ Opciones del publicador: `-SkipGenerate`, `-NoPush`, `-DryRun`,
 `-DllBaseUrl`, `-Message "..."`.
 
 Tras el push, el worker (que lee de `raw.githubusercontent.com`) sirve los
-cambios en ~1 minuto. GitHub Pages sigue disponible como copia de solo lectura
-en `https://shaeone.github.io/vfpc-es-data/`, pero el plugin no la usa.
+cambios en ~1 minuto. GitHub Pages ya no interviene: el repo no tiene ficheros
+sin extension que el plugin pueda pedir directamente.
 
 ### 5. Configuración junto al DLL
 

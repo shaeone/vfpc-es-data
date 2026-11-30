@@ -2,8 +2,9 @@
 //   GET {base_url}airport?icao=LEMD   y   GET {base_url}version
 // y NO lee airport_endpoint / version_endpoint del vfpc_config.json.
 //
-// Traduce esa query al fichero estatico del repo de datos (raw de GitHub), que si
-// distingue por ruta: /airport/LEMD y /version.
+// Traduce esa query al fichero estatico del repo de datos (raw de GitHub):
+//   airport?icao=LEMD -> airports/LEMD.json
+//   version           -> version.json
 
 const UPSTREAM = 'https://raw.githubusercontent.com/shaeone/vfpc-es-data/main/';
 const CACHE_SECONDS = 60;
@@ -52,13 +53,13 @@ export default {
     }
 
     if (url.pathname === '/version') {
-      return proxyJson('version');
+      return proxyJson('version.json');
     }
 
     if (url.pathname === '/airport' || url.pathname === '/airport/') {
       const icao = (url.searchParams.get('icao') || '').trim().toUpperCase();
       if (!/^[A-Z]{4}$/.test(icao)) return jsonError('icao must be 4 letters', 400);
-      return proxyJson('airport/' + icao, true);
+      return proxyJson('airports/' + icao + '.json', true);
     }
 
     return jsonError('not found', 404);

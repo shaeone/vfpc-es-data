@@ -8,12 +8,12 @@
 
       1. bun tools/csv-to-airports.mjs   (source -> airports)
       2. bun tools/validate-data.mjs     (aborta si algun aerodromo no valida)
-      3. Reconstruye lo que se sirve: version, airport/<ICAO> y .nojekyll,
-         y deja vfpc_config.json apuntando al worker
+      3. Deja vfpc_config.json apuntando al worker y limpia los restos del
+         montaje estatico anterior (airport/, version, .nojekyll)
       4. git add + commit + push (salvo -DryRun o -NoPush)
 
-    Los ficheros servidos van SIN extension porque el plugin concatena
-    base_url + airport_endpoint + ICAO y base_url + version_endpoint.
+    El worker sirve airports/<ICAO>.json como airport?icao=<ICAO> (array) y
+    version.json como version.
 
 .PARAMETER DllBaseUrl
     URL que se escribe en vfpc_config.json, o sea la que usa el DLL.
@@ -139,26 +139,24 @@ if (-not (Test-Path -LiteralPath $sourceDir)) {
 
 Write-Host ("   {0} aerodromos y version.json correctos" -f $airports.Count)
 
-# ------------------------------------------------------- 3. ficheros servidos
-Write-Step "3/4 Reconstruyendo los ficheros servidos"
+# ------------------------------------------------ 3. config y limpieza
+Write-Step "3/4 Configuracion y limpieza"
 
-# carpeta airport/ limpia, para que no queden ICAO borrados de una publicacion anterior
-if (Test-Path -LiteralPath $servedAirportDir) {
-    Remove-Item -LiteralPath $servedAirportDir -Recurse -Force
+# El worker sirve airports/<ICAO>.json y version.json. Estas copias sin
+# extension eran del montaje estatico anterior: si quedan, se borran.
+$legacy = @(
+    $servedVersion,
+    $servedAirportDir,
+    (Join-Path $repoRoot '.nojekyll')
+)
+foreach ($item in $legacy) {
+    if (Test-Path -LiteralPath $item) {
+        Remove-Item -LiteralPath $item -Recurse -Force
+        Write-Host "   eliminado $(Split-Path -Leaf $item)"
+    }
 }
-$null = New-Item -ItemType Directory -Path $servedAirportDir
 
-# el plugin pide "<base_url>version" y "<base_url>airport/<ICAO>", sin extension
-Copy-Item -LiteralPath $versionFile -Destination $servedVersion -Force
-
-foreach ($file in $airports) {
-    Copy-Item -LiteralPath $file.FullName -Destination (Join-Path $servedAirportDir $file.BaseName) -Force
-}
-
-# sin Jekyll, para que sirva los ficheros sin extension tal cual
-[System.IO.File]::WriteAllText((Join-Path $repoRoot '.nojekyll'), '', $utf8NoBom)
-
-Write-Host ("   version + airport/ ({0} ficheros) + .nojekyll" -f $airports.Count)
+Write-Host ("   {0} ficheros en airports/" -f $airports.Count)
 
 # ------------------------------------------------------- config del plugin
 if (-not $DllBaseUrl) { $DllBaseUrl = $defaultDllBaseUrl }
