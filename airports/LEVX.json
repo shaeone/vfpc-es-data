@@ -34,10 +34,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "N728"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N728->STG FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -48,10 +51,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "P600"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: P600->STG FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -62,10 +68,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "M190"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->STG FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -76,10 +85,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "N725"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->BISMU FL115-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -90,10 +102,14 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "T3",
+            "Z406"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: T3->ASPOR FL105-245, Z406->RALUS FL105-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -104,6 +120,9 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "N726"
+          ],
           "alerts": [
             {
               "warn": true,
@@ -118,6 +137,9 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "N728"
+          ],
           "alerts": [
             {
               "warn": true,
@@ -134,12 +156,17 @@
           "min": 115,
           "max": 245,
           "route": [
-            "N725"
+            "N725",
+            "N726",
+            "N728",
+            "N733",
+            "P600",
+            "M190"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N726->NARBO FL95-245, N728->DEMOS FL95-245, N733->ELTEP FL95-245, P600->ASDEB FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -147,12 +174,17 @@
           "min": 95,
           "max": 245,
           "route": [
-            "N726"
+            "N726",
+            "N725",
+            "N728",
+            "N733",
+            "P600",
+            "M190"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->LOMDA FL115-245, N728->DEMOS FL95-245, N733->ELTEP FL95-245, P600->ASDEB FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -160,12 +192,17 @@
           "min": 95,
           "max": 245,
           "route": [
-            "N728"
+            "N728",
+            "N725",
+            "N726",
+            "N733",
+            "P600",
+            "M190"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->LOMDA FL115-245, N726->NARBO FL95-245, N733->ELTEP FL95-245, P600->ASDEB FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -173,12 +210,17 @@
           "min": 95,
           "max": 245,
           "route": [
-            "N733"
+            "N733",
+            "N725",
+            "N726",
+            "N728",
+            "P600",
+            "M190"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->LOMDA FL115-245, N726->NARBO FL95-245, N728->DEMOS FL95-245, P600->ASDEB FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -186,12 +228,17 @@
           "min": 95,
           "max": 245,
           "route": [
-            "P600"
+            "P600",
+            "N725",
+            "N726",
+            "N728",
+            "N733",
+            "M190"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->LOMDA FL115-245, N726->NARBO FL95-245, N728->DEMOS FL95-245, N733->ELTEP FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }

@@ -6,10 +6,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "N728"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N728->STG FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -20,10 +23,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "P600"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: P600->STG FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -34,10 +40,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "M190"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->STG FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -48,10 +57,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "N733"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N733->FINAM FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -61,6 +73,9 @@
       "point": "DEMOS",
       "constraints": [
         {
+          "route": [
+            "N728"
+          ],
           "alerts": [
             {
               "warn": true,
@@ -92,6 +107,9 @@
       "point": "NARBO",
       "constraints": [
         {
+          "route": [
+            "N726"
+          ],
           "alerts": [
             {
               "warn": true,

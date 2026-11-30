@@ -11,10 +11,19 @@
           "dests": [
             "LEVC"
           ],
+          "route": [
+            "L150",
+            "L34",
+            "N851",
+            "Y810",
+            "L112",
+            "M176",
+            "M603"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L150->MAGAL FL75-660, L34->VLC FL95-660, N851->SUMMO FL95-660, Y810->VSJ FL95-285"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -33,12 +42,16 @@
           "route": [
             "L150",
             "M176",
-            "N851"
+            "N851",
+            "L34",
+            "Y810",
+            "L112",
+            "M603"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M176 no consta en el AIP desde ALT; AIP tambien: L34->VLC FL95-660, Y810->VSJ FL95-285"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -56,12 +69,16 @@
           "route": [
             "L150",
             "M176",
-            "N851"
+            "N851",
+            "L34",
+            "Y810",
+            "L112",
+            "M603"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M176 no consta en el AIP desde ALT; AIP tambien: L34->VLC FL95-660, Y810->VSJ FL95-285"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -78,12 +95,16 @@
           "route": [
             "L150",
             "M176",
-            "N851"
+            "N851",
+            "L34",
+            "Y810",
+            "L112",
+            "M603"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M176 no consta en el AIP desde ALT; AIP tambien: L34->VLC FL95-660, Y810->VSJ FL95-285"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -103,12 +124,16 @@
           "route": [
             "L150",
             "M176",
-            "N851"
+            "N851",
+            "L34",
+            "Y810",
+            "L112",
+            "M603"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M176 no consta en el AIP desde ALT; AIP tambien: L34->VLC FL95-660, Y810->VSJ FL95-285"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -119,12 +144,16 @@
           "route": [
             "L150",
             "M176",
-            "N851"
+            "N851",
+            "L34",
+            "Y810",
+            "L112",
+            "M603"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. M176 no consta en el AIP desde ALT; AIP tambien: L34->VLC FL95-660, Y810->VSJ FL95-285"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -138,12 +167,13 @@
           "min": 105,
           "max": 195,
           "route": [
-            "B112"
+            "B112",
+            "L112"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. B112 no consta en el AIP desde DIMER; AIP tambien: L112->PALOS FL105-285"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. B112 no consta en el AIP desde DIMER"
             }
           ]
         },
@@ -171,12 +201,13 @@
           "min": 105,
           "max": 195,
           "route": [
-            "B112"
+            "B112",
+            "L112"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. B112 no consta en el AIP desde PALOS; AIP tambien: L112->OSVAN FL95-285"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. B112 no consta en el AIP desde PALOS"
             }
           ]
         },
@@ -206,10 +237,13 @@
           "dests": [
             "LEVC"
           ],
+          "route": [
+            "Y810"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: Y810->BANSO FL95-285"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }

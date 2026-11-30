@@ -5,10 +5,13 @@
       "point": "SURCO",
       "constraints": [
         {
+          "route": [
+            "M601"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->RONNY FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -18,10 +21,13 @@
       "point": "MARIO",
       "constraints": [
         {
+          "route": [
+            "M601"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->SURCO FL105-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -32,10 +38,14 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "M601",
+            "N860"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->POSSY FL105-660, N860->LOBAR FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -45,10 +55,14 @@
       "point": "PONEN",
       "constraints": [
         {
+          "route": [
+            "N870",
+            "T600"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N870->SEROX FL135-660, T600->CASPE FL145-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -59,10 +73,15 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "M176",
+            "Z596",
+            "T520"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M176->DISVU FL95-660, Z596->EDIMU FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -72,10 +91,14 @@
       "point": "ALEPO",
       "constraints": [
         {
+          "route": [
+            "N10",
+            "N857"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N10->VASUM FL85-660, N857->VASUM FL85-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }

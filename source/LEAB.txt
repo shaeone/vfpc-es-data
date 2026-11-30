@@ -7,14 +7,14 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # MOTIL: L150 <- NANDO FL95-660 | L150 -> SOSAV FL145-660
-MOTIL   dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L150->SOSAV FL145-660"
+MOTIL   dir=even   route="L150" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # SOSAV: L150 -> ASTRO FL145-660 | L150 <- MOTIL FL145-660 | L45 -> MOPIR FL95-245
-SOSAV   SOSAV3A SOSAV3B note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L150->ASTRO FL145-660, L45->MOPIR FL95-245"
+SOSAV   SOSAV3A SOSAV3B route="L150;L45" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # ASTRO: L150 <- SOSAV FL145-660 | L150 -> NARGO FL145-660 | M985 <- POBOS FL95-660 | M985 -> SERRA FL95-660 | Z224 -> LASPO FL95-660
-ASTRO   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L150->NARGO FL145-660, M985->SERRA FL95-660, Z224->LASPO FL95-660"
+ASTRO   route="L150;M985;Z224" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # BLN: L27 -> ANZAN FL95-660 | L27 <- MAR FL95-660 | M192 -> BAZAS FL105-660 | N747 <- KUKAL FL95-660 | N747 -> YES FL95-660 | N865 <- TINEK FL135-660 | N865 -> MORAL FL95-660 | N869 <- ANZAN FL95-660 | N869 -> MGA FL95-660
-BLN     dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L27->ANZAN FL95-660, M192->BAZAS FL105-660, N747->YES FL95-660, N865->MORAL FL95-660, N869->MGA FL95-660"
+BLN     dir=odd    route="L27;M192;N747;N865;N869" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # ANANA: M143 <- ULSES FL95-660 | M143 -> YES FL95-660
-ANANA   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M143->YES FL95-660"
+ANANA   route="M143" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # YES: M143 -> TOSGA FL95-660 | M143 <- ANANA FL95-660 | M985 -> XEBAR FL95-660 | M985 <- MAMIS FL95-660 | N747 -> TOSTO FL145-660 | N747 <- BLN FL95-660
-YES     dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M143->TOSGA FL95-660, M985->XEBAR FL95-660, N747->TOSTO FL145-660"
+YES     dir=odd    route="M143;M985;N747" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

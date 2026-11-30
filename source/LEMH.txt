@@ -7,16 +7,16 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # LUNIK: L129 <- VERSO FL95-660 | L129 -> POS FL95-660 | Q255 -> SISMO FL95-195
-LUNIK   LUNIK4C LUNIK4D dir=even   min=95    max=195   dests=LEBL,LELL  route="Q255" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L129->POS FL95-660"
+LUNIK   LUNIK4C LUNIK4D dir=even   min=95    max=195   dests=LEBL,LELL  route="Q255;L129" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # SARGO: L16 -> TOSNU FL95-660 | N727 <- DIPES FL145-660 | Q700 <- DUNES FL95-195
-SARGO   SARGO3C SARGO4G dir=even   min=95    max=345   dests=LFBD,LIMA,LIMB,LIMC,LIMF,LIMG,LIMJ,LIML,LIMN,LIMS,LIMW,LIMZ,LSZA,LSZL,LSZS,LFBA,LFBP,LFBT,LFCN,LFDH,LFBF,LFBO,LFBR,LFCI,LFCK,LFCL,LFCQ,LFCX,LFDB,LFDG,LFDJ,LFIR,LFIT,LFMG,LFMK,LFMW,LIRP,LFSB,LFST,LSZ,LSM,EDDS,EDNY  route="L16" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-SARGO   SARGO3C SARGO4G dir=even   min=95    max=660   route="L16" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SARGO   SARGO3C SARGO4G dir=even   min=95    max=345   dests=LFBD,LIMA,LIMB,LIMC,LIMF,LIMG,LIMJ,LIML,LIMN,LIMS,LIMW,LIMZ,LSZA,LSZL,LSZS,LFBA,LFBP,LFBT,LFCN,LFDH,LFBF,LFBO,LFBR,LFCI,LFCK,LFCL,LFCQ,LFCX,LFDB,LFDG,LFDJ,LFIR,LFIT,LFMG,LFMK,LFMW,LIRP,LFSB,LFST,LSZ,LSM,EDDS,EDNY  route="L16;N727;Q700" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SARGO   SARGO3C SARGO4G dir=even   min=95    max=660   route="L16;N727;Q700" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # MEROS: N853 <- LAPIT FL95-660 | N853 -> MHN FL95-660 | Z82 -> VERSO FL145-245
-MEROS   MEROS2C MEROS3D dir=even   min=95    max=345   dests=LFBD,LIMA,LIMB,LIMC,LIMF,LIMG,LIMJ,LIML,LIMN,LIMS,LIMW,LIMZ,LSZA,LSZL,LSZS,LFBA,LFBP,LFBT,LFCN,LFDH,LFBF,LFBO,LFBR,LFCI,LFCK,LFCL,LFCQ,LFCX,LFDB,LFDG,LFDJ,LFIR,LFIT,LFMG,LFMK,LFMW,LIRP,LFSB,LFST,LSZ,LSM,EDDS,EDNY  route="N853" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: Z82->VERSO FL145-245"
-MEROS   MEROS2C MEROS3D dir=even   min=95    max=245   dests=LEGE,LEAP,EG,EI  route="Z82" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N853->MHN FL95-660"
-MEROS   MEROS2C MEROS3D dir=even   min=95    max=660   route="N853" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: Z82->VERSO FL145-245"
+MEROS   MEROS2C MEROS3D dir=even   min=95    max=345   dests=LFBD,LIMA,LIMB,LIMC,LIMF,LIMG,LIMJ,LIML,LIMN,LIMS,LIMW,LIMZ,LSZA,LSZL,LSZS,LFBA,LFBP,LFBT,LFCN,LFDH,LFBF,LFBO,LFBR,LFCI,LFCK,LFCL,LFCQ,LFCX,LFDB,LFDG,LFDJ,LFIR,LFIT,LFMG,LFMK,LFMW,LIRP,LFSB,LFST,LSZ,LSM,EDDS,EDNY  route="N853;Z82" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MEROS   MEROS2C MEROS3D dir=even   min=95    max=245   dests=LEGE,LEAP,EG,EI  route="Z82;N853" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MEROS   MEROS2C MEROS3D dir=even   min=95    max=660   route="N853;Z82" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # ISTER: N851 <- MHN FL195-660
-ISTER   ISTER2C ISTER2D dir=even   min=195   max=500   route="UN851" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UN851 no consta en el AIP desde ISTER"
+ISTER   ISTER2C ISTER2D dir=even   min=195   max=500   route="UN851" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # MORSS: M603 -> MHN FL115-660
 MORSS   MORSS3C MORSS3D dir=even   min=195   max=500   route="M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # MAMEB: sin tramos de aerovia en el AIP
@@ -24,18 +24,18 @@ MAMEB   MAMEB1H MAMEB2C MAMEB2D dir=odd    min=50    max=135   dests=LEPA,LESB,L
 # NEVIC: sin tramos de aerovia en el AIP
 NEVIC   NEVIC1H NEVIC2C NEVIC2D dir=odd    min=60    max=245   dests=LEIB  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # MJV: L129 <- LULAK FL95-660 | L129 -> TUKRO FL95-660 | N859 <- LISAS FL95-660 | N859 -> OSGAL FL95-660 | N861 -> ADX FL95-660 | N861 <- ASMOT FL145-660 | T250 <- CDP FL95-660
-MJV     MJV4H MJV5C MJV5D dir=even   min=95    max=245   dests=LEDA,LEZG  route="N861" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L129->TUKRO FL95-660, N859->OSGAL FL95-660"
-MJV     MJV4H MJV5C MJV5D dir=even   min=95    max=345   dests=LFBD,LIMA,LIMB,LIMC,LIMF,LIMG,LIMJ,LIML,LIMN,LIMS,LIMW,LIMZ,LSZA,LSZL,LSZS,LFBA,LFBP,LFBT,LFCN,LFDH,LFBF,LFBO,LFBR,LFCI,LFCK,LFCL,LFCQ,LFCX,LFDB,LFDG,LFDJ,LFIR,LFIT,LFMG,LFMK,LFMW,LIRP,LFSB,LFST,LSZ,LSM,EDDS,EDNY  route="N861" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L129->TUKRO FL95-660, N859->OSGAL FL95-660"
-MJV     MJV4H MJV5C MJV5D dir=odd    min=145   max=660   route="N861" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L129->TUKRO FL95-660, N859->OSGAL FL95-660"
-MJV     MJV4H MJV5C MJV5D dir=even   min=145   max=660   route="N861" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L129->TUKRO FL95-660, N859->OSGAL FL95-660"
-MJV     MJV4H MJV5C MJV5D dir=odd    min=95    max=660   route="N859" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L129->TUKRO FL95-660, N861->ADX FL95-660"
-MJV     MJV4H MJV5C MJV5D dir=odd    min=95    max=660   route="L129" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N859->OSGAL FL95-660, N861->ADX FL95-660"
+MJV     MJV4H MJV5C MJV5D dir=even   min=95    max=245   dests=LEDA,LEZG  route="N861;L129;N859;T250" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MJV     MJV4H MJV5C MJV5D dir=even   min=95    max=345   dests=LFBD,LIMA,LIMB,LIMC,LIMF,LIMG,LIMJ,LIML,LIMN,LIMS,LIMW,LIMZ,LSZA,LSZL,LSZS,LFBA,LFBP,LFBT,LFCN,LFDH,LFBF,LFBO,LFBR,LFCI,LFCK,LFCL,LFCQ,LFCX,LFDB,LFDG,LFDJ,LFIR,LFIT,LFMG,LFMK,LFMW,LIRP,LFSB,LFST,LSZ,LSM,EDDS,EDNY  route="N861;L129;N859;T250" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MJV     MJV4H MJV5C MJV5D dir=odd    min=145   max=660   route="N861;L129;N859;T250" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MJV     MJV4H MJV5C MJV5D dir=even   min=145   max=660   route="N861;L129;N859;T250" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MJV     MJV4H MJV5C MJV5D dir=odd    min=95    max=660   route="N859;L129;N861;T250" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+MJV     MJV4H MJV5C MJV5D dir=odd    min=95    max=660   route="L129;N859;N861;T250" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # EDULI: M603 <- LULAK FL95-660 | M603 -> OKITI FL95-660 | M871 <- GODOX FL95-660 | M871 -> PTC FL95-660
-EDULI   EDULI2H EDULI3C EDULI3D dir=odd    min=245   max=660   route="M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M871->PTC FL95-660"
+EDULI   EDULI2H EDULI3C EDULI3D dir=odd    min=245   max=660   route="M603;M871" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # EPAMA: N733 -> AKAMU FL95-660 | N733 <- IXUPA FL95-660 | N856 <- GODOX FL95-660 | N856 -> MARTA FL95-660
-EPAMA   EPAMA2H EPAMA3C EPAMA3D dir=odd    min=95    max=245   dests=LEVC  route="N733" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N856->MARTA FL95-660"
-EPAMA   EPAMA2H EPAMA3C EPAMA3D dir=odd    min=95    max=315   dests=LECU,LEGT,LEMD,LETO,LEVS  route="N733" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N856->MARTA FL95-660"
-EPAMA   EPAMA2H EPAMA3C EPAMA3D dir=odd    min=95    max=660   route="N733" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N856->MARTA FL95-660"
+EPAMA   EPAMA2H EPAMA3C EPAMA3D dir=odd    min=95    max=245   dests=LEVC  route="N733;N856" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+EPAMA   EPAMA2H EPAMA3C EPAMA3D dir=odd    min=95    max=315   dests=LECU,LEGT,LEMD,LETO,LEVS  route="N733;N856" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+EPAMA   EPAMA2H EPAMA3C EPAMA3D dir=odd    min=95    max=660   route="N733;N856" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # BAVER: M603 <- IBEBA FL95-660 | M603 -> GERVU FL95-660
 BAVER   BAVER2H BAVER3C BAVER3D dir=odd    min=95    max=245   dests=LEAL,LELC,LEMI  route="M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 BAVER   BAVER2H BAVER3C BAVER3D dir=odd    min=95    max=660   route="M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

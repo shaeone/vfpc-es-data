@@ -7,8 +7,8 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # ALT: L112 <- OSVAN FL95-285 | L150 <- NARGO FL145-660 | L150 -> MAGAL FL75-660 | L34 -> VLC FL95-660 | M176 <- SERRA FL135-660 | M603 <- GERVU FL95-660 | N851 <- RESTU FL105-660 | N851 -> SUMMO FL95-660 | Y810 -> VSJ FL95-285
-ALT     ALT1L ALT1S    dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L150->MAGAL FL75-660, L34->VLC FL95-660, N851->SUMMO FL95-660, Y810->VSJ FL95-285"
+ALT     ALT1L ALT1S    dir=even   route="L150;L34;N851;Y810;L112;M176;M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # RESTU: N851 -> ALT FL105-660 | N851 <- TOSGA FL105-660 | N860 -> DOSEK FL95-660 | N860 <- NARGO FL95-660
-RESTU   RESTU1L RESTU1S note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N851->ALT FL105-660, N860->DOSEK FL95-660"
+RESTU   RESTU1L RESTU1S route="N851;N860" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # DINCO: L112 -> DIMER FL95-285 | L112 <- POLCI FL95-285
-DINCO   DINCO1L DINCO1S dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L112->DIMER FL95-285"
+DINCO   DINCO1L DINCO1S dir=odd    route="L112" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

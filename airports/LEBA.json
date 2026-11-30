@@ -8,12 +8,13 @@
           "min": 95,
           "max": 660,
           "route": [
-            "N747"
+            "N747",
+            "N871"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N871->PIPHU FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -21,12 +22,13 @@
           "min": 95,
           "max": 660,
           "route": [
-            "N871"
+            "N871",
+            "N747"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N747->KUKAL FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -39,7 +41,8 @@
           "min": 95,
           "max": 660,
           "route": [
-            "N747"
+            "N747",
+            "T312"
           ],
           "alerts": [
             {

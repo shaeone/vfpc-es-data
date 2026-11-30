@@ -114,6 +114,10 @@ sin bloque de punto; el generador recupera su posición del `posList` del
 siguiente punto exterior aunque el AIP no publique el tramo: `KORAL → SONSO`
 (`N871`/`UG5`), `NARBO → PESUL` (`N726`) e `ISTER → LUNOR` (`N851`), con
 posiciones y niveles de `earth_awy.dat` (X-Plane).
+- Los directos que salen del FIR también se dibujan si su destino aparece en
+el RAD y se conoce su posición: `AMLOK`, `GLM`, `BEXAL`, `NEVTU`, `NIDEB`,
+`BAROK`, `LAVPA` y `AKUDA` (AIP de Marruecos/Portugal, `earth_fix.dat` y
+`earth_nav.dat`).
 - Lo que no se puede dibujar se avisa en el panel: puntos sin posición, fijos
 sin posición y aerovías que no están en el En-route de España.
 - Filtros: aeródromo, paridad, rango de FL, prefijo de destino y punto.

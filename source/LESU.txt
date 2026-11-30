@@ -7,6 +7,6 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # REBUL: L110 -> LATRO FL95-305 | L110 <- LRD FL95-305 | M601 -> GEMAS FL105-660 | M601 <- VIBOK FL105-660 | N863 -> ARBEK FL115-660 | N863 <- USKAR FL115-660
-REBUL   REBUL1Z        min=95    max=305   route="L110" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->GEMAS FL105-660, N863->ARBEK FL115-660"
-REBUL   REBUL1Z        min=105   max=660   route="M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L110->LATRO FL95-305, N863->ARBEK FL115-660"
-REBUL   REBUL1Z        min=115   max=660   route="N863" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L110->LATRO FL95-305, M601->GEMAS FL105-660"
+REBUL   REBUL1Z        min=95    max=305   route="L110;M601;N863" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+REBUL   REBUL1Z        min=105   max=660   route="M601;L110;N863" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+REBUL   REBUL1Z        min=115   max=660   route="N863;L110;M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

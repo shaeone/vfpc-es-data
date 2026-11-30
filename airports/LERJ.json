@@ -6,10 +6,14 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "N976",
+            "T430"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N976->PPN FL145-660, T430->MALOB FL85-145"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -20,10 +24,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "L866"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PPN FL65-195"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -34,10 +41,15 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "N10",
+            "N857",
+            "Q210"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N10->BANEV FL85-660, N857->BANEV FL85-660, Q210->LPA FL75-145"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -47,10 +59,19 @@
       "point": "DGO",
       "constraints": [
         {
+          "route": [
+            "L176",
+            "L866",
+            "N725",
+            "N858",
+            "N867",
+            "N976",
+            "T429"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L176->CEGAM FL95-660, L866->LPA FL85-145, N725->VASUM FL145-660, N858->ABRIX FL195-660, N867->GASMO FL95-660, N976->MIRPO FL145-660, T429->LPA FL145-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }

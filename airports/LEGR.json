@@ -6,10 +6,17 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "L27",
+            "M192",
+            "N747",
+            "N865",
+            "N869"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L27->ANZAN FL95-660, M192->BAZAS FL105-660, N747->YES FL95-660, N865->MORAL FL95-660, N869->MGA FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -20,10 +27,16 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "L58",
+            "M985",
+            "N865",
+            "T249"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L58->PEPAS FL145-660, M985->BAZAS FL85-660, N865->TINEK FL85-660, T249->ARPEX FL145-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -33,10 +46,17 @@
       "point": "SVL",
       "constraints": [
         {
+          "route": [
+            "M744",
+            "N10",
+            "N747",
+            "N857",
+            "Z180"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M744->SANTA FL95-660, N10->VJF FL95-660, N747->AMOTA FL95-660, N857->CLANA FL95-660, Z180->OXACA FL145-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -47,10 +67,16 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "L27",
+            "M744",
+            "N864",
+            "N871"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L27->BLN FL95-660, M744->SVL FL95-660, N864->OGROH FL100-660, N871->ALCOL FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -81,12 +107,20 @@
           "min": 105,
           "max": 660,
           "route": [
-            "L112"
+            "L112",
+            "L195",
+            "M744",
+            "M985",
+            "M999",
+            "N493",
+            "N851",
+            "N869",
+            "Z901"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L195->INKAL FL95-660, M744->MAR FL95-660, M985->VIBAS FL95-660, M999->PODES FL155-660, N493->BERUM FL155-660, N851->RIXUR FL145-660, N869->PIMOS FL85-660, Z901->EPATA FL95-145"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -94,12 +128,20 @@
           "min": 95,
           "max": 660,
           "route": [
-            "L195"
+            "L195",
+            "L112",
+            "M744",
+            "M985",
+            "M999",
+            "N493",
+            "N851",
+            "N869",
+            "Z901"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L112->NESDA FL105-660, M744->MAR FL95-660, M985->VIBAS FL95-660, M999->PODES FL155-660, N493->BERUM FL155-660, N851->RIXUR FL145-660, N869->PIMOS FL85-660, Z901->EPATA FL95-145"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -107,12 +149,20 @@
           "min": 95,
           "max": 660,
           "route": [
-            "M744"
+            "M744",
+            "L112",
+            "L195",
+            "M985",
+            "M999",
+            "N493",
+            "N851",
+            "N869",
+            "Z901"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L112->NESDA FL105-660, L195->INKAL FL95-660, M985->VIBAS FL95-660, M999->PODES FL155-660, N493->BERUM FL155-660, N851->RIXUR FL145-660, N869->PIMOS FL85-660, Z901->EPATA FL95-145"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -120,12 +170,20 @@
           "min": 95,
           "max": 660,
           "route": [
-            "M985"
+            "M985",
+            "L112",
+            "L195",
+            "M744",
+            "M999",
+            "N493",
+            "N851",
+            "N869",
+            "Z901"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L112->NESDA FL105-660, L195->INKAL FL95-660, M744->MAR FL95-660, M999->PODES FL155-660, N493->BERUM FL155-660, N851->RIXUR FL145-660, N869->PIMOS FL85-660, Z901->EPATA FL95-145"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -133,12 +191,20 @@
           "min": 155,
           "max": 660,
           "route": [
-            "M999"
+            "M999",
+            "L112",
+            "L195",
+            "M744",
+            "M985",
+            "N493",
+            "N851",
+            "N869",
+            "Z901"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L112->NESDA FL105-660, L195->INKAL FL95-660, M744->MAR FL95-660, M985->VIBAS FL95-660, N493->BERUM FL155-660, N851->RIXUR FL145-660, N869->PIMOS FL85-660, Z901->EPATA FL95-145"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -146,12 +212,20 @@
           "min": 155,
           "max": 660,
           "route": [
-            "N493"
+            "N493",
+            "L112",
+            "L195",
+            "M744",
+            "M985",
+            "M999",
+            "N851",
+            "N869",
+            "Z901"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L112->NESDA FL105-660, L195->INKAL FL95-660, M744->MAR FL95-660, M985->VIBAS FL95-660, M999->PODES FL155-660, N851->RIXUR FL145-660, N869->PIMOS FL85-660, Z901->EPATA FL95-145"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -159,12 +233,20 @@
           "min": 145,
           "max": 660,
           "route": [
-            "N851"
+            "N851",
+            "L112",
+            "L195",
+            "M744",
+            "M985",
+            "M999",
+            "N493",
+            "N869",
+            "Z901"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L112->NESDA FL105-660, L195->INKAL FL95-660, M744->MAR FL95-660, M985->VIBAS FL95-660, M999->PODES FL155-660, N493->BERUM FL155-660, N869->PIMOS FL85-660, Z901->EPATA FL95-145"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -172,12 +254,20 @@
           "min": 85,
           "max": 660,
           "route": [
-            "N869"
+            "N869",
+            "L112",
+            "L195",
+            "M744",
+            "M985",
+            "M999",
+            "N493",
+            "N851",
+            "Z901"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L112->NESDA FL105-660, L195->INKAL FL95-660, M744->MAR FL95-660, M985->VIBAS FL95-660, M999->PODES FL155-660, N493->BERUM FL155-660, N851->RIXUR FL145-660, Z901->EPATA FL95-145"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -185,12 +275,20 @@
           "min": 95,
           "max": 145,
           "route": [
-            "Z901"
+            "Z901",
+            "L112",
+            "L195",
+            "M744",
+            "M985",
+            "M999",
+            "N493",
+            "N851",
+            "N869"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L112->NESDA FL105-660, L195->INKAL FL95-660, M744->MAR FL95-660, M985->VIBAS FL95-660, M999->PODES FL155-660, N493->BERUM FL155-660, N851->RIXUR FL145-660, N869->PIMOS FL85-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }

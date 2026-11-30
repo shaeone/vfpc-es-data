@@ -7,14 +7,14 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # BLV: L14 <- AMTOS FL95-660 | L14 -> POPUL FL145-660 | M190 <- ICASO FL75-660 | M190 -> CALCE FL95-660 | M601 <- CEGAM FL95-660 | N75 -> DOSUL FL95-660 | N867 <- MAPAX FL95-660 | N867 -> DGO FL145-660 | P87 -> XIZCA FL95-660 | T429 -> VRA FL95-145
-BLV     BLV6R          dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L14->POPUL FL145-660, M190->CALCE FL95-660, N75->DOSUL FL95-660, N867->DGO FL145-660, P87->XIZCA FL95-660, T429->VRA FL95-145"
+BLV     BLV6R          dir=even   route="L14;M190;N75;N867;P87;T429;M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # XORNA: N75 -> DELOG FL95-660 | N75 <- DOSUL FL95-660 | Q42 -> SNR FL95-195 | Q42 <- NENEM FL95-195
-XORNA   XORNA6A XORNA6B dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N75->DELOG FL95-660, Q42->SNR FL95-195"
+XORNA   XORNA6A XORNA6B dir=even   route="N75;Q42" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # VADOX: N864 -> SNR FL75-660 | N864 <- DELOG FL75-660
-VADOX   VADOX4B VADOX6A dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N864->SNR FL75-660"
+VADOX   VADOX4B VADOX6A dir=even   route="N864" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # OBETO: M190 <- SNR FL75-660 | M190 -> RONSI FL75-660
-OBETO   OBETO3D OBETO4C dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->RONSI FL75-660"
+OBETO   OBETO3D OBETO4C dir=odd    route="M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # TITAN: N864 -> RATAS FL95-660 | N864 <- SNR FL95-660
-TITAN   TITAN4C TITAN7A TITAN8B dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N864->RATAS FL95-660"
+TITAN   TITAN4C TITAN7A TITAN8B dir=odd    route="N864" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # CALCE: M190 <- BLV FL95-660 | M190 -> SNR FL75-660
 CALCE   CALCE7J        min=75    max=660   route="M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

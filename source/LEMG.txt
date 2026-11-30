@@ -7,29 +7,29 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # BLN: L27 -> ANZAN FL95-660 | L27 <- MAR FL95-660 | M192 -> BAZAS FL105-660 | N747 <- KUKAL FL95-660 | N747 -> YES FL95-660 | N865 <- TINEK FL135-660 | N865 -> MORAL FL95-660 | N869 <- ANZAN FL95-660 | N869 -> MGA FL95-660
-BLN     BLN4L BLN5H BLN5P dir=even   min=95    max=325   dests=LEMD,LECU,LEGT,LEMD,LETO,LEVS  route="N865;N869;L27;N747" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M192->BAZAS FL105-660"
-BLN     BLN4L BLN5H BLN5P dir=even   min=95    route="N865;N869;L27;N747" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M192->BAZAS FL105-660"
+BLN     BLN4L BLN5H BLN5P dir=even   min=95    max=325   dests=LEMD,LECU,LEGT,LEMD,LETO,LEVS  route="N865;N869;L27;N747;M192" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BLN     BLN4L BLN5H BLN5P dir=even   min=95    route="N865;N869;L27;N747;M192" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # VIBAS: L58 -> PEPAS FL145-660 | M985 -> BAZAS FL85-660 | M985 <- MGA FL95-660 | N865 -> TINEK FL85-660 | N865 <- KENCA FL85-660 | T249 -> ARPEX FL145-660
-VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=even   min=85    route="M985" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L58->PEPAS FL145-660, N865->TINEK FL85-660, T249->ARPEX FL145-660"
-VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=even   min=145   route="T249" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L58->PEPAS FL145-660, M985->BAZAS FL85-660, N865->TINEK FL85-660"
-VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=odd    min=135   route="N865" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L58->PEPAS FL145-660, M985->BAZAS FL85-660, T249->ARPEX FL145-660"
+VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=even   min=85    route="M985;L58;N865;T249" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=even   min=145   route="T249;L58;M985;N865" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+VIBAS   VIBAS1L VIBAS4H VIBAS4P dir=odd    min=135   route="N865;L58;M985;T249" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # EPATA: Z901 <- MGA FL95-145 | Z901 -> PEKOP FL95-145
 EPATA   EPATA1H EPATA1L EPATA1P EPATA1Q EPATA1V dir=odd    min=95    max=145   route="Z901" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # RIXUR: M445 -> PEPAS FL145-660 | M445 <- PIMOS FL145-660 | N851 <- MGA FL145-660 | N851 -> UNTOS FL135-660
-RIXUR   RIXUR1H RIXUR1L RIXUR1P dir=even   min=145   route="N851" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M445->PEPAS FL145-660"
-RIXUR   RIXUR1H RIXUR1L RIXUR1P dir=even   min=135   route="M445" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N851->UNTOS FL135-660"
+RIXUR   RIXUR1H RIXUR1L RIXUR1P dir=even   min=145   route="N851;M445" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+RIXUR   RIXUR1H RIXUR1L RIXUR1P dir=even   min=135   route="M445;N851" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # UMUKA: M744 -> MGA FL95-660 | M744 <- OBAKA FL95-660
 UMUKA   UMUKA1H UMUKA1L UMUKA1P dir=odd    min=95    route="M744" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # INKAL: L195 <- MGA FL95-660 | L195 -> LUVIV FL95-660
 INKAL   INKAL1L INKAL3H INKAL3P dir=odd    min=95    route="L195" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # PIMOS: M445 -> RIXUR FL145-660 | M985 -> MGA FL85-660 | M985 <- XAVIR FL85-660 | N864 <- OGROH FL85-660 | N869 -> GALTO FL85-660 | N869 <- MGA FL85-660
-PIMOS   PIMOS1L PIMOS3H PIMOS3P dir=odd    min=85    route="M985;N869" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M445->RIXUR FL145-660"
+PIMOS   PIMOS1L PIMOS3H PIMOS3P dir=odd    min=85    route="M985;N869;M445;N864" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # JRZ: sin tramos de aerovia en el AIP
 JRZ     JRZ2L JRZ3H JRZ3P dests=LEJR  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # SVL: M744 -> SANTA FL95-660 | M744 <- MAR FL95-660 | N10 <- HIJ FL95-660 | N10 -> VJF FL95-660 | N747 -> AMOTA FL95-660 | N747 <- PIMUR FL95-660 | N857 -> CLANA FL95-660 | N857 <- HIJ FL95-660 | Z180 -> OXACA FL145-660
-SVL     SVL3L SVL4H SVL4P dir=even   min=145   route="Z180;UM744" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N10->VJF FL95-660, N747->AMOTA FL95-660, N857->CLANA FL95-660"
-SVL     SVL3L SVL4H SVL4P dir=even   min=95    route="M744" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N10->VJF FL95-660, N747->AMOTA FL95-660, N857->CLANA FL95-660, Z180->OXACA FL145-660"
-SVL     SVL3L SVL4H SVL4P dir=odd    min=95    route="N747;N857;N10" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M744->SANTA FL95-660, Z180->OXACA FL145-660"
+SVL     SVL3L SVL4H SVL4P dir=even   min=145   route="Z180;UM744;N10;N747;N857" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SVL     SVL3L SVL4H SVL4P dir=even   min=95    route="M744;N10;N747;N857;Z180" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SVL     SVL3L SVL4H SVL4P dir=odd    min=95    route="N747;N857;N10;M744;Z180" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # GDA: sin tramos de aerovia en el AIP
 GDA     GDA2H GDA2L GDA2P note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # NESDA: L112 -> KUNEN FL105-660 | L112 <- MGA FL105-660

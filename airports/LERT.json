@@ -6,10 +6,16 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "M30",
+            "N10",
+            "N857",
+            "Z230"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. AIP tambien: M30->OXACA FL145-660, N10->SVL FL95-660, N857->SVL FL95-660, Z230->RUSEM FL95-660"
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
             }
           ]
         }
@@ -20,10 +26,14 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "N747",
+            "N871"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. AIP tambien: N747->KUKAL FL95-660, N871->PIPHU FL95-660"
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
             }
           ]
         }
@@ -34,10 +44,16 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "M445",
+            "M985",
+            "N869",
+            "N864"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. AIP tambien: M445->RIXUR FL145-660, M985->MGA FL85-660, N869->GALTO FL85-660"
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
             }
           ]
         }
@@ -47,10 +63,21 @@
       "point": "MGA",
       "constraints": [
         {
+          "route": [
+            "L112",
+            "L195",
+            "M744",
+            "M985",
+            "M999",
+            "N493",
+            "N851",
+            "N869",
+            "Z901"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. AIP tambien: L112->NESDA FL105-660, L195->INKAL FL95-660, M744->MAR FL95-660, M985->VIBAS FL95-660, M999->PODES FL155-660, N493->BERUM FL155-660, N851->RIXUR FL145-660, N869->PIMOS FL85-660, Z901->EPATA FL95-145"
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
             }
           ]
         }
@@ -60,10 +87,13 @@
       "point": "ONUBA",
       "constraints": [
         {
+          "route": [
+            "N747"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. AIP tambien: N747->PIMUR FL95-660"
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
             }
           ]
         }

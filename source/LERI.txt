@@ -9,4 +9,4 @@
 # VAB: sin tramos de aerovia en el AIP
 VAB     note="ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
 # YES: M143 -> TOSGA FL95-660 | M143 <- ANANA FL95-660 | M985 -> XEBAR FL95-660 | M985 <- MAMIS FL95-660 | N747 -> TOSTO FL145-660 | N747 <- BLN FL95-660
-YES     note="ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. AIP tambien: M143->TOSGA FL95-660, M985->XEBAR FL95-660, N747->TOSTO FL145-660"
+YES     route="M143;M985;N747" note="ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."

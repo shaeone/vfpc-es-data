@@ -7,22 +7,22 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # KORAV: N728 <- KORUL FL95-245 | N728 -> STG FL95-245
-KORAV   KORAV1S KORAV1V dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N728->STG FL95-245"
+KORAV   KORAV1S KORAV1V dir=even   route="N728" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # MEGAT: P600 <- LOTEE FL95-245 | P600 -> STG FL95-245
-MEGAT   MEGAT1S MEGAT1V dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: P600->STG FL95-245"
+MEGAT   MEGAT1S MEGAT1V dir=even   route="P600" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # ROXER: M190 <- MASIP FL95-245 | M190 -> STG FL95-245
 ROXER   ROXER1S ROXER1V dir=even   min=145   max=245   route="UM190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
-ROXER   ROXER1S ROXER1V dir=even   min=145   max=335   dests=LEBB,LEBG,LEPP,LERJ,LESO,LEVT,LEXJ  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->STG FL95-245"
-ROXER   ROXER1S ROXER1V dir=even   min=145   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->STG FL95-245"
-ROXER   ROXER1S ROXER1V dir=even   min=95    max=145   route="R42" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. R42 no consta en el AIP desde ROXER; AIP tambien: M190->STG FL95-245"
+ROXER   ROXER1S ROXER1V dir=even   min=145   max=335   dests=LEBB,LEBG,LEPP,LERJ,LESO,LEVT,LEXJ  route="M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ROXER   ROXER1S ROXER1V dir=even   min=145   route="M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ROXER   ROXER1S ROXER1V dir=even   min=95    max=145   route="R42;M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. R42 no consta en el AIP desde ROXER"
 # FORNO: N733 -> FINAM FL95-245 | N733 <- ELTEP FL95-245
-FORNO   FORNO1S FORNO1V dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N733->FINAM FL95-245"
+FORNO   FORNO1S FORNO1V dir=even   route="N733" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # DEMOS: N728 <- STG FL95-245
-DEMOS   DEMOS1S DEMOS1V dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+DEMOS   DEMOS1S DEMOS1V dir=odd    route="N728" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # LOMDA: N725 -> BISMU FL115-245 | N725 <- STG FL115-245
 LOMDA   LOMDA1S LOMDA1V min=115   max=245   route="N725" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # NARBO: N726 <- STG FL95-245
-NARBO   NARBO1S NARBO1V note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+NARBO   NARBO1S NARBO1V route="N726" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # NEXEP: sin tramos de aerovia en el AIP
 NEXEP   NEXEP1S NEXEP1V note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # RIVEM: sin tramos de aerovia en el AIP

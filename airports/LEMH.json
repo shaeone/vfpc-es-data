@@ -13,12 +13,13 @@
             "LELL"
           ],
           "route": [
-            "Q255"
+            "Q255",
+            "L129"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L129->POS FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -77,7 +78,9 @@
             "EDNY"
           ],
           "route": [
-            "L16"
+            "L16",
+            "N727",
+            "Q700"
           ],
           "alerts": [
             {
@@ -91,7 +94,9 @@
           "min": 95,
           "max": 660,
           "route": [
-            "L16"
+            "L16",
+            "N727",
+            "Q700"
           ],
           "alerts": [
             {
@@ -155,12 +160,13 @@
             "EDNY"
           ],
           "route": [
-            "N853"
+            "N853",
+            "Z82"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: Z82->VERSO FL145-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -175,12 +181,13 @@
             "EI"
           ],
           "route": [
-            "Z82"
+            "Z82",
+            "N853"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N853->MHN FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -189,12 +196,13 @@
           "min": 95,
           "max": 660,
           "route": [
-            "N853"
+            "N853",
+            "Z82"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: Z82->VERSO FL145-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -213,7 +221,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UN851 no consta en el AIP desde ISTER"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -290,12 +298,15 @@
             "LEZG"
           ],
           "route": [
-            "N861"
+            "N861",
+            "L129",
+            "N859",
+            "T250"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L129->TUKRO FL95-660, N859->OSGAL FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -349,12 +360,15 @@
             "EDNY"
           ],
           "route": [
-            "N861"
+            "N861",
+            "L129",
+            "N859",
+            "T250"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L129->TUKRO FL95-660, N859->OSGAL FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -363,12 +377,15 @@
           "min": 145,
           "max": 660,
           "route": [
-            "N861"
+            "N861",
+            "L129",
+            "N859",
+            "T250"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L129->TUKRO FL95-660, N859->OSGAL FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -377,12 +394,15 @@
           "min": 145,
           "max": 660,
           "route": [
-            "N861"
+            "N861",
+            "L129",
+            "N859",
+            "T250"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L129->TUKRO FL95-660, N859->OSGAL FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -391,12 +411,15 @@
           "min": 95,
           "max": 660,
           "route": [
-            "N859"
+            "N859",
+            "L129",
+            "N861",
+            "T250"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L129->TUKRO FL95-660, N861->ADX FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -405,12 +428,15 @@
           "min": 95,
           "max": 660,
           "route": [
-            "L129"
+            "L129",
+            "N859",
+            "N861",
+            "T250"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N859->OSGAL FL95-660, N861->ADX FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -424,12 +450,13 @@
           "min": 245,
           "max": 660,
           "route": [
-            "M603"
+            "M603",
+            "M871"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M871->PTC FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -446,12 +473,13 @@
             "LEVC"
           ],
           "route": [
-            "N733"
+            "N733",
+            "N856"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N856->MARTA FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -467,12 +495,13 @@
             "LEVS"
           ],
           "route": [
-            "N733"
+            "N733",
+            "N856"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N856->MARTA FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -481,12 +510,13 @@
           "min": 95,
           "max": 660,
           "route": [
-            "N733"
+            "N733",
+            "N856"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N856->MARTA FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }

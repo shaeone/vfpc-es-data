@@ -9,26 +9,26 @@
 # UDALA: sin tramos de aerovia en el AIP
 UDALA   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # CEGAM: L176 -> BAGAS FL95-660 | L176 <- DGO FL95-660 | M601 -> BLV FL95-660 | M601 <- MALOB FL75-660
-CEGAM   CEGAM3B CEGAM4F note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L176->BAGAS FL95-660, M601->BLV FL95-660"
+CEGAM   CEGAM3B CEGAM4F route="L176;M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # PPN: L866 -> PIPOR FL195-660 | L866 <- VEGEL FL65-195 | M176 -> EXEMU FL145-660 | M299 -> GOMSO FL75-245 | M299 <- KUDEX FL65-195 | M601 -> MALOB FL65-660 | M601 <- TURPU FL65-660 | N10 -> NOLSA FL65-660 | N10 <- DITOP FL65-145 | N857 -> NOLSA FL65-660 | N857 <- NETUK FL195-660 | N976 -> ERAKI FL195-660 | N976 <- MIRPO FL145-660 | N995 -> LATEK FL195-660 | P152 -> PODUX FL85-660 | P152 <- TURPU FL65-660 | T424 <- ARVID FL195-660
-PPN     PPN1Y PPN2D PPN3A note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L866->PIPOR FL195-660, M176->EXEMU FL145-660, M299->GOMSO FL75-245, M601->MALOB FL65-660, N10->NOLSA FL65-660, N857->NOLSA FL65-660, N976->ERAKI FL195-660, N995->LATEK FL195-660, P152->PODUX FL85-660"
+PPN     PPN1Y PPN2D PPN3A route="L866;M176;M299;M601;N10;N857;N976;N995;P152;T424" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # DGO: L176 -> CEGAM FL95-660 | L866 -> LPA FL85-145 | N725 <- KOHDE FL115-660 | N725 -> VASUM FL145-660 | N858 -> ABRIX FL195-660 | N858 <- EDIGO FL105-660 | N867 <- BLV FL145-660 | N867 -> GASMO FL95-660 | N976 <- NEA FL95-660 | N976 -> MIRPO FL145-660 | T429 <- VRA FL95-145 | T429 -> LPA FL145-660
-DGO     DGO1M DGO2B    dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L176->CEGAM FL95-660, L866->LPA FL85-145, N725->VASUM FL145-660, N858->ABRIX FL195-660, N867->GASMO FL95-660, N976->MIRPO FL145-660, T429->LPA FL145-660"
+DGO     DGO1M DGO2B    dir=odd    route="L176;L866;N725;N858;N867;N976;T429" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # VRA: M299 -> KUDEX FL65-195 | M299 <- AMGAR FL75-145 | P181 -> SSN FL145-660 | P181 <- NEA FL145-660 | Q210 -> ROLES FL95-245 | Q210 <- LPA FL75-245 | T429 -> DGO FL95-145 | T429 <- BLV FL95-145
-VRA     VRA2A          dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M299->KUDEX FL65-195, P181->SSN FL145-660, Q210->ROLES FL95-245, T429->DGO FL95-145"
+VRA     VRA2A          dir=odd    route="M299;P181;Q210;T429" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # BLV: L14 <- AMTOS FL95-660 | L14 -> POPUL FL145-660 | M190 <- ICASO FL75-660 | M190 -> CALCE FL95-660 | M601 <- CEGAM FL95-660 | N75 -> DOSUL FL95-660 | N867 <- MAPAX FL95-660 | N867 -> DGO FL145-660 | P87 -> XIZCA FL95-660 | T429 -> VRA FL95-145
-BLV     BLV2N BLV2X BLV3D min=145   max=660   route="L14" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->CALCE FL95-660, N75->DOSUL FL95-660, N867->DGO FL145-660, P87->XIZCA FL95-660, T429->VRA FL95-145"
-BLV     BLV2N BLV2X BLV3D min=95    max=660   route="M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L14->POPUL FL145-660, N75->DOSUL FL95-660, N867->DGO FL145-660, P87->XIZCA FL95-660, T429->VRA FL95-145"
-BLV     BLV2N BLV2X BLV3D min=95    max=660   route="N75" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L14->POPUL FL145-660, M190->CALCE FL95-660, N867->DGO FL145-660, P87->XIZCA FL95-660, T429->VRA FL95-145"
-BLV     BLV2N BLV2X BLV3D min=145   max=660   route="N867" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L14->POPUL FL145-660, M190->CALCE FL95-660, N75->DOSUL FL95-660, P87->XIZCA FL95-660, T429->VRA FL95-145"
-BLV     BLV2N BLV2X BLV3D min=95    max=660   route="P87" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L14->POPUL FL145-660, M190->CALCE FL95-660, N75->DOSUL FL95-660, N867->DGO FL145-660, T429->VRA FL95-145"
-BLV     BLV2N BLV2X BLV3D min=95    max=145   route="T429" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L14->POPUL FL145-660, M190->CALCE FL95-660, N75->DOSUL FL95-660, N867->DGO FL145-660, P87->XIZCA FL95-660"
+BLV     BLV2N BLV2X BLV3D min=145   max=660   route="L14;M190;N75;N867;P87;T429;M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BLV     BLV2N BLV2X BLV3D min=95    max=660   route="M190;L14;N75;N867;P87;T429;M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BLV     BLV2N BLV2X BLV3D min=95    max=660   route="N75;L14;M190;N867;P87;T429;M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BLV     BLV2N BLV2X BLV3D min=145   max=660   route="N867;L14;M190;N75;P87;T429;M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BLV     BLV2N BLV2X BLV3D min=95    max=660   route="P87;L14;M190;N75;N867;T429;M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+BLV     BLV2N BLV2X BLV3D min=95    max=145   route="T429;L14;M190;N75;N867;P87;M601" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # NEA: L14 -> AMTOS FL95-660 | L14 <- ZANKO FL145-660 | M299 -> BUGIX FL95-145 | N864 <- RATAS FL95-660 | N864 -> NONTU FL95-660 | N976 -> DGO FL95-660 | N976 <- ZMR FL105-660 | P181 -> VRA FL145-660 | P75 <- OMILU FL195-660
-NEA     NEA4D          min=95    max=660   route="L14" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M299->BUGIX FL95-145, N864->NONTU FL95-660, N976->DGO FL95-660, P181->VRA FL145-660"
-NEA     NEA4D          min=95    max=145   route="M299" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L14->AMTOS FL95-660, N864->NONTU FL95-660, N976->DGO FL95-660, P181->VRA FL145-660"
-NEA     NEA4D          min=95    max=660   route="N864" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L14->AMTOS FL95-660, M299->BUGIX FL95-145, N976->DGO FL95-660, P181->VRA FL145-660"
-NEA     NEA4D          min=95    max=660   route="N976" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L14->AMTOS FL95-660, M299->BUGIX FL95-145, N864->NONTU FL95-660, P181->VRA FL145-660"
-NEA     NEA4D          min=145   max=660   route="P181" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L14->AMTOS FL95-660, M299->BUGIX FL95-145, N864->NONTU FL95-660, N976->DGO FL95-660"
+NEA     NEA4D          min=95    max=660   route="L14;M299;N864;N976;P181;P75" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+NEA     NEA4D          min=95    max=145   route="M299;L14;N864;N976;P181;P75" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+NEA     NEA4D          min=95    max=660   route="N864;L14;M299;N976;P181;P75" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+NEA     NEA4D          min=95    max=660   route="N976;L14;M299;N864;P181;P75" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+NEA     NEA4D          min=145   max=660   route="P181;L14;M299;N864;N976;P75" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # RATAS: N725 -> KOHDE FL115-660 | N725 <- NEDUS FL115-660 | N864 -> NEA FL95-660 | N864 <- TITAN FL95-660
-RATAS   RATAS1L        min=115   max=660   route="N725" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N864->NEA FL95-660"
-RATAS   RATAS1L        min=95    max=660   route="N864" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->KOHDE FL115-660"
+RATAS   RATAS1L        min=115   max=660   route="N725;N864" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+RATAS   RATAS1L        min=95    max=660   route="N864;N725" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

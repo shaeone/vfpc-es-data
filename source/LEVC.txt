@@ -7,14 +7,14 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # ALT: L112 <- OSVAN FL95-285 | L150 <- NARGO FL145-660 | L150 -> MAGAL FL75-660 | L34 -> VLC FL95-660 | M176 <- SERRA FL135-660 | M603 <- GERVU FL95-660 | N851 <- RESTU FL105-660 | N851 -> SUMMO FL95-660 | Y810 -> VSJ FL95-285
-ALT     ALT5B ALT6A    dir=odd    min=100   max=235   dests=LELC,LEMI,LEAL  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L150->MAGAL FL75-660, L34->VLC FL95-660, N851->SUMMO FL95-660, Y810->VSJ FL95-285"
-ALT     ALT5B ALT6A    dir=odd    min=95    max=660   route="N851" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L150->MAGAL FL75-660, L34->VLC FL95-660, Y810->VSJ FL95-285"
-ALT     ALT5B ALT6A    dir=even   min=95    max=660   route="L150" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L34->VLC FL95-660, N851->SUMMO FL95-660, Y810->VSJ FL95-285"
-ALT     ALT5B ALT6A    dir=even   min=95    max=285   route="L112" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. L112 no consta en el AIP desde ALT; AIP tambien: L150->MAGAL FL75-660, L34->VLC FL95-660, N851->SUMMO FL95-660, Y810->VSJ FL95-285"
-ALT     ALT5B ALT6A    dir=odd    min=95    max=285   route="Y810" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L150->MAGAL FL75-660, L34->VLC FL95-660, N851->SUMMO FL95-660"
+ALT     ALT5B ALT6A    dir=odd    min=100   max=235   dests=LELC,LEMI,LEAL  route="L150;L34;N851;Y810;L112;M176;M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ALT     ALT5B ALT6A    dir=odd    min=95    max=660   route="N851;L150;L34;Y810;L112;M176;M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ALT     ALT5B ALT6A    dir=even   min=95    max=660   route="L150;L34;N851;Y810;L112;M176;M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ALT     ALT5B ALT6A    dir=even   min=95    max=285   route="L112;L150;L34;N851;Y810;M176;M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ALT     ALT5B ALT6A    dir=odd    min=95    max=285   route="Y810;L150;L34;N851;L112;M176;M603" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # ASTRO: L150 <- SOSAV FL145-660 | L150 -> NARGO FL145-660 | M985 <- POBOS FL95-660 | M985 -> SERRA FL95-660 | Z224 -> LASPO FL95-660
-ASTRO   ASTRO6F ASTRO6G dir=even   min=145   max=660   route="L150" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M985->SERRA FL95-660, Z224->LASPO FL95-660"
-ASTRO   ASTRO6F ASTRO6G dir=odd    min=145   max=660   route="M985" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L150->NARGO FL145-660, Z224->LASPO FL95-660"
+ASTRO   ASTRO6F ASTRO6G dir=even   min=145   max=660   route="L150;M985;Z224" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+ASTRO   ASTRO6F ASTRO6G dir=odd    min=145   max=660   route="M985;L150;Z224" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # CENTA: N733 -> CATON FL95-660 | N733 <- PRADO FL95-660
 CENTA   CENTA8A CENTA8G dir=odd    min=95    max=305   dests=LECU,LEGT,LEMD,LETO,LEVS  route="N733" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 CENTA   CENTA8A CENTA8G dir=odd    min=95    max=345   dests=LEBB,LEBG,LEPP,LERJ,LESO,LEVT,LEXJ  route="N733" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
@@ -22,7 +22,7 @@ CENTA   CENTA8A CENTA8G dir=odd    min=95    max=660   route="N733" note="ES: SI
 # MANDY: M176 -> CLS FL95-660 | M176 <- DISVU FL95-660
 MANDY   MANDY7G MANDY8A dir=odd    min=95    max=660   route="M176" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # NARGO: L150 -> ALT FL145-660 | L150 <- ASTRO FL145-660 | N860 <- BEGOX FL95-660 | N860 -> RESTU FL95-660
-NARGO   NARGO4A NARGO4B dir=odd    min=95    max=660   route="N860" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L150->ALT FL145-660"
+NARGO   NARGO4A NARGO4B dir=odd    min=95    max=660   route="N860;L150" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # ODSEN: Z224 <- LASPO FL95-660 | Z224 -> VARUT FL95-660
 ODSEN   ODSEN1B ODSEN2A ODSEN2H dir=even   min=95    max=165   dests=LEIB  route="Z224" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 ODSEN   ODSEN1B ODSEN2A ODSEN2H dir=even   min=95    max=660   route="Z224" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
@@ -30,13 +30,13 @@ ODSEN   ODSEN1B ODSEN2A ODSEN2H dir=even   min=95    max=660   route="Z224" note
 ORVUS   ORVUS1G ORVUS2A ORVUS2B ORVUS2H dir=even   min=95    max=245   dests=LEPA,LEMH  route="M871" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 ORVUS   ORVUS1G ORVUS2A ORVUS2B ORVUS2H dir=even   min=95    max=660   route="M871" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # SOPET: M445 -> ASDIR FL145-660 | M445 <- LASPO FL145-660 | M985 -> DIKUT FL95-660 | M985 <- VLC FL95-660 | N608 -> CASIM FL95-660 | N608 <- COMPI FL95-660
-SOPET   SOPET5B SOPET6A dir=even   min=95    max=285   dests=LEBL,LEDA,LERS,LEGE,LELL  route="N608" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M445->ASDIR FL145-660, M985->DIKUT FL95-660"
-SOPET   SOPET5B SOPET6A dir=even   min=95    max=345   dests=LEBB,LEBG,LEPP,LERJ,LESO,LEVT,LEXJ  route="N608" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M445->ASDIR FL145-660, M985->DIKUT FL95-660"
-SOPET   SOPET5B SOPET6A dir=even   min=145   max=285   dests=LEBL,LEDA,LERS,LEGE,LELL  route="M445;M985" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N608->CASIM FL95-660"
-SOPET   SOPET5B SOPET6A dir=even   min=95    max=305   dests=LFMP  route="M985" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M445->ASDIR FL145-660, N608->CASIM FL95-660"
-SOPET   SOPET5B SOPET6A dir=even   min=95    max=365   dests=LS,LFSB,EDNY  route="M985" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M445->ASDIR FL145-660, N608->CASIM FL95-660"
-SOPET   SOPET5B SOPET6A dir=even   min=95    max=660   route="N608" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M445->ASDIR FL145-660, M985->DIKUT FL95-660"
-SOPET   SOPET5B SOPET6A dir=even   min=145   max=660   route="M445" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M985->DIKUT FL95-660, N608->CASIM FL95-660"
-SOPET   SOPET5B SOPET6A dir=even   min=95    max=660   route="M985" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M445->ASDIR FL145-660, N608->CASIM FL95-660"
+SOPET   SOPET5B SOPET6A dir=even   min=95    max=285   dests=LEBL,LEDA,LERS,LEGE,LELL  route="N608;M445;M985" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SOPET   SOPET5B SOPET6A dir=even   min=95    max=345   dests=LEBB,LEBG,LEPP,LERJ,LESO,LEVT,LEXJ  route="N608;M445;M985" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SOPET   SOPET5B SOPET6A dir=even   min=145   max=285   dests=LEBL,LEDA,LERS,LEGE,LELL  route="M445;M985;N608" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SOPET   SOPET5B SOPET6A dir=even   min=95    max=305   dests=LFMP  route="M985;M445;N608" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SOPET   SOPET5B SOPET6A dir=even   min=95    max=365   dests=LS,LFSB,EDNY  route="M985;M445;N608" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SOPET   SOPET5B SOPET6A dir=even   min=95    max=660   route="N608;M445;M985" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SOPET   SOPET5B SOPET6A dir=even   min=145   max=660   route="M445;M985;N608" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+SOPET   SOPET5B SOPET6A dir=even   min=95    max=660   route="M985;M445;N608" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # TATOS: N860 -> PLANA FL95-660 | N860 <- SAURA FL95-660
 TATOS   TATOS5B TATOS7A dir=even   min=145   max=660   route="N860" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

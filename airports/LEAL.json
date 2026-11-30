@@ -10,12 +10,14 @@
           "max": 660,
           "route": [
             "L150",
+            "M985",
+            "Z224",
             "SOSAV"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M985->SERRA FL95-660, Z224->LASPO FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV es el tramo de L150"
             }
           ]
         },
@@ -25,12 +27,14 @@
           "max": 660,
           "route": [
             "M985",
+            "L150",
+            "Z224",
             "POBOS"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L150->NARGO FL145-660, Z224->LASPO FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT POBOS es el tramo de M985"
             }
           ]
         },
@@ -47,12 +51,14 @@
           ],
           "route": [
             "L150",
+            "M985",
+            "Z224",
             "SOSAV"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M985->SERRA FL95-660, Z224->LASPO FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV es el tramo de L150"
             }
           ]
         },
@@ -71,12 +77,14 @@
           ],
           "route": [
             "L150",
+            "M985",
+            "Z224",
             "SOSAV"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M985->SERRA FL95-660, Z224->LASPO FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV es el tramo de L150"
             }
           ]
         },
@@ -93,12 +101,14 @@
           ],
           "route": [
             "L150",
+            "M985",
+            "Z224",
             "SOSAV"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M985->SERRA FL95-660, Z224->LASPO FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV es el tramo de L150"
             }
           ]
         },
@@ -113,12 +123,14 @@
           ],
           "route": [
             "L150",
+            "M985",
+            "Z224",
             "SOSAV"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M985->SERRA FL95-660, Z224->LASPO FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT SOSAV es el tramo de L150"
             }
           ]
         }
@@ -138,7 +150,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT CENTA es el tramo de N733"
             }
           ]
         },
@@ -160,7 +172,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT CENTA es el tramo de N733"
             }
           ]
         },
@@ -184,7 +196,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT CENTA es el tramo de N733"
             }
           ]
         },
@@ -206,7 +218,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT CENTA es el tramo de N733"
             }
           ]
         },
@@ -226,7 +238,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT CENTA es el tramo de N733"
             }
           ]
         }
@@ -265,10 +277,19 @@
             "LERI",
             "LEMI"
           ],
+          "route": [
+            "L150",
+            "L34",
+            "N851",
+            "Y810",
+            "L112",
+            "M176",
+            "M603"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L150->MAGAL FL75-660, L34->VLC FL95-660, N851->SUMMO FL95-660, Y810->VSJ FL95-285"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -318,12 +339,14 @@
             "LSMA"
           ],
           "route": [
+            "N608",
+            "N851",
             "ARGOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N608->COMPI FL95-660, N851->BRUNO FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -332,12 +355,14 @@
           "min": 195,
           "max": 660,
           "route": [
+            "N608",
+            "N851",
             "ARGOR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N608->COMPI FL95-660, N851->BRUNO FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -349,12 +374,13 @@
             "LEIB"
           ],
           "route": [
-            "N851"
+            "N851",
+            "N608"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N608->COMPI FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -371,12 +397,13 @@
           ],
           "route": [
             "N851",
+            "N608",
             "BRUNO"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BRUNO es el tramo de N851; AIP tambien: N608->COMPI FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT BRUNO es el tramo de N851"
             }
           ]
         },
@@ -440,12 +467,13 @@
           "max": 660,
           "route": [
             "N860",
+            "N851",
             "DOSEK"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT DOSEK es el tramo de N860; AIP tambien: N851->ALT FL105-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT DOSEK es el tramo de N860"
             }
           ]
         },
@@ -455,12 +483,13 @@
           "max": 660,
           "route": [
             "N851",
+            "N860",
             "TOSGA"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N860->DOSEK FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT TOSGA es el tramo de N851"
             }
           ]
         }
@@ -483,13 +512,14 @@
           "route": [
             "M985",
             "M445",
+            "N608",
             "DIKUT",
             "ASDIR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT DIKUT es el tramo de M985; DCT ASDIR es el tramo de M445; AIP tambien: N608->CASIM FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT DIKUT es el tramo de M985; DCT ASDIR es el tramo de M445"
             }
           ]
         },
@@ -506,12 +536,14 @@
           ],
           "route": [
             "N608",
+            "M445",
+            "M985",
             "CASIM"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT CASIM es el tramo de N608; AIP tambien: M445->ASDIR FL145-660, M985->DIKUT FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT CASIM es el tramo de N608"
             }
           ]
         },
@@ -521,12 +553,14 @@
           "max": 660,
           "route": [
             "N608",
+            "M445",
+            "M985",
             "CASIM"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT CASIM es el tramo de N608; AIP tambien: M445->ASDIR FL145-660, M985->DIKUT FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT CASIM es el tramo de N608"
             }
           ]
         },
@@ -537,13 +571,14 @@
           "route": [
             "M985",
             "M445",
+            "N608",
             "DIKUT",
             "ASDIR"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT DIKUT es el tramo de M985; DCT ASDIR es el tramo de M445; AIP tambien: N608->CASIM FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT DIKUT es el tramo de M985; DCT ASDIR es el tramo de M445"
             }
           ]
         }
@@ -557,10 +592,19 @@
           "dests": [
             "LEVC"
           ],
+          "route": [
+            "L34",
+            "L45",
+            "M134",
+            "M985",
+            "N733",
+            "N860",
+            "P34"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L34->CASIM FL145-660, L45->URIPO FL145-660, M134->COMPI FL95-660, M985->SOPET FL95-660, N733->ARGOR FL95-660, N860->BEGOX FL95-660, P34->RIPUX FL145-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -576,13 +620,14 @@
           "route": [
             "M985",
             "N747",
+            "M143",
             "MAMIS",
             "BLN"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M143->TOSGA FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT MAMIS es el tramo de M985; DCT BLN es el tramo de N747"
             }
           ]
         }

@@ -6,10 +6,19 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "L14",
+            "M190",
+            "N75",
+            "N867",
+            "P87",
+            "T429",
+            "M601"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L14->POPUL FL145-660, M190->CALCE FL95-660, N75->DOSUL FL95-660, N867->DGO FL145-660, P87->XIZCA FL95-660, T429->VRA FL95-145"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -20,10 +29,14 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "N75",
+            "Q42"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N75->DELOG FL95-660, Q42->SNR FL95-195"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -34,10 +47,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "N864"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N864->SNR FL75-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -48,10 +64,13 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "M190"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->RONSI FL75-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -62,10 +81,13 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "N864"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N864->RATAS FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }

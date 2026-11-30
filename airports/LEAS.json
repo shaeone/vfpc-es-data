@@ -6,10 +6,14 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "M30",
+            "N480"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M30->VES FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -20,10 +24,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "M190"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->VES FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -34,10 +41,13 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "M30"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M30->GOTOX FL105-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -48,10 +58,14 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "N872",
+            "Y27"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N872->VES FL105-245, Y27->LARVO FL105-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -62,10 +76,13 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "M190"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->ROXER FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -75,6 +92,9 @@
       "point": "LEVNO",
       "constraints": [
         {
+          "route": [
+            "Q210"
+          ],
           "alerts": [
             {
               "warn": true,

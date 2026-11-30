@@ -137,12 +137,14 @@
             "LEGE"
           ],
           "route": [
-            "L110"
+            "L110",
+            "M601",
+            "N863"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->GEMAS FL105-660, N863->ARBEK FL115-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -151,12 +153,14 @@
           "min": 95,
           "max": 305,
           "route": [
-            "L110"
+            "L110",
+            "M601",
+            "N863"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->GEMAS FL105-660, N863->ARBEK FL115-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -173,10 +177,14 @@
             "LERS",
             "LEBL"
           ],
+          "route": [
+            "M601",
+            "T410"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->REBUL FL105-660, T410->SLL FL145-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }

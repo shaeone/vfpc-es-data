@@ -76,6 +76,25 @@ const EXTERNAL_FIXES = [
   { ident: "DKH", name: "Dakhla", lat: 23.744844, lon: -15.919839 },
 ];
 
+/** Destinos de directos del RAD que quedan fuera del espacio aereo espanol y
+ *  que el AIP no publica como punto propio. Se anaden para poder dibujar el
+ *  directo hasta su destino. NEVTU y NIDEB salen del AIP de Marruecos (ENR
+ *  4.4); LAVPA, del AIP de Portugal (ENR 4.4); el resto, de earth_fix.dat y
+ *  earth_nav.dat (X-Plane). */
+const RAD_EXTERNAL_FIXES = [
+  { ident: "AMLOK", lat: 29.816667, lon: -10.0225 },
+  { ident: "GLM", lat: 29.014444, lon: -10.065 },
+  { ident: "BEXAL", lat: 35.966667, lon: -11.448333 },
+  { ident: "NEVTU", lat: 32.978611, lon: -13.244722 },
+  { ident: "NIDEB", lat: 32.963333, lon: -11.992222 },
+  { ident: "BAROK", lat: 35.966667, lon: -10.023333 },
+  { ident: "LAVPA", lat: 41.003333, lon: -9.129444 },
+  { ident: "AKUDA", lat: 35.966667, lon: -8.95 },
+];
+for (const f of RAD_EXTERNAL_FIXES) {
+  if (!coords.has(f.ident)) coords.set(f.ident, [f.lat, f.lon]);
+}
+
 /** Navaid exterior mas cercano a una coordenada, si esta a menos de 5 NM. */
 function nearestExternal(lat, lon) {
   let best = null;

@@ -6,10 +6,19 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "L150",
+            "L34",
+            "N851",
+            "Y810",
+            "L112",
+            "M176",
+            "M603"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L150->MAGAL FL75-660, L34->VLC FL95-660, N851->SUMMO FL95-660, Y810->VSJ FL95-285"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -19,10 +28,14 @@
       "point": "RESTU",
       "constraints": [
         {
+          "route": [
+            "N851",
+            "N860"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N851->ALT FL105-660, N860->DOSEK FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -33,10 +46,13 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "L112"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L112->DIMER FL95-285"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }

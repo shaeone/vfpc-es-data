@@ -16,7 +16,7 @@ BARBO   BARBO1C BARBO1D dir=even   min=135   max=305   route="N608" note="ES: SI
 OSVAK   OSVAK1C OSVAK1D dir=odd    min=75    max=285   dests=LEVC  route="L110" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 OSVAK   OSVAK1C OSVAK1D dir=odd    min=75    max=305   route="L110" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # REBUL: L110 -> LATRO FL95-305 | L110 <- LRD FL95-305 | M601 -> GEMAS FL105-660 | M601 <- VIBOK FL105-660 | N863 -> ARBEK FL115-660 | N863 <- USKAR FL115-660
-REBUL   REBUL1C REBUL1D dir=even   min=95    max=195   dests=LEGE  route="L110" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->GEMAS FL105-660, N863->ARBEK FL115-660"
-REBUL   REBUL1C REBUL1D dir=even   min=95    max=305   route="L110" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->GEMAS FL105-660, N863->ARBEK FL115-660"
+REBUL   REBUL1C REBUL1D dir=even   min=95    max=195   dests=LEGE  route="L110;M601;N863" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+REBUL   REBUL1C REBUL1D dir=even   min=95    max=305   route="L110;M601;N863" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # VIBOK: M601 -> REBUL FL105-660 | M601 <- CAVES FL105-660 | T410 -> SLL FL145-660 | T410 <- ARBEK FL195-660
-VIBOK   VIBOK1C VIBOK1D dir=even   min=105   max=195   dests=LERS,LEBL  note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->REBUL FL105-660, T410->SLL FL145-660"
+VIBOK   VIBOK1C VIBOK1D dir=even   min=105   max=195   dests=LERS,LEBL  route="M601;T410" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

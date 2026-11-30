@@ -6,10 +6,14 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "M601",
+            "P152"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->PPN FL65-660, P152->PPN FL65-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -20,10 +24,14 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "N10",
+            "N857"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N10->ALEPO FL85-660, N857->ALEPO FL85-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -33,10 +41,13 @@
       "point": "KUDEX",
       "constraints": [
         {
+          "route": [
+            "M299"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M299->PPN FL65-195"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -47,10 +58,14 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "M601",
+            "T430"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->CEGAM FL75-660, T430->PODUX FL85-145"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -61,10 +76,14 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "P152",
+            "T430"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: P152->BAGAS FL85-660, T430->DITOP FL85-145"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -75,10 +94,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "M299"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M299->BEGUY FL75-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -91,12 +113,13 @@
           "min": 65,
           "max": 660,
           "route": [
-            "L176"
+            "L176",
+            "P152"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: P152->ICASO FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -104,12 +127,13 @@
           "min": 95,
           "max": 660,
           "route": [
-            "P152"
+            "P152",
+            "L176"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L176->SSN FL65-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }

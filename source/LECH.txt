@@ -7,10 +7,10 @@
 # Valores en FL (centenas de pies). "<-" = solo sentido de entrada al punto.
 
 # MATEX: M182 <- AMPOL FL95-660 | M182 -> SAURA FL95-285 | N608 -> DORMI FL95-660 | N608 <- CASIM FL95-660 | Z475 -> OSLAP FL145-660
-MATEX   MATEX1W MATEX3P MATEX3Q dir=even   min=95    max=305   route="N608;DORMI" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT DORMI es el tramo de N608; AIP tambien: M182->SAURA FL95-285, Z475->OSLAP FL145-660"
-MATEX   MATEX1W MATEX3P MATEX3Q dir=even   min=95    max=660   route="M182;AMPOL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N608->DORMI FL95-660, Z475->OSLAP FL145-660"
-MATEX   MATEX1W MATEX3P MATEX3Q dir=even   min=145   max=660   route="Z475;OSLAP" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT OSLAP es el tramo de Z475; AIP tambien: M182->SAURA FL95-285, N608->DORMI FL95-660"
+MATEX   MATEX1W MATEX3P MATEX3Q dir=even   min=95    max=305   route="N608;M182;Z475;DORMI" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT DORMI es el tramo de N608"
+MATEX   MATEX1W MATEX3P MATEX3Q dir=even   min=95    max=660   route="M182;N608;Z475;AMPOL" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT AMPOL es el tramo de M182"
+MATEX   MATEX1W MATEX3P MATEX3Q dir=even   min=145   max=660   route="Z475;M182;N608;OSLAP" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT OSLAP es el tramo de Z475"
 # NAVAR: T412 -> ASDIR FL95-660 | T412 <- LOTOS FL95-660
-NAVAR   NAVAR1V NAVAR1W NAVAR2P NAVAR2Q dir=even   min=95    max=660   route="T412;LOTOS" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+NAVAR   NAVAR1V NAVAR1W NAVAR2P NAVAR2Q dir=even   min=95    max=660   route="T412;LOTOS" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT LOTOS es el tramo de T412"
 # TATOS: N860 -> PLANA FL95-660 | N860 <- SAURA FL95-660
 TATOS   TATOS1V TATOS2Q TATOS3P dir=odd    min=145   max=660   route="N860;PLANA" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT PLANA es el tramo de N860"

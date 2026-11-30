@@ -11,22 +11,22 @@ NEXEP   NEXEP1N NEXEP1U dir=even   note="ES: SID del AIP de ENAIRE, aerovias y n
 # RIVEM: sin tramos de aerovia en el AIP
 RIVEM   RIVEM1N RIVEM1U dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # KORAV: N728 <- KORUL FL95-245 | N728 -> STG FL95-245
-KORAV   KORAV1N KORAV1U dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N728->STG FL95-245"
+KORAV   KORAV1N KORAV1U dir=even   route="N728" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # MEGAT: P600 <- LOTEE FL95-245 | P600 -> STG FL95-245
-MEGAT   MEGAT1N MEGAT1U dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: P600->STG FL95-245"
+MEGAT   MEGAT1N MEGAT1U dir=even   route="P600" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # ROXER: M190 <- MASIP FL95-245 | M190 -> STG FL95-245
-ROXER   ROXER1N ROXER1U ROXER3E ROXER3F dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->STG FL95-245"
+ROXER   ROXER1N ROXER1U ROXER3E ROXER3F dir=even   route="M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # LOMDA: N725 -> BISMU FL115-245 | N725 <- STG FL115-245
-LOMDA   LOMDA1N LOMDA1U LOMDA2E LOMDA3F dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->BISMU FL115-245"
+LOMDA   LOMDA1N LOMDA1U LOMDA2E LOMDA3F dir=even   route="N725" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # BEDAL: T3 -> ASPOR FL105-245 | T3 <- FINAM FL105-245 | Z406 -> RALUS FL105-245
-BEDAL   BEDAL1N BEDAL1U BEDAL2A BEDAL2B dir=even   note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: T3->ASPOR FL105-245, Z406->RALUS FL105-245"
+BEDAL   BEDAL1N BEDAL1U BEDAL2A BEDAL2B dir=even   route="T3;Z406" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # NARBO: N726 <- STG FL95-245
-NARBO   NARBO1N NARBO1U dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+NARBO   NARBO1N NARBO1U dir=odd    route="N726" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # DEMOS: N728 <- STG FL95-245
-DEMOS   DEMOS1N DEMOS1U dir=odd    note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+DEMOS   DEMOS1N DEMOS1U dir=odd    route="N728" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
 # STG: M190 <- ROXER FL95-245 | N725 -> LOMDA FL115-245 | N726 -> NARBO FL95-245 | N728 -> DEMOS FL95-245 | N728 <- KORAV FL95-245 | N733 -> ELTEP FL95-245 | P600 -> ASDEB FL95-245 | P600 <- MEGAT FL95-245
-STG     STG1N STG1U    min=115   max=245   route="N725" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N726->NARBO FL95-245, N728->DEMOS FL95-245, N733->ELTEP FL95-245, P600->ASDEB FL95-245"
-STG     STG1N STG1U    min=95    max=245   route="N726" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->LOMDA FL115-245, N728->DEMOS FL95-245, N733->ELTEP FL95-245, P600->ASDEB FL95-245"
-STG     STG1N STG1U    min=95    max=245   route="N728" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->LOMDA FL115-245, N726->NARBO FL95-245, N733->ELTEP FL95-245, P600->ASDEB FL95-245"
-STG     STG1N STG1U    min=95    max=245   route="N733" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->LOMDA FL115-245, N726->NARBO FL95-245, N728->DEMOS FL95-245, P600->ASDEB FL95-245"
-STG     STG1N STG1U    min=95    max=245   route="P600" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N725->LOMDA FL115-245, N726->NARBO FL95-245, N728->DEMOS FL95-245, N733->ELTEP FL95-245"
+STG     STG1N STG1U    min=115   max=245   route="N725;N726;N728;N733;P600;M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+STG     STG1N STG1U    min=95    max=245   route="N726;N725;N728;N733;P600;M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+STG     STG1N STG1U    min=95    max=245   route="N728;N725;N726;N733;P600;M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+STG     STG1N STG1U    min=95    max=245   route="N733;N725;N726;N728;P600;M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
+STG     STG1N STG1U    min=95    max=245   route="P600;N725;N726;N728;N733;M190" note="ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."

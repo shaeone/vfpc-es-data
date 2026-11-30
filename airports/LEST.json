@@ -6,10 +6,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "N728"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N728->STG FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -20,10 +23,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "P600"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: P600->STG FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -59,20 +65,26 @@
             "LEVT",
             "LEXJ"
           ],
+          "route": [
+            "M190"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->STG FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
         {
           "dir": "EVEN",
           "min": 145,
+          "route": [
+            "M190"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M190->STG FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -81,12 +93,13 @@
           "min": 95,
           "max": 145,
           "route": [
-            "R42"
+            "R42",
+            "M190"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. R42 no consta en el AIP desde ROXER; AIP tambien: M190->STG FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. R42 no consta en el AIP desde ROXER"
             }
           ]
         }
@@ -97,10 +110,13 @@
       "constraints": [
         {
           "dir": "EVEN",
+          "route": [
+            "N733"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N733->FINAM FL95-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -111,6 +127,9 @@
       "constraints": [
         {
           "dir": "ODD",
+          "route": [
+            "N728"
+          ],
           "alerts": [
             {
               "warn": true,
@@ -142,6 +161,9 @@
       "point": "NARBO",
       "constraints": [
         {
+          "route": [
+            "N726"
+          ],
           "alerts": [
             {
               "warn": true,

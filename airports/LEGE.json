@@ -20,12 +20,17 @@
           ],
           "route": [
             "N855",
+            "L110",
+            "L16",
+            "M984",
+            "N975",
+            "T410",
             "KANIG"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT KANIG es el tramo de N855; AIP tambien: L110->DIBER FL95-660, L16->NUCAT FL75-195, M984->BISBA FL95-145, N975->BISBA FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT KANIG es el tramo de N855"
             }
           ]
         },
@@ -40,12 +45,17 @@
             "LESJ"
           ],
           "route": [
-            "N855"
+            "N855",
+            "L110",
+            "L16",
+            "M984",
+            "N975",
+            "T410"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L110->DIBER FL95-660, L16->NUCAT FL75-195, M984->BISBA FL95-145, N975->BISBA FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -58,12 +68,17 @@
             "LESL"
           ],
           "route": [
-            "L16"
+            "L16",
+            "L110",
+            "M984",
+            "N855",
+            "N975",
+            "T410"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L110->DIBER FL95-660, M984->BISBA FL95-145, N855->KANIG FL95-660, N975->BISBA FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -72,12 +87,17 @@
           "min": 95,
           "max": 660,
           "route": [
-            "L16"
+            "L16",
+            "L110",
+            "M984",
+            "N855",
+            "N975",
+            "T410"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L110->DIBER FL95-660, M984->BISBA FL95-145, N855->KANIG FL95-660, N975->BISBA FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -86,12 +106,17 @@
           "min": 95,
           "max": 660,
           "route": [
-            "N855"
+            "N855",
+            "L110",
+            "L16",
+            "M984",
+            "N975",
+            "T410"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: L110->DIBER FL95-660, L16->NUCAT FL75-195, M984->BISBA FL95-145, N975->BISBA FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -103,10 +128,13 @@
         {
           "dir": "EVEN",
           "min": 195,
+          "route": [
+            "N727"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N727->GIR FL195-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -126,12 +154,13 @@
             "LESU"
           ],
           "route": [
-            "L110"
+            "L110",
+            "N31"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N31->SLL FL125-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -149,12 +178,13 @@
             "LEXJ"
           ],
           "route": [
-            "L110"
+            "L110",
+            "N31"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N31->SLL FL125-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -172,12 +202,13 @@
             "LEVX"
           ],
           "route": [
-            "L110"
+            "L110",
+            "N31"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N31->SLL FL125-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -186,12 +217,13 @@
           "min": 95,
           "max": 660,
           "route": [
-            "L110"
+            "L110",
+            "N31"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N31->SLL FL125-245"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -206,10 +238,14 @@
           "dests": [
             "LERS"
           ],
+          "route": [
+            "M601",
+            "T410"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: M601->REBUL FL105-660, T410->SLL FL145-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }

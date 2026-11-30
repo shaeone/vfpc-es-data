@@ -29,12 +29,14 @@
           "max": 195,
           "route": [
             "B18",
-            "Q142"
+            "Q142",
+            "N729",
+            "N981"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. B18 no consta en el AIP desde BIMBO; Q142 no consta en el AIP desde BIMBO; AIP tambien: N729->GURKA FL95-660, N981->PITAB FL195-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. B18 no consta en el AIP desde BIMBO; Q142 no consta en el AIP desde BIMBO"
             }
           ]
         },
@@ -60,12 +62,14 @@
           "min": 195,
           "route": [
             "UQ142",
-            "Q206"
+            "Q206",
+            "N729",
+            "N981"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UQ142 no consta en el AIP desde BIMBO; Q206 no consta en el AIP desde BIMBO; AIP tambien: N729->GURKA FL95-660, N981->PITAB FL195-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UQ142 no consta en el AIP desde BIMBO; Q206 no consta en el AIP desde BIMBO"
             }
           ]
         },
@@ -74,12 +78,14 @@
           "min": 95,
           "max": 660,
           "route": [
+            "N729",
+            "N981",
             "LAVPA"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N729->GURKA FL95-660, N981->PITAB FL195-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -87,10 +93,14 @@
           "dir": "EVEN",
           "min": 245,
           "max": 660,
+          "route": [
+            "N729",
+            "N981"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N729->GURKA FL95-660, N981->PITAB FL195-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -105,10 +115,14 @@
           "dests": [
             "GCHI"
           ],
+          "route": [
+            "Y611",
+            "Z526"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: Y611->URQUI FL145-660, Z526->MERAN FL145-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -118,12 +132,13 @@
           "max": 660,
           "route": [
             "Y611",
+            "Z526",
             "ROSTA"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: Z526->MERAN FL145-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. DCT ROSTA es el tramo de Y611"
             }
           ]
         }
@@ -155,12 +170,13 @@
           "min": 195,
           "max": 460,
           "route": [
-            "UN866"
+            "UN866",
+            "N602"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N602->KASAS FL195-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -192,7 +208,8 @@
           "min": 65,
           "max": 195,
           "route": [
-            "G5"
+            "G5",
+            "N871"
           ],
           "alerts": [
             {
@@ -212,7 +229,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UG5 no consta en el AIP desde KORAL; UN871 no consta en el AIP desde KORAL"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UG5 no consta en el AIP desde KORAL"
             }
           ]
         },
@@ -224,6 +241,7 @@
             "GMAD"
           ],
           "route": [
+            "N871",
             "AMLOK"
           ],
           "alerts": [
@@ -241,6 +259,7 @@
             "GMAG"
           ],
           "route": [
+            "N871",
             "GLM"
           ],
           "alerts": [
@@ -286,12 +305,13 @@
           ],
           "route": [
             "Z353",
-            "N873"
+            "N873",
+            "Z27"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. Z353 no consta en el AIP desde ODEGI; AIP tambien: Z27->BIPET FL195-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -325,12 +345,14 @@
             "Z"
           ],
           "route": [
-            "Z27"
+            "Z27",
+            "N873",
+            "Z353"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N873->LOMAS FL105-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -389,12 +411,13 @@
           "route": [
             "N729",
             "N857",
+            "N728",
             "DEREV"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N857 no consta en el AIP desde REMGI; DCT DEREV es el tramo de N729; AIP tambien: N728->CABOJ FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. N857 no consta en el AIP desde REMGI; DCT DEREV es el tramo de N729"
             }
           ]
         },
@@ -428,12 +451,13 @@
             "Z"
           ],
           "route": [
-            "N729"
+            "N729",
+            "N728"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N728->CABOJ FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -467,12 +491,13 @@
             "Z"
           ],
           "route": [
-            "N728"
+            "N728",
+            "N729"
           ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N729->DEREV FL145-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -486,6 +511,7 @@
           "min": 195,
           "max": 305,
           "route": [
+            "N873",
             "LIMAL"
           ],
           "alerts": [
@@ -500,6 +526,7 @@
           "min": 195,
           "max": 460,
           "route": [
+            "N873",
             "BEXAL",
             "NEVTU"
           ],
@@ -536,10 +563,15 @@
           "dests": [
             "GCXO"
           ],
+          "route": [
+            "N728",
+            "N602",
+            "T274"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N728->LOMAS FL95-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -555,10 +587,15 @@
           "dests": [
             "GCTS"
           ],
+          "route": [
+            "N728",
+            "N873",
+            "Y39"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. AIP tambien: N728->REMGI FL95-660, N873->GDV FL105-660"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
@@ -595,7 +632,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UN858 no consta en el AIP desde VASTO"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         },
@@ -604,6 +641,7 @@
           "min": 195,
           "max": 460,
           "route": [
+            "N858",
             "NIDEB",
             "BAROK"
           ],
@@ -620,6 +658,9 @@
       "point": "COSTI",
       "constraints": [
         {
+          "route": [
+            "Q279"
+          ],
           "alerts": [
             {
               "warn": true,

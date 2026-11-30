@@ -18,10 +18,15 @@
       "point": "YES",
       "constraints": [
         {
+          "route": [
+            "M143",
+            "M985",
+            "N747"
+          ],
           "alerts": [
             {
               "warn": true,
-              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID. AIP tambien: M143->TOSGA FL95-660, M985->XEBAR FL95-660, N747->TOSTO FL145-660"
+              "note": "ES: aerovias y niveles del AIP; directos del RAD. El AIP no publica cartas SID."
             }
           ]
         }

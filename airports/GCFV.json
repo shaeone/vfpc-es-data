@@ -9,7 +9,8 @@
           "min": 100,
           "max": 195,
           "route": [
-            "G5"
+            "G5",
+            "N871"
           ],
           "alerts": [
             {
@@ -29,7 +30,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UG5 no consta en el AIP desde KORAL; UN871 no consta en el AIP desde KORAL"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UG5 no consta en el AIP desde KORAL"
             }
           ]
         },
@@ -41,6 +42,7 @@
             "GMAD"
           ],
           "route": [
+            "N871",
             "AMLOK"
           ],
           "alerts": [
@@ -58,6 +60,7 @@
             "GMAG"
           ],
           "route": [
+            "N871",
             "GLM"
           ],
           "alerts": [
@@ -150,6 +153,7 @@
           "min": 195,
           "max": 305,
           "route": [
+            "N873",
             "LIMAL"
           ],
           "alerts": [
@@ -164,6 +168,7 @@
           "min": 195,
           "max": 460,
           "route": [
+            "N873",
             "BEXAL",
             "NEVTU"
           ],
@@ -184,6 +189,7 @@
           "min": 195,
           "max": 460,
           "route": [
+            "N858",
             "NIDEB",
             "BAROK"
           ],
@@ -204,7 +210,7 @@
           "alerts": [
             {
               "warn": true,
-              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD. UN858 no consta en el AIP desde VASTO"
+              "note": "ES: SID del AIP de ENAIRE, aerovias y niveles del AIP; directos del RAD."
             }
           ]
         }
