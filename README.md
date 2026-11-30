@@ -118,9 +118,15 @@ estaba en texto plano. La sintaxis también está en **Ver → Sintaxis** como
 
 - EuroScope y `VFPC.dll` **32 bits** (release oficial de vFPC 3.7.x o 4.x).
 - Microsoft Visual C++ Redistributable **x86** (aunque Windows sea de 64 bits).
-- PowerShell 5.1 (viene con Windows) para el servidor.
+- PowerShell 5.1 (viene con Windows) para el servidor y el publicador.
 - Opcional: [Bun](https://bun.sh) para regenerar datos (si no lo tienes, los
   JSON ya generados funcionan tal cual).
+- Opcional: Git (Git for Windows o GitHub Desktop) para publicar cambios. El
+  `.bat` lo busca en el `PATH`, en Git for Windows, en GitHub Desktop y en el
+  git que trae Freebuff, así que no hace falta configurar nada a mano.
+
+El primer `push` puede pedir iniciar sesión en GitHub (Git Credential Manager);
+a partir de ahí la credencial queda guardada y el `.bat` sube sin preguntar.
 
 ### 2. Colocar el plugin y su configuración
 
