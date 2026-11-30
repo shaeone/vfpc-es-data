@@ -343,13 +343,7 @@
       "constraints": [
         {
           "dir": "ODD",
-          "min": 145,
-          "alerts": [
-            {
-              "warn": true,
-              "note": "prueba de nota para CCS"
-            }
-          ]
+          "min": 145
         },
         {
           "dir": "ODD",

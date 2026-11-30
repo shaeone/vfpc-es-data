@@ -23,7 +23,7 @@ NANDO  dir=odd  min=95  max=325  dests=LEIB,LEMH,LEPA,LESB,LESJ,LESL  route="L15
 VTB  dir=odd  min=105  route="N10;N865;N867"
 VTB  dir=odd  min=105  max=315  dests=LEAM,LEGR,LEMG,GEML,LEJR,LEMO,LERT,LEZL  route="N10;N865;N867"
 
-CCS  dir=odd  min=145 note="prueba de nota para CCS"
+CCS  dir=odd  min=145 note=-
 CCS  dir=odd  min=95  max=245  route="N975"
 
 BARDI  dir=odd  min=115
